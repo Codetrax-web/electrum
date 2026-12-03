@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>Electrum CDMX — Material Eléctrico de Baja y Media Tensión</title>
+<style>
+  :root{
+    --orange:#f26522; --orange-dark:#d94f0e; --black:#0b0b0d; --black2:#16161a;
+    --ink:#1a1a1e; --muted:#5c5c66; --line:#e3e3e8; --bg:#ffffff; --soft:#f6f6f8;
+    --blue1:#7ec3ff; --blue2:#1e6fd9; --blue3:#0a3d91; --green:#25d366; --green-dark:#1da851;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit;cursor:pointer}
+  img,svg{display:block}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+
+  /* TOP BAR */
+  .topbar{background:var(--orange);color:#fff;text-align:center;font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:9px 14px;min-height:36px;display:flex;align-items:center;justify-content:center}
+  .topbar span{transition:opacity .45s ease}
+  .topbar span.fade{opacity:0}
+
+  /* HEADER */
+  header{background:var(--black);color:#fff}
+  .header-top{display:flex;align-items:center;gap:18px;padding:16px 0 6px;flex-wrap:wrap}
+  .socials{display:flex;gap:8px;align-items:center}
+  .socials a{width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:#222228;transition:background .2s}
+  .socials a:hover{background:var(--orange)}
+  .socials svg{width:17px;height:17px;fill:#fff}
+  .brand{flex:1;text-align:center;min-width:220px}
+  .logo{font-size:clamp(38px,6vw,58px);font-weight:900;letter-spacing:.06em;line-height:1;background:linear-gradient(180deg,#bfe3ff 0%,#5aa7f5 28%,#1663c7 52%,#0a3d91 58%,#4d9bf0 82%,#a8d4ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 2px 6px rgba(30,111,217,.35))}
+  .logo span{font-weight:300}
+  .slogan{font-size:clamp(9px,1.4vw,12px);letter-spacing:.28em;color:#cfd8e6;text-transform:uppercase;margin-top:4px;font-weight:600}
+  .account-links{display:flex;gap:16px;align-items:center;font-size:13.5px}
+  .account-links a{display:flex;align-items:center;gap:6px;padding:8px 4px;min-height:36px}
+  .account-links a:hover{color:#ffb38a}
+  .account-links svg{width:18px;height:18px;fill:currentColor}
+  .cart-count{background:var(--orange);color:#fff;border-radius:999px;min-width:22px;height:22px;display:inline-grid;place-items:center;font-size:12px;font-weight:800;padding:0 6px}
+  .header-search{display:flex;justify-content:center;padding:10px 0 18px}
+  .searchbox{display:flex;width:min(640px,100%);background:#fff;border-radius:6px;overflow:hidden}
+  .searchbox input{flex:1;border:0;outline:0;padding:12px 16px;font-size:15px;min-height:44px;color:var(--ink)}
+  .searchbox button{background:var(--orange);color:#fff;border:0;padding:0 26px;font-size:15px;font-weight:700;min-height:44px}
+  .searchbox button:hover{background:var(--orange-dark)}
+
+  /* MENU */
+  nav.mainnav{background:var(--black);border-top:1px solid #26262c;position:sticky;top:0;z-index:60}
+  .menu{display:flex;align-items:stretch;gap:2px;flex-wrap:wrap}
+  .menu>li{list-style:none;position:relative}
+  .menu{margin:0;padding:0}
+  .menu a,.menu .dropbtn{color:#fff;font-size:14.5px;font-weight:600;padding:13px 14px;display:flex;align-items:center;gap:6px;min-height:44px;background:none;border:0}
+  .menu a:hover,.menu .dropbtn:hover{color:#ffb38a}
+  .menu a.active{color:var(--orange)}
+  .dropdown-panel{position:absolute;left:0;top:100%;background:#fff;color:var(--ink);min-width:300px;max-height:70vh;overflow:auto;box-shadow:0 18px 40px rgba(0,0,0,.28);border-radius:0 0 8px 8px;display:none;z-index:80}
+  li.has-drop.open .dropdown-panel{display:block}
+  .dropdown-panel a{color:var(--ink);display:block;padding:11px 16px;font-size:13.5px;font-weight:700;border-bottom:1px solid var(--line);text-transform:uppercase;letter-spacing:.02em}
+  .dropdown-panel a:hover{color:var(--orange-dark);background:var(--soft)}
+  .dropdown-panel .subs{display:block;padding:6px 16px 12px;font-size:12.5px;color:var(--muted);line-height:1.7;border-bottom:1px solid var(--line)}
+  .burger{display:none;background:none;border:0;color:#fff;padding:10px;min-height:44px;min-width:44px}
+  .burger svg{width:24px;height:24px;fill:#fff}
+
+  /* HERO */
+  .hero{text-align:center;padding:44px 18px 30px;background:linear-gradient(180deg,#fff, #fbfbfc)}
+  .hero h1{font-size:clamp(26px,4.2vw,42px);line-height:1.18;margin:0 auto;max-width:900px;font-weight:800;color:#111}
+  .hero h1 em{font-style:normal;color:var(--orange-dark)}
+  .hero .hours{margin-top:16px;font-size:15.5px;color:var(--muted)}
+  .hero .hours strong{color:var(--ink)}
+  .hero-cta{margin-top:20px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:6px;padding:12px 24px;font-weight:700;font-size:15px;min-height:46px;border:0}
+  .btn-orange{background:var(--orange);color:#fff}
+  .btn-orange:hover{background:var(--orange-dark)}
+  .btn-dark{background:var(--black);color:#fff}
+  .btn-dark:hover{background:#2a2a30}
+
+  /* BRAND STRIP */
+  .brands{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;padding:16px 0}
+  .brands .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;align-items:center}
+  .brand-chip{font-weight:900;letter-spacing:.08em;font-size:15px;color:#3a3f4a;text-transform:uppercase;white-space:nowrap}
+  .brand-chip small{display:block;font-size:9px;letter-spacing:.3em;color:#9a9aa4;font-weight:700;text-align:center}
+  .brand-chip.blue{color:var(--blue3)} .brand-chip.red{color:#b3271e} .brand-chip.teal{color:#0e6e6e}
+
+  /* SECTIONS */
+  section.block{padding:38px 0 8px}
+  .sec-title{text-align:center;font-size:clamp(22px,3vw,30px);font-weight:800;text-transform:uppercase;letter-spacing:.03em;margin:0 0 6px}
+  .sec-sub{text-align:center;color:var(--muted);margin:0 0 24px;font-size:14.5px}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .grid.two{grid-template-columns:repeat(2,1fr);max-width:640px;margin:0 auto}
+  .card{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+  .card:hover{box-shadow:0 10px 28px rgba(10,20,40,.10);transform:translateY(-2px)}
+  .card .art{height:170px;background:linear-gradient(160deg,#f4f6f9,#e8ecf2);display:grid;place-items:center;position:relative}
+  .card .art svg{width:96px;height:96px}
+  .card .tag{position:absolute;top:10px;left:10px;background:var(--orange);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.08em;padding:4px 9px;border-radius:4px;text-transform:uppercase}
+  .card .body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .card h3{font-size:13px;line-height:1.45;margin:0;text-transform:uppercase;font-weight:700;min-height:57px}
+  .card .brandline{font-size:11px;color:#9a9aa4;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+  .price{font-size:19px;font-weight:800;color:#111}
+  .price small{font-size:11px;color:var(--muted);font-weight:600}
+  .addbtn{margin-top:auto;background:var(--black);color:#fff;border:0;border-radius:6px;padding:11px;font-weight:700;font-size:14px;min-height:44px;display:flex;align-items:center;justify-content:center;gap:8px}
+  .addbtn:hover{background:var(--orange)}
+  .addbtn.added{background:var(--green-dark)}
+  .empty-msg{text-align:center;color:var(--muted);padding:30px 0;font-size:15px}
+
+  /* BENEFITS */
+  .benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:34px 0 44px}
+  .benefit{text-align:center;padding:22px 16px;border:1px solid var(--line);border-radius:8px;background:var(--soft)}
+  .benefit .ic{width:52px;height:52px;margin:0 auto 10px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center}
+  .benefit .ic svg{width:26px;height:26px;fill:var(--orange-dark)}
+  .benefit h3{margin:0 0 6px;font-size:17px}
+  .benefit p{margin:0;color:var(--muted);font-size:14px;line-height:1.55}
+
+  /* FAMILIES */
+  .fam-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;padding-bottom:10px}
+  .fam{border:1px solid var(--line);border-radius:8px;padding:16px 18px;background:#fff}
+  .fam h3{margin:0 0 8px;font-size:15px;text-transform:uppercase;color:var(--blue3)}
+  .fam p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.7}
+  .fam button{margin-top:10px;background:none;border:1px solid var(--orange);color:var(--orange-dark);border-radius:6px;padding:8px 14px;font-weight:700;font-size:13px;min-height:38px}
+  .fam button:hover{background:var(--orange);color:#fff}
+
+  /* PAGES */
+  .page{display:none}
+  .page.on{display:block}
+  .page-head{padding:36px 0 10px;text-align:center}
+  .page-head h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 8px;font-weight:800}
+  .page-head p{color:var(--muted);max-width:760px;margin:0 auto;line-height:1.65;font-size:15.5px}
+  .crumb{font-size:12.5px;color:var(--muted);text-align:center;margin-bottom:6px;text-transform:uppercase;letter-spacing:.08em}
+  .crumb b{color:var(--orange-dark)}
+  .prose{max-width:860px;margin:0 auto;padding:10px 0 30px;line-height:1.75;font-size:15.5px;color:#33333a}
+  .prose h3{color:#111;margin:26px 0 8px;font-size:19px}
+  .prose p{margin:0 0 12px}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:14px 0 8px}
+  .step{border:1px solid var(--line);border-radius:8px;padding:20px 16px;text-align:center;background:#fff}
+  .step .num{width:44px;height:44px;border-radius:50%;background:var(--orange);color:#fff;font-weight:900;font-size:19px;display:grid;place-items:center;margin:0 auto 10px}
+  .step h3{margin:0 0 6px;font-size:15.5px}
+  .step p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.55}
+  .adv{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;padding:16px 0 30px}
+  .adv div{border-left:4px solid var(--orange);background:var(--soft);padding:14px 16px;border-radius:0 8px 8px 0}
+  .adv h4{margin:0 0 4px;font-size:15px}
+  .adv p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.55}
+
+  /* FORM */
+  form.contact{max-width:560px;margin:0 auto;padding:10px 0 40px;display:grid;gap:14px}
+  form.contact label{font-size:13.5px;font-weight:700;display:grid;gap:6px}
+  form.contact input,form.contact textarea{border:1px solid #cfcfd6;border-radius:6px;padding:12px 14px;font-size:15px;font-family:inherit;min-height:46px;width:100%}
+  form.contact textarea{min-height:120px;resize:vertical}
+  .form-ok{background:#e9f9ee;border:1px solid #bfe8cc;color:#14532d;padding:14px 16px;border-radius:8px;font-size:14.5px;display:none}
+  .form-ok.on{display:block}
+
+  /* CATALOGS */
+  .cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:12px 0 40px}
+  .cat-card{border:1px solid var(--line);border-radius:8px;padding:20px;background:#fff}
+  .cat-card h3{margin:0 0 6px;font-size:16px;color:var(--blue3)}
+  .cat-card p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.6}
+  .cat-card a{display:inline-block;margin-top:10px;color:var(--orange-dark);font-weight:700;font-size:13.5px;padding:6px 0;min-height:32px}
+
+  /* FAQ */
+  .faq{max-width:820px;margin:0 auto;padding:8px 0 40px}
+  .faq details{border:1px solid var(--line);border-radius:8px;margin-bottom:10px;background:#fff}
+  .faq summary{padding:15px 18px;font-weight:700;font-size:15px;cursor:pointer;min-height:48px;display:flex;align-items:center}
+  .faq details p{padding:0 18px 16px;margin:0;color:var(--muted);line-height:1.65;font-size:14.5px}
+
+  /* CART PANEL */
+  .cartbar{position:fixed;left:50%;transform:translateX(-50%) translateY(140%);bottom:18px;background:var(--black);color:#fff;border-radius:999px;padding:10px 10px 10px 22px;display:flex;align-items:center;gap:16px;box-shadow:0 14px 34px rgba(0,0,0,.35);z-index:90;transition:transform .3s ease;max-width:calc(100vw - 24px)}
+  .cartbar.on{transform:translateX(-50%) translateY(0)}
+  .cartbar .total{font-weight:800;font-size:16px;white-space:nowrap}
+  .cartbar button{background:var(--orange);color:#fff;border:0;border-radius:999px;padding:10px 18px;font-weight:700;min-height:40px;white-space:nowrap}
+  .cart-modal{position:fixed;inset:0;background:rgba(5,5,10,.55);display:none;place-items:center;z-index:100;padding:16px}
+  .cart-modal.on{display:grid}
+  .cart-box{background:#fff;border-radius:12px;max-width:520px;width:100%;max-height:84vh;overflow:auto;padding:22px}
+  .cart-box h3{margin:0 0 4px;font-size:20px}
+  .cart-box .sub{color:var(--muted);font-size:13.5px;margin-bottom:14px}
+  .cart-item{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+  .cart-item b{text-transform:uppercase;font-size:12.5px;line-height:1.4}
+  .cart-item .rm{background:none;border:0;color:#b3271e;font-weight:700;padding:6px;min-height:32px}
+  .cart-total-row{display:flex;justify-content:space-between;font-size:17px;font-weight:800;padding:14px 0 6px}
+  .cart-note{font-size:12.5px;color:var(--muted);line-height:1.55}
+  .cart-actions{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+  .cart-actions .btn{flex:1}
+
+  /* FOOTER */
+  footer{background:var(--black);color:#d8d8de;margin-top:40px}
+  .foot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:38px 0 10px}
+  footer h4{color:#fff;font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 14px}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+  footer li a,footer li{font-size:14px;line-height:1.6;padding:4px 0;display:block}
+  footer li a:hover{color:#ffb38a}
+  footer p{font-size:13.5px;line-height:1.7;color:#a9a9b2;margin:0 0 10px}
+  .foot-social{display:flex;gap:8px;margin-top:8px}
+  .foot-social a{width:38px;height:38px;border-radius:50%;background:#222228;display:grid;place-items:center}
+  .foot-social svg{width:17px;height:17px;fill:#fff}
+  .pays{display:flex;flex-wrap:wrap;gap:8px;padding:16px 0;border-top:1px solid #26262c;margin-top:16px}
+  .pay{background:#fff;color:#222;border-radius:5px;font-size:11.5px;font-weight:800;padding:6px 11px;letter-spacing:.03em}
+  .copy{text-align:center;font-size:12.5px;color:#8b8b94;padding:14px 0 22px;border-top:1px solid #26262c}
+
+  /* WHATSAPP FLOAT */
+  .wa-float{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:var(--green);display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.3);z-index:95}
+  .wa-float svg{width:30px;height:30px;fill:#fff}
+  .wa-float:hover{background:var(--green-dark)}
+
+  @media (max-width:980px){
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .cat-grid{grid-template-columns:repeat(2,1fr)}
+    .fam-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    .header-top{justify-content:center;text-align:center}
+    .socials{order:2}.brand{order:1;flex-basis:100%}.account-links{order:3;justify-content:center;width:100%}
+    .burger{display:block}
+    .menu{display:none;flex-direction:column;padding-bottom:10px}
+    .menu.open{display:flex}
+    .menu>li{width:100%}
+    .dropdown-panel{position:static;box-shadow:none;border:1px solid var(--line);margin:0 10px 8px}
+    .grid,.grid.two{grid-template-columns:1fr 1fr;gap:12px}
+    .card .art{height:120px}.card .art svg{width:64px;height:64px}
+    .card h3{font-size:11.5px;min-height:66px}
+    .price{font-size:16px}
+    .benefits{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .steps,.cat-grid,.adv{grid-template-columns:1fr}
+    .topbar{font-size:10.5px}
+    .cartbar{bottom:88px;left:12px;right:12px;transform:translateY(340%);justify-content:space-between}
+    .cartbar.on{transform:translateY(0)}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar"><span id="topMsg">MATERIAL ELÉCTRICO DE MEDIA Y BAJA TENSIÓN | COTIZA EN LÍNEA</span></div>
+
+<header>
+  <div class="wrap">
+    <div class="header-top">
+      <div class="socials">
+        <a href="https://instagram.com/Electrum_cdmx" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-10.4a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a>
+        <a href="https://www.facebook.com/profile.php?id=61556135980522" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.3v3h2.4v7h2.8z"/></svg></a>
+        <a href="https://www.tiktok.com/@electrum_cdmx" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 3c.4 2.1 1.8 3.6 4 3.9v3c-1.6 0-3-.5-4-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-2.9V3h3.1z"/></svg></a>
+      </div>
+      <div class="brand">
+        <div class="logo">ELECTRUM</div>
+        <div class="slogan">Innovación eléctrica a tu alcance en baja y media tensión</div>
+      </div>
+      <div class="account-links">
+        <a href="#" data-nav="faq"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm.1 17.3a1.4 1.4 0 1 1 0-2.8 1.4 1.4 0 0 1 0 2.8zm1.2-6.1c-.6.3-.8.5-.8 1.3h-1.9c0-1.6.6-2.3 1.6-2.8.6-.3.8-.6.8-1.1 0-.7-.5-1.1-1.2-1.1-.8 0-1.3.5-1.4 1.5H8.5c.1-2.3 1.5-3.6 3.5-3.6 2 0 3.3 1.2 3.3 2.9 0 1.3-.7 2.2-2 2.9z"/></svg>Ayuda</a>
+        <a href="#" data-nav="contacto"><svg viewBox="0 0 24 24"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-4.4 0-8 2.2-8 5v3h16v-3c0-2.8-3.6-5-8-5z"/></svg>Mi cuenta</a>
+        <a href="#" id="cartLink"><svg viewBox="0 0 24 24"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3 2h3l2.6 12.4A2 2 0 0 0 10.6 16h7.9a2 2 0 0 0 2-1.6L22 6H6"/></svg>Mi carrito <span class="cart-count" id="cartCount">0</span></a>
+      </div>
+    </div>
+    <div class="header-search">
+      <form class="searchbox" id="searchForm">
+        <input type="search" id="searchInput" placeholder="¿Qué estás buscando?" aria-label="Buscar productos" />
+        <button type="submit">Buscar</button>
+      </form>
+    </div>
+  </div>
+  <nav class="mainnav">
+    <div class="wrap" style="display:flex;align-items:flex-start">
+      <button class="burger" id="burger" aria-label="Abrir menú"><svg viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg></button>
+      <ul class="menu" id="mainMenu">
+        <li><a href="#" data-nav="home" class="active">Inicio</a></li>
+        <li><a href="#" data-nav="quienes">Quiénes Somos</a></li>
+        <li class="has-drop" id="dropLi">
+          <button class="dropbtn" id="dropBtn" aria-haspopup="true">Productos <span aria-hidden="true">▾</span></button>
+          <div class="dropdown-panel" id="dropPanel"></div>
+        </li>
+        <li><a href="#" data-nav="contacto">Contacto</a></li>
+        <li><a href="#" data-nav="comprar">Cómo Comprar</a></li>
+        <li><a href="#" data-nav="faq">Preguntas Frecuentes</a></li>
+        <li><a href="#" data-nav="catalogos">Catálogos</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <!-- HOME -->
+  <div class="page on" id="page-home">
+    <div class="hero">
+      <h1>Energía confiable para tus proyectos. <em>Especialistas en soluciones de baja y media tensión.</em></h1>
+      <p class="hours"><strong>Horario de Atención:</strong> lunes a viernes 8:00 am - 18:00 pm y sábado 8:30 am - 14:00 pm</p>
+      <div class="hero-cta">
+        <button class="btn btn-orange" data-nav="catalogos">Ver catálogos</button>
+        <a class="btn btn-dark" href="https://wa.me/525572041452" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="brands"><div class="wrap" id="brandStrip"></div></div>
+
+    <section class="block"><div class="wrap">
+      <h2 class="sec-title">Novedades</h2>
+      <p class="sec-sub">Lo más reciente en el catálogo</p>
+      <div class="grid two" id="gridNovedades"></div>
+    </div></section>
+
+    <section class="block"><div class="wrap">
+      <h2 class="sec-title">Lo más buscado</h2>
+      <p class="sec-sub">Los productos favoritos de nuestros clientes</p>
+      <div class="grid" id="gridBuscado"></div>
+    </div></section>
+
+    <section class="block"><div class="wrap">
+      <h2 class="sec-title">Categorías principales</h2>
+      <p class="sec-sub">Diez familias de producto para cada etapa de tu instalación</p>
+      <div class="fam-grid" id="famGrid"></div>
+    </div></section>
+
+    <div class="wrap"><div class="benefits">
+      <div class="benefit">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7zM7 21a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm11 0a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg></div>
+        <h3>Enviamos tu compra</h3><p>El costo de envío se calcula según tu ubicación.</p>
+      </div>
+      <div class="benefit">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M2 6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zm2 2v2h16V8zm2 8a1.6 1.6 0 1 0 0-3.2A1.6 1.6 0 0 0 6 16z"/></svg></div>
+        <h3>Pagá como quieras</h3><p>Paga fácilmente con transferencia o depósito bancario.</p>
+      </div>
+      <div class="benefit">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5zm-1.2 14.6-3-3 1.4-1.4 1.6 1.6 4-4 1.4 1.4z"/></svg></div>
+        <h3>Comprá con seguridad</h3><p>Navega y compra con total tranquilidad.</p>
+      </div>
+    </div></div>
+  </div>
+
+  <!-- CATEGORY / SEARCH -->
+  <div class="page" id="page-cat">
+    <div class="wrap">
+      <div class="page-head">
+        <div class="crumb">Inicio · <b id="catCrumb">Categoría</b></div>
+        <h2 id="catTitle">Categoría</h2>
+        <p id="catDesc"></p>
+      </div>
+      <div class="grid" id="gridCat" style="padding-bottom:20px"></div>
+      <p class="empty-msg" id="catEmpty" style="display:none">No encontramos productos con ese criterio. Prueba con otra palabra o revisa las categorías del menú Productos.</p>
+    </div>
+  </div>
+
+  <!-- QUIENES -->
+  <div class="page" id="page-quienes">
+    <div class="wrap">
+      <div class="page-head"><h2>Quiénes Somos</h2><p>Electrum CDMX — Potencia y Precisión en Cada Proyecto</p></div>
+      <div class="prose">
+        <p>Somos especialistas en la comercialización de material eléctrico de baja y media tensión. Operamos bajo un modelo de atención 100% en línea, pensado para contratistas, instaladores, industria y comercio que necesitan material confiable, a tiempo y con respaldo técnico.</p>
+        <h3>Nuestra misión</h3>
+        <p>Suministrar material eléctrico de forma eficiente, con logística Just-in-Time que reduce tiempos de espera y mantiene tus proyectos en marcha: el material correcto, en el momento correcto, con cotización formal y seguimiento en cada pedido.</p>
+        <h3>Nuestra visión</h3>
+        <p>Ser el referente nacional líder en el sector eléctrico, reconocidos por la precisión de nuestro servicio, la amplitud de nuestro catálogo y la confianza de los profesionales que construyen la infraestructura eléctrica del país.</p>
+        <h3>Qué nos distingue</h3>
+        <p>Trabajamos con las marcas que el sector ya conoce — Square D, ERICO CADWELD, IUSA, Condumex, Viakon, Anclo, Tecnolite, Hubbell y más — y acompañamos cada compra con asesoría técnica especializada, de la cotización a la entrega.</p>
+        <div class="hero-cta" style="justify-content:flex-start">
+          <a class="btn btn-orange" href="https://wa.me/525572041452" target="_blank" rel="noopener">Cotizar mi proyecto</a>
+          <button class="btn btn-dark" data-nav="catalogos">Ver catálogos por marca</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMO COMPRAR -->
+  <div class="page" id="page-comprar">
+    <div class="wrap">
+      <div class="page-head"><h2>Cómo Comprar</h2><p>Comprar en Electrum CDMX es simple: elige tu material, confirma tus datos, paga de forma segura y recibe tu pedido.</p></div>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><h3>Selecciona y Personaliza</h3><p>Explora las categorías, agrega los productos a tu carrito y arma tu pedido completo.</p></div>
+        <div class="step"><div class="num">2</div><h3>Datos de Entrega</h3><p>Indícanos a dónde enviamos tu material y confirmamos disponibilidad y costo de envío.</p></div>
+        <div class="step"><div class="num">3</div><h3>Pago Seguro</h3><p>Paga con transferencia SPEI, depósito bancario, tarjeta, PayPal o Mercado Pago.</p></div>
+        <div class="step"><div class="num">4</div><h3>Confirmación y Envío</h3><p>Recibes la confirmación de tu pedido y lo despachamos con logística profesional.</p></div>
+      </div>
+      <div class="adv">
+        <div><h4>Garantía de Precio</h4><p>Precios claros en pesos mexicanos, visibles en cada producto del catálogo.</p></div>
+        <div><h4>Asesoría Técnica Especializada</h4><p>Te ayudamos a elegir el material correcto para baja y media tensión.</p></div>
+        <div><h4>Transacciones Protegidas</h4><p>Compra con total tranquilidad en cada paso del proceso.</p></div>
+        <div><h4>Logística Profesional</h4><p>Envío gratuito en la CDMX y área metropolitana con compra mínima. Entrega en 1 a 2 días hábiles según existencias.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACTO -->
+  <div class="page" id="page-contacto">
+    <div class="wrap">
+      <div class="page-head"><h2>Contacto</h2><p>¡Cotizamos tu proyecto hoy mismo! Escríbenos dentro de nuestro horario laboral y recibe una propuesta formal.</p></div>
+      <div class="prose" style="text-align:center;padding-bottom:6px">
+        <p><strong>Horario de Atención:</strong> lunes a viernes 8:00 am - 18:00 pm y sábado 8:30 am - 14:00 pm<br>
+        <strong>WhatsApp:</strong> <a href="https://wa.me/525572041452" target="_blank" rel="noopener" style="color:var(--orange-dark);font-weight:700">55 7204 1452</a> · <strong>Teléfono:</strong> 5518143584 · <strong>Correo:</strong> <a href="mailto:cotizacion@electrumcdmx.es" style="color:var(--orange-dark);font-weight:700">cotizacion@electrumcdmx.es</a></p>
+        <p style="color:var(--muted);font-size:14px">ELECTRUM opera bajo un modelo de atención 100% en línea, por lo que no contamos con dirección física de atención al público.</p>
+      </div>
+      <form class="contact" id="contactForm">
+        <label>Nombre<input required name="nombre" autocomplete="name" placeholder="Tu nombre completo"></label>
+        <label>Correo electrónico<input required type="email" name="correo" autocomplete="email" placeholder="tucorreo@ejemplo.com"></label>
+        <label>Teléfono<input name="telefono" autocomplete="tel" placeholder="55 0000 0000"></label>
+        <label>Mensaje<textarea required name="mensaje" placeholder="Cuéntanos qué material necesitas o los datos de tu proyecto"></textarea></label>
+        <div class="form-ok" id="formOk">¡Gracias! Preparamos tu mensaje: al enviarlo se abrirá tu correo dirigido a cotizacion@electrumcdmx.es con los datos que escribiste.</div>
+        <button class="btn btn-orange" type="submit">ENVIAR</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="page" id="page-faq">
+    <div class="wrap">
+      <div class="page-head"><h2>Preguntas Frecuentes</h2><p>Respuestas rápidas sobre envíos, pagos y cotizaciones.</p></div>
+      <div class="faq">
+        <details open><summary>¿El envío tiene costo?</summary><p>El costo de envío se calcula según tu ubicación. En la CDMX el envío es gratuito con una compra mínima de $4,999.99. La entrega toma de 1 a 2 días hábiles según existencias.</p></details>
+        <details><summary>¿Cómo puedo pagar?</summary><p>Puedes pagar fácilmente con transferencia SPEI o depósito bancario, además de tarjeta Visa, Mastercard, Amex, Oxxo, Maestro, Visa Debit, PayPal y Mercado Pago.</p></details>
+        <details><summary>¿Cómo pido una cotización formal?</summary><p>Escríbenos por WhatsApp al 55 7204 1452 o al correo cotizacion@electrumcdmx.es dentro de nuestro horario laboral y recibe una propuesta formal para tu proyecto.</p></details>
+        <details><summary>¿Tienen tienda física?</summary><p>ELECTRUM opera bajo un modelo de atención 100% en línea para la comercialización de material eléctrico de baja y media tensión. Todo el proceso — cotización, compra y seguimiento — se realiza en línea.</p></details>
+        <details><summary>¿Cuál es el horario de atención?</summary><p>Lunes a viernes de 8:00 am a 18:00 pm y sábado de 8:30 am a 14:00 pm.</p></details>
+      </div>
+    </div>
+  </div>
+
+  <!-- CATALOGOS -->
+  <div class="page" id="page-catalogos">
+    <div class="wrap">
+      <div class="page-head"><h2>Catálogos</h2><p>Catálogos por marca y por familia de producto. Pide el PDF que necesites por WhatsApp o correo y te lo enviamos sin costo.</p></div>
+      <div class="cat-grid" id="catGrid"></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Mapa de sitio</h4>
+        <ul>
+          <li><a href="#" data-nav="contacto">Mi Cuenta</a></li>
+          <li><a href="#" data-nav="faq">Aviso de Privacidad</a></li>
+          <li><a href="#" data-nav="faq">Términos y condiciones</a></li>
+          <li><a href="#" data-nav="faq">Devolución y Cancelación</a></li>
+          <li><a href="#" data-nav="contacto">Contáctanos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contactanos</h4>
+        <ul>
+          <li><a href="https://wa.me/525572041452" target="_blank" rel="noopener">WhatsApp: 525572041452</a></li>
+          <li><a href="tel:5518143584">Teléfono: 5518143584</a></li>
+          <li><a href="mailto:cotizacion@electrumcdmx.es">Correo: cotizacion@electrumcdmx.es</a></li>
+        </ul>
+        <p>ELECTRUM opera bajo un modelo de atención 100% en línea para la comercialización de material eléctrico de baja y media tensión.</p>
+      </div>
+      <div>
+        <h4>Electrum_CDMX</h4>
+        <p>Síguenos y cotiza también por nuestras redes:</p>
+        <div class="foot-social">
+          <a href="https://instagram.com/Electrum_cdmx" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-10.4a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a>
+          <a href="https://www.facebook.com/profile.php?id=61556135980522" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.3v3h2.4v7h2.8z"/></svg></a>
+          <a href="https://www.tiktok.com/@electrum_cdmx" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 3c.4 2.1 1.8 3.6 4 3.9v3c-1.6 0-3-.5-4-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.1 2.7-2.9V3h3.1z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="pays">
+      <span class="pay">VISA</span><span class="pay">MASTERCARD</span><span class="pay">AMEX</span><span class="pay">OXXO</span><span class="pay">MAESTRO</span><span class="pay">VISA DEBIT</span><span class="pay">SPEI</span><span class="pay">DEPÓSITO BANCARIO</span><span class="pay">PAYPAL</span><span class="pay">MERCADO PAGO</span>
+    </div>
+    <div class="copy">Copyright ELECTRUM CDMX - 2026. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<div class="cartbar" id="cartBar">
+  <span class="total" id="cartBarText">Total: $0.00 MXN</span>
+  <button id="cartBarBtn">Ver carrito</button>
+</div>
+
+<div class="cart-modal" id="cartModal" role="dialog" aria-label="Mi carrito">
+  <div class="cart-box">
+    <h3>Mi carrito</h3>
+    <div class="sub">Revisa tu pedido y cotízalo por WhatsApp o correo.</div>
+    <div id="cartItems"></div>
+    <div class="cart-total-row"><span>Total</span><span id="cartTotal">$0.00 MXN</span></div>
+    <p class="cart-note">El costo de envío se calcula según tu ubicación. Envío gratuito en la CDMX con una compra mínima de $4,999.99. Los precios están en pesos mexicanos (MXN).</p>
+    <div class="cart-actions">
+      <button class="btn btn-dark" id="cartClose">Seguir comprando</button>
+      <a class="btn btn-orange" id="cartQuote" href="https://wa.me/525572041452" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<a class="wa-float" href="https://wa.me/525572041452" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+
+<script>
+(function(){
+  "use strict";
+  var money = function(n){ return "$" + n.toLocaleString("es-MX",{minimumFractionDigits:2, maximumFractionDigits:2}); };
+
+  /* ---------- Product art (original line illustrations per type) ---------- */
+  function art(kind){
+    var s = 'fill="none" stroke="#33507e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"';
+    var f = 'fill="#f26522"';
+    var paths = {
+      lamp: '<circle cx="50" cy="46" r="20" '+s+'/><circle cx="50" cy="46" r="8" '+f+' stroke="none"/><path d="M30 78h40M38 66h24" '+s+'/><path d="M50 14v8M24 24l6 6M76 24l-6 6" '+s+'/>',
+      down: '<path d="M22 30h56l-8 14H30z" '+s+'/><circle cx="50" cy="60" r="13" '+s+'/><circle cx="50" cy="60" r="5" '+f+' stroke="none"/><path d="M38 84h24" '+s+'/>',
+      foco: '<circle cx="50" cy="42" r="17" '+s+'/><path d="M42 24V14h16v10M43 66h14M45 74h10" '+s+'/><path d="M50 34v16M42 42h16" '+s+'/>',
+      spot: '<path d="M16 22h68" '+s+'/><path d="M50 22v14" '+s+'/><rect x="34" y="36" width="32" height="26" rx="6" '+s+'/><circle cx="50" cy="49" r="7" '+f+' stroke="none"/><path d="M42 62l-6 14M58 62l6 14" '+s+'/>',
+      tape: '<circle cx="50" cy="50" r="28" '+s+'/><circle cx="50" cy="50" r="11" '+s+'/><path d="M72 34c8 2 12 8 12 16" '+s+'/><rect x="76" y="48" width="12" height="18" rx="2" '+f+' stroke="none"/>',
+      rod: '<path d="M50 8v66" '+s+'/><path d="M38 74h24l-12 18z" '+s+'/><path d="M36 22h28M36 34h28" '+s+'/><circle cx="50" cy="14" r="5" '+f+' stroke="none"/>',
+      box: '<rect x="18" y="26" width="64" height="48" rx="4" '+s+'/><path d="M18 40h64M34 26v48" '+s+'/><circle cx="58" cy="57" r="6" '+s+'/>',
+      bar: '<rect x="16" y="40" width="68" height="16" rx="3" '+s+'/><circle cx="28" cy="48" r="3.4" '+f+' stroke="none"/><circle cx="44" cy="48" r="3.4" '+f+' stroke="none"/><circle cx="60" cy="48" r="3.4" '+f+' stroke="none"/><circle cx="74" cy="48" r="3.4" '+f+' stroke="none"/><path d="M24 66h52" '+s+'/>',
+      plate: '<rect x="30" y="14" width="40" height="72" rx="8" '+s+'/><circle cx="50" cy="38" r="8" '+s+'/><path d="M42 62h16M50 58v10" '+s+'/>',
+      switch: '<rect x="30" y="14" width="40" height="72" rx="8" '+s+'/><rect x="41" y="32" width="18" height="30" rx="4" '+s+'/><circle cx="50" cy="47" r="4" '+f+' stroke="none"/>',
+      cable: '<path d="M14 66c14-26 30 8 44-12 8-12 18-10 28-4" '+s+'/><path d="M14 78c14-26 30 8 44-12" '+s+'/><circle cx="82" cy="38" r="10" '+s+'/><circle cx="82" cy="38" r="4" '+f+' stroke="none"/>',
+      spool: '<ellipse cx="50" cy="24" rx="26" ry="8" '+s+'/><path d="M24 24v44c0 4 12 8 26 8s26-4 26-8V24" '+s+'/><ellipse cx="50" cy="46" rx="26" ry="8" '+s+'/><circle cx="50" cy="24" r="4" '+f+' stroke="none"/>',
+      pipe: '<path d="M12 38h56a10 10 0 0 1 10 10v30" '+s+'/><path d="M12 54h44a10 10 0 0 1 6 3" '+s+'/><circle cx="78" cy="84" r="6" '+s+'/>',
+      hub: '<circle cx="50" cy="50" r="24" '+s+'/><circle cx="50" cy="50" r="12" '+s+'/><path d="M50 18v10M50 72v10M18 50h10M72 50h10" '+s+'/><circle cx="50" cy="50" r="4" '+f+' stroke="none"/>',
+      profile: '<path d="M20 24v52M80 24v52M20 38h60M20 62h60" '+s+'/><circle cx="34" cy="50" r="3.4" '+f+' stroke="none"/><circle cx="50" cy="50" r="3.4" '+f+' stroke="none"/><circle cx="66" cy="50" r="3.4" '+f+' stroke="none"/>',
+      clamp: '<path d="M26 30a28 28 0 0 1 48 0v14H26z" '+s+'/><path d="M26 56h48M38 44v26M62 44v26" '+s+'/><rect x="42" y="70" width="16" height="10" rx="2" '+f+' stroke="none"/>',
+      nut: '<path d="M50 16l24 14v28L50 86 26 58V30z" '+s+'/><circle cx="50" cy="51" r="12" '+s+'/>'
+    };
+    return '<svg viewBox="0 0 100 100" aria-hidden="true">' + (paths[kind] || paths.box) + '</svg>';
+  }
+
+  /* ---------- Data ---------- */
+  var P = function(name, price, cat, kind, brand){ return {name:name, price:price, cat:cat, kind:kind, brand:brand||""}; };
+  var products = [
+    /* Novedades + Iluminación */
+    P("LÁMPARA DE PISO EMPOTRABLE 5 W JLEP-5 JWJ",333.66,"iluminacion","lamp","JWJ"),
+    P("LÁMPARA DE PISO SIN ESTACA 12 W JLLE-12N JWJ",239.36,"iluminacion","lamp","JWJ"),
+    P("ARBONTANTE DE PARED 3 W JPAA0301 JWJ",146.07,"iluminacion","lamp","JWJ"),
+    P("LÁMPARA LED DE SOBREPONER 24 W JLSR24 JWJ",328.96,"iluminacion","down","JWJ"),
+    P("LÁMPARA LED DE SOBREPONER 12 W JLSR12 JWJ",161.51,"iluminacion","down","JWJ"),
+    P("DOWNLIGHT DIRIGIBLE 12 W JLB12 JWJ",90.00,"iluminacion","down","JWJ"),
+    P("DOWNLIGHT DIRIGIBLE 6 W JLB6 JWJ",90.00,"iluminacion","down","JWJ"),
+    P("DOWNLIGHT LED SLIM 9 W JLPR9 JWJ",123.52,"iluminacion","down","JWJ"),
+    P("DOWNLIGHT LED SLIM 6 W JLPR6 JWJ",92.63,"iluminacion","down","JWJ"),
+    P("FOCO LED 48 W JLT-48 JWJ",274.33,"iluminacion","foco","JWJ"),
+    P("FOCO LED 40 W JLT-40 JWJ",186.44,"iluminacion","foco","JWJ"),
+    P("LÁMPARA SPOT RIEL AVOIR TECNOLITE",629.28,"iluminacion","spot","TECNOLITE"),
+    /* Lo más buscado (extra) */
+    P("CINTA PARA AISLAR DE VINIL NEGRO, TEMFLEX 1600",38.90,"accesorios","tape","TEMFLEX"),
+    P("VARILLA TIPO COPPERWELD 1/2\" x 3.00 m S/PROTOCOLO, AME1/2-3E AMESA",308.95,"tierras","rod","AMESA"),
+    P("REGISTRO DE FIBRA DE VIDRIO TIPO ALBAÑAL 31 X 90 cm, AME149 AMESA",2201.17,"gabinetes-cajas","box","AMESA"),
+    P("KIT BARRA UNIÓN Cu 1/4\" x 2\" x 7 7/8\", TGBUSG10-FA TOTAL GROUND",1522.01,"tierras","bar","TOTAL GROUND"),
+    P("TAPÓN CIEGO ANTRACITA, N2100AN ZENIT",60.20,"placas","plate","ZENIT"),
+    P("APAGADOR ESCALERA ANTRACITA, N2102AN ZENIT",199.39,"placas","switch","ZENIT"),
+    /* Cables */
+    P("CABLE THW-LS/THHW-LS RoHS 12 AWG ROJO IUSA",1893.90,"cables","spool","IUSA"),
+    P("CABLE AL DRS XLP CUÁDRUPLEX 3 x 350 KCM + 1 x 4/0 AWG, VIAKON (PRECIO POR METRO)",625.90,"cables","cable","VIAKON"),
+    P("CABLE AL DRS XLP CUÁDRUPLEX 3 x 3/0 + 1 x 1/0 AWG, VIAKON (PRECIO POR METRO)",249.90,"cables","cable","VIAKON"),
+    P("CABLE AL DRS XLP CUÁDRUPLEX 3 x 1/0 + 1 x 2 AWG, VIAKON (PRECIO POR METRO)",178.90,"cables","cable","VIAKON"),
+    P("CABLE DE ALUMINIO XLP-RA 15 KV 3/0 AWG, VIAKON (PRECIO POR METRO)",188.90,"cables","cable","VIAKON"),
+    P("CABLE DE ALUMINIO XLP-RA 15 KV 1/0 AWG, VIAKON (PRECIO POR METRO)",146.90,"cables","cable","VIAKON"),
+    P("CABLE CU DESNUDO 2/0 AWG KOBREX (POR METRO)",323.90,"cables","cable","KOBREX"),
+    P("CABLE CU DESNUDO 1/0 AWG KOBREX (POR METRO)",261.90,"cables","cable","KOBREX"),
+    P("CABLE CU DESNUDO 2 AWG KOBREX (POR METRO)",160.90,"cables","cable","KOBREX"),
+    P("CABLE CU DESNUDO 4 AWG KOBREX (POR METRO)",100.90,"cables","cable","KOBREX"),
+    P("CABLE CU DESNUDO 6 AWG KOBREX (POR METRO)",63.90,"cables","cable","KOBREX"),
+    P("CABLE DE Cu DESNUDO 2/0 AWG, POR METRO, CONDUMEX",312.90,"cables","cable","CONDUMEX"),
+    /* Tubería */
+    P("CONECTOR HUB TIPO MYERS 1\" (25 mm) ANCLO",115.28,"tuberia","hub","ANCLO"),
+    P("CONECTOR HUB TIPO MYERS 3/4\" (19 mm) ANCLO",75.61,"tuberia","hub","ANCLO"),
+    P("CONECTOR HUB TIPO MYERS 1/2\" (13 mm) ANCLO",59.99,"tuberia","hub","ANCLO"),
+    P("PERFIL UNICANAL PERFORADO C16 - VERDE 4 x 4 cm x 3.00 m UOE4X4 ANCLO",397.52,"tuberia","profile","ANCLO"),
+    P("PERFIL UNICANAL PERFORADO C16 - VERDE 4 x 2 cm x 3.00 m UOE4X2 ANCLO",286.96,"tuberia","profile","ANCLO"),
+    P("PERFIL UNICANAL SÓLIDO C16 - VERDE 4 x 4 cm x 3.00 m USE4X4 ANCLO",397.52,"tuberia","profile","ANCLO"),
+    P("PERFIL UNICANAL SÓLIDO C16 - VERDE 4 x 2 cm x 3.00 m USE4X2 ANCLO",302.81,"tuberia","profile","ANCLO"),
+    P("CONTRATUERCA CUERDA NPS 32 mm (1 1/4\"), CON-X",4.98,"tuberia","nut","CON-X"),
+    P("ABRAZADERA UNICANAL 32 mm (1 1/4\")",16.01,"tuberia","clamp","ANCLO"),
+    P("ABRAZADERA UNICANAL 25 mm (1\")",10.17,"tuberia","clamp","ANCLO"),
+    P("ABRAZADERA UNICANAL 19 mm (3/4\")",9.62,"tuberia","clamp","ANCLO"),
+    P("ABRAZADERA UNICANAL 13 mm (1/2\")",7.72,"tuberia","clamp","ANCLO")
+  ];
+  products.forEach(function(p,i){ p.id = i; });
+
+  var novedades = [products[0], products[1]];
+  var buscadoNames = [
+    "CINTA PARA AISLAR DE VINIL NEGRO, TEMFLEX 1600",
+    "VARILLA TIPO COPPERWELD 1/2\" x 3.00 m S/PROTOCOLO, AME1/2-3E AMESA",
+    "REGISTRO DE FIBRA DE VIDRIO TIPO ALBAÑAL 31 X 90 cm, AME149 AMESA",
+    "KIT BARRA UNIÓN Cu 1/4\" x 2\" x 7 7/8\", TGBUSG10-FA TOTAL GROUND",
+    "LÁMPARA LED DE SOBREPONER 24 W JLSR24 JWJ",
+    "DOWNLIGHT DIRIGIBLE 12 W JLB12 JWJ",
+    "TAPÓN CIEGO ANTRACITA, N2100AN ZENIT",
+    "APAGADOR ESCALERA ANTRACITA, N2102AN ZENIT"
+  ];
+  var buscado = buscadoNames.map(function(n){ return products.find(function(p){ return p.name===n; }); }).filter(Boolean);
+
+  var catInfo = {
+    "iluminacion": {title:"Iluminación", desc:"Iluminación comercial, industrial y residencial: lámparas, downlights, focos LED y spots de riel."},
+    "cables": {title:"Cables", desc:"Cables de baja y media tensión, desnudo, uso rudo y duplex (POT) de las marcas IUSA, Viakon, Kobrex y Condumex. Varios precios son por metro."},
+    "tuberia": {title:"Tubería y Canalización", desc:"Tubo conduit pared delgada y gruesa, tubos flexibles, PVC, perfiles unicanal y accesorios de soportería Anclo."},
+    "accesorios": {title:"Accesorios para Instalación Eléctrica", desc:"Cinchos, cintas, fusibles, taquetes y conectores, empalmes y terminales termocontráctiles, fotoceldas, sensores y medición."},
+    "gabinetes-cajas": {title:"Gabinetes, Cajas, Registros y Accesorios", desc:"Cajas, registros y accesorios, condulets, gabinetes Himel y bases de medidor."},
+    "gabinetes-tableros": {title:"Gabinetes & Tableros", desc:"Gabinetes para interruptores PowerPact y tableros de alumbrado BTN, NF y NQ."},
+    "centros-carga": {title:"Centros de Carga y Dispositivos de Protección", desc:"Centros de carga, centros de carga QO, interruptores de seguridad, breakers atornillables y enchufables e interruptores industriales HDA, HDL, JDA y JDL."},
+    "tierras": {title:"Sistema de Tierras", desc:"Conexiones exotérmicas, compuestos, conectores mecánicos y a compresión, electrodos (varillas) y barras de tierra."},
+    "transformadores": {title:"Transformadores", desc:"Transformadores tipo pedestal y seco, y accesorios para redes subterráneas Elastimold y Chardon."},
+    "placas": {title:"Placas, Contactos & Artefactos de Conexión", desc:"Bticino (Quinziño Go, Living Light), Estevez (Status, Zenit), dispositivos Eaton Arrow Hart y Hubbell Wiring Device-Kellems."}
+  };
+
+  var families = [
+    {key:"tuberia", name:"Tubería y Canalización", subs:"Tubo Conduit Pared Delgada · Tubo Conduit Pared Gruesa · Tubos Flexibles Metálicos y Plásticos (Tubo Flexible, Tubo Licuatite, Tubos Corrugados) · Tubo de PVC (Ligero, Pesado) · Perfiles · Accesorios & Soportería"},
+    {key:"cables", name:"Cables", subs:"Baja Tensión · Media Tensión · Desnudo · Uso Rudo · Cable Duplex (POT)"},
+    {key:"gabinetes-cajas", name:"Gabinetes, Cajas, Registros y Accesorios", subs:"Cajas, Registros y Accesorios · Condulets · Gabinetes Himel · Bases de Medidor"},
+    {key:"accesorios", name:"Accesorios para Instalación Eléctrica", subs:"Cinchos · Cintas · Fusibles · Taquetes & Conectores · Empalmes & Terminales Termocontráctiles · Fotoceldas & Sensores de Movimiento · Medición"},
+    {key:"gabinetes-tableros", name:"Gabinetes & Tableros", subs:"Gabinetes para Interruptores PowerPact · Tableros (Alumbrado BTN, Alumbrado NF, Alumbrado NQ)"},
+    {key:"centros-carga", name:"Centros de Carga y Dispositivos Protección", subs:"Centros de Carga · Centros de Carga QO · Interruptores de Seguridad · Interruptores (Breakers) (Atornillables, Enchufables) · Interruptores Industriales (HDA, HDL, JDA, JDL)"},
+    {key:"tierras", name:"Sistema de Tierras", subs:"Conexiones Exotérmicas · Compuestos · Conectores Mecánicos · Conectores a Compresión · Electrodos (Varillas) & Barras de Tierra"},
+    {key:"transformadores", name:"Transformadores", subs:"Pedestal · Seco · Accesorios para Redes Subterráneas (Elastimold, Chardon)"},
+    {key:"iluminacion", name:"Iluminación", subs:"Comercial · Industrial · Residencial"},
+    {key:"placas", name:"Placas, Contactos & Artefactos de Conexión", subs:"Bticino (Quinziño Go, Living Light) · Estevez (Status, Zenit) · Dispositivos de Entrada Recta (Eaton Arrow Hart) · Dispositivos con Seguro de Media Vuelta (Eaton Arrow Hart, Hubbell Wiring Device-Kellems) · Placas Uso Industrial & Comercial (Eaton Arrow Hart)"}
+  ];
+
+  /* ---------- Rendering ---------- */
+  function esc(t){ return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;"); }
+  function cardHTML(p, tag){
+    return '<article class="card"><div class="art">' + (tag ? '<span class="tag">'+tag+'</span>' : '') + art(p.kind) +
+      '</div><div class="body"><div class="brandline">'+esc(p.brand||"Electrum")+'</div><h3>'+esc(p.name)+'</h3>' +
+      '<div class="price">'+money(p.price)+' <small>MXN</small></div>' +
+      '<button class="addbtn" data-add="'+p.id+'">Agregar al carrito</button></div></article>';
+  }
+  function renderGrid(el, list, tag){
+    el.innerHTML = list.map(function(p){ return cardHTML(p, tag); }).join("");
+  }
+  renderGrid(document.getElementById("gridNovedades"), novedades, "Nuevo");
+  renderGrid(document.getElementById("gridBuscado"), buscado, "");
+
+  document.getElementById("brandStrip").innerHTML = [
+    ["SQUARE D","by Schneider Electric","blue"],["ERICO","CADWELD","red"],["IUSA","","teal"],["CONDUMEX","","blue"],
+    ["VIAKON","",""],["ANCLO","","red"],["TECNOLITE","","teal"],["HUBBELL","","blue"],["KOBREX","",""],["BTICINO","","red"]
+  ].map(function(b){ return '<span class="brand-chip '+b[2]+'">'+b[0]+(b[1]?'<small>'+b[1]+'</small>':'')+'</span>'; }).join("");
+
+  document.getElementById("famGrid").innerHTML = families.map(function(f){
+    return '<div class="fam"><h3>'+esc(f.name)+'</h3><p>'+esc(f.subs)+'</p><button data-cat="'+f.key+'">Ver productos</button></div>';
+  }).join("");
+
+  document.getElementById("dropPanel").innerHTML = families.map(function(f){
+    return '<a href="#" data-cat="'+f.key+'">'+esc(f.name)+'</a><span class="subs">'+esc(f.subs)+'</span>';
+  }).join("");
+
+  var catalogs = [
+    ["Catálogos Generales Electrum","Material Básico — el catálogo esencial de material eléctrico."],
+    ["Catálogos Generales Electrum","Sistemas y Protección — tableros, interruptores y protección."],
+    ["Anclo","Tubería, canalización, perfiles unicanal y soportería."],
+    ["Cadweld Erico","Conexiones exotérmicas y sistema de tierras."],
+    ["Catusa","Canalización y accesorios de instalación."],
+    ["Condumex","Cables de energía, baja y media tensión."],
+    ["Square D","Centros de carga, tableros e interruptores."],
+    ["Hubbell & Burndy","Conectores, dispositivos de conexión y accesorios."],
+    ["Tecnolite","Iluminación residencial, comercial e industrial."],
+    ["Rymco & Poliflex","Tubería y canalización flexible."],
+    ["Otras Líderes del Sector","Más marcas del catálogo Electrum CDMX."]
+  ];
+  document.getElementById("catGrid").innerHTML = catalogs.map(function(c){
+    var msg = encodeURIComponent("Hola, me interesa el catálogo de " + c[0] + " (" + c[1] + ")");
+    return '<div class="cat-card"><h3>'+esc(c[0])+'</h3><p>'+esc(c[1])+'</p><a href="https://wa.me/525572041452?text='+msg+'" target="_blank" rel="noopener">Solicitar catálogo →</a></div>';
+  }).join("");
+
+  /* ---------- Navigation ---------- */
+  var pages = ["home","cat","quienes","comprar","contacto","faq","catalogos"];
+  function showPage(id){
+    pages.forEach(function(p){ document.getElementById("page-"+p).classList.toggle("on", p===id); });
+    document.querySelectorAll(".menu a[data-nav]").forEach(function(a){ a.classList.toggle("active", a.getAttribute("data-nav")===id); });
+    document.getElementById("mainMenu").classList.remove("open");
+    document.getElementById("dropLi").classList.remove("open");
+    window.scrollTo({top:0, behavior:"smooth"});
+  }
+  function showCategory(key, titleOverride, descOverride, listOverride){
+    var info = catInfo[key] || {title: titleOverride || "Productos", desc: descOverride || ""};
+    var list = listOverride || products.filter(function(p){ return p.cat===key; });
+    document.getElementById("catTitle").textContent = titleOverride || info.title;
+    document.getElementById("catCrumb").textContent = titleOverride || info.title;
+    document.getElementById("catDesc").textContent = descOverride || info.desc;
+    renderGrid(document.getElementById("gridCat"), list, "");
+    document.getElementById("catEmpty").style.display = list.length ? "none" : "block";
+    if(!list.length && catInfo[key]){
+      document.getElementById("catEmpty").textContent = "Esta familia se cotiza sobre pedido. Escríbenos por WhatsApp al 55 7204 1452 o a cotizacion@electrumcdmx.es y te enviamos precio y disponibilidad hoy mismo.";
+      document.getElementById("catEmpty").style.display = "block";
+    }
+    showPage("cat");
+  }
+  document.addEventListener("click", function(e){
+    var nav = e.target.closest("[data-nav]");
+    if(nav){ e.preventDefault(); showPage(nav.getAttribute("data-nav")); return; }
+    var cat = e.target.closest("[data-cat]");
+    if(cat){ e.preventDefault(); showCategory(cat.getAttribute("data-cat")); return; }
+    var add = e.target.closest("[data-add]");
+    if(add){ addToCart(parseInt(add.getAttribute("data-add"),10), add); }
+  });
+  document.getElementById("dropBtn").addEventListener("click", function(e){
+    e.stopPropagation();
+    document.getElementById("dropLi").classList.toggle("open");
+  });
+  document.addEventListener("click", function(e){
+    if(!e.target.closest("#dropLi")) document.getElementById("dropLi").classList.remove("open");
+  });
+  document.getElementById("burger").addEventListener("click", function(){
+    document.getElementById("mainMenu").classList.toggle("open");
+  });
+
+  /* ---------- Search ---------- */
+  function norm(t){ return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""); }
+  document.getElementById("searchForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var q = norm(document.getElementById("searchInput").value.trim());
+    if(!q) return;
+    var hits = products.filter(function(p){ return norm(p.name + " " + p.brand).indexOf(q) !== -1; });
+    showCategory(null, "Resultados para: " + document.getElementById("searchInput").value.trim(),
+      hits.length ? hits.length + " producto(s) encontrado(s) en el catálogo." : "", hits);
+    if(!hits.length) document.getElementById("catEmpty").style.display = "block";
+  });
+
+  /* ---------- Cart (in-memory) ---------- */
+  var cart = {}; /* id -> qty */
+  function cartCount(){ return Object.keys(cart).reduce(function(s,k){ return s+cart[k]; },0); }
+  function cartTotal(){ return Object.keys(cart).reduce(function(s,k){ return s + products[k].price*cart[k]; },0); }
+  function refreshCart(){
+    var n = cartCount(), t = cartTotal();
+    document.getElementById("cartCount").textContent = n;
+    document.getElementById("cartBarText").textContent = n + (n===1?" producto · ":" productos · ") + "Total: " + money(t) + " MXN";
+    document.getElementById("cartBar").classList.toggle("on", n>0);
+    var box = document.getElementById("cartItems");
+    if(!n){ box.innerHTML = '<p style="color:var(--muted);font-size:14px">Tu carrito está vacío. Agrega productos con el botón “Agregar al carrito”.</p>'; }
+    else{
+      box.innerHTML = Object.keys(cart).map(function(k){
+        var p = products[k];
+        return '<div class="cart-item"><div><b>'+esc(p.name)+'</b><br><span style="color:var(--muted)">'+cart[k]+' × '+money(p.price)+'</span></div><div style="text-align:right"><div>'+money(p.price*cart[k])+'</div><button class="rm" data-rm="'+k+'">Quitar</button></div></div>';
+      }).join("");
+    }
+    document.getElementById("cartTotal").textContent = money(t) + " MXN";
+    var lines = Object.keys(cart).map(function(k){ return "• " + products[k].name + " x" + cart[k] + " — " + money(products[k].price*cart[k]); });
+    document.getElementById("cartQuote").href = "https://wa.me/525572041452?text=" + encodeURIComponent("Hola, quiero cotizar estos productos de Electrum CDMX:\n" + lines.join("\n") + "\nTotal: " + money(t) + " MXN");
+  }
+  function addToCart(id, btn){
+    cart[id] = (cart[id]||0) + 1;
+    refreshCart();
+    if(btn){ var old = btn.textContent; btn.textContent = "✓ Agregado"; btn.classList.add("added"); setTimeout(function(){ btn.textContent = old; btn.classList.remove("added"); }, 1100); }
+  }
+  document.getElementById("cartItems").addEventListener("click", function(e){
+    var rm = e.target.closest("[data-rm]");
+    if(rm){ delete cart[rm.getAttribute("data-rm")]; refreshCart(); }
+  });
+  function openCart(){ refreshCart(); document.getElementById("cartModal").classList.add("on"); }
+  document.getElementById("cartLink").addEventListener("click", function(e){ e.preventDefault(); openCart(); });
+  document.getElementById("cartBarBtn").addEventListener("click", openCart);
+  document.getElementById("cartClose").addEventListener("click", function(){ document.getElementById("cartModal").classList.remove("on"); });
+  document.getElementById("cartModal").addEventListener("click", function(e){ if(e.target===this) this.classList.remove("on"); });
+  refreshCart();
+
+  /* ---------- Contact form -> mailto ---------- */
+  document.getElementById("contactForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var f = new FormData(this);
+    var body = "Nombre: " + f.get("nombre") + "\nCorreo: " + f.get("correo") + "\nTeléfono: " + (f.get("telefono")||"") + "\n\nMensaje:\n" + f.get("mensaje");
+    document.getElementById("formOk").classList.add("on");
+    window.location.href = "mailto:cotizacion@electrumcdmx.es?subject=" + encodeURIComponent("Cotización — " + f.get("nombre")) + "&body=" + encodeURIComponent(body);
+  });
+
+  /* ---------- Rotating top bar ---------- */
+  var msgs = [
+    "MATERIAL ELÉCTRICO DE MEDIA Y BAJA TENSIÓN | COTIZA EN LÍNEA",
+    "¡TUS IDEAS, NUESTRAS SOLUCIONES! COTIZA Y COMPRA EN UN SOLO CLIC A cotizacion@electrumcdmx.es",
+    "OPTIMIZA TU EXPERIENCIA DE COMPRA: ENVÍO GRATUITO EN LA CDMX CON UNA COMPRA MÍNIMA DE $ 4,999.99"
+  ];
+  var mi = 0, topEl = document.getElementById("topMsg");
+  setInterval(function(){
+    topEl.classList.add("fade");
+    setTimeout(function(){ mi = (mi+1)%msgs.length; topEl.textContent = msgs[mi]; topEl.classList.remove("fade"); }, 460);
+  }, 4200);
+})();
+</script>
+</body>
+</html>
