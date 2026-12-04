@@ -341,6 +341,7 @@
     document.getElementById("cartCount").textContent = n;
     document.getElementById("cartBarText").textContent = n + (n===1?" producto · ":" productos · ") + "Total: " + money(t) + " MXN";
     document.getElementById("cartBar").classList.toggle("on", n>0);
+    document.body.classList.toggle("cart-on", n>0);
     var box = document.getElementById("cartItems");
     if(!n){ box.innerHTML = '<p style="color:var(--muted);font-size:14px">Tu cotización está vacía. Agrega productos con el botón “Cotizar” o “Agregar a Cotización”.</p>'; }
     else{
