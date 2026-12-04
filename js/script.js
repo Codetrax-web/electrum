@@ -76,7 +76,8 @@
       : art(fallbackKind[p.cat] || "box");
     return '<article class="card"><div class="art" data-detail="'+esc(p.id)+'">' + img +
       '</div><div class="body"><h3 data-detail="'+esc(p.id)+'">'+esc(p.nombre)+'</h3>' +
-      '<div class="price">'+money(p.price)+' <small>MXN</small></div></div></article>';
+      '<div class="price">'+money(p.price)+' <small>MXN</small></div>' +
+      '<button type="button" class="btn btn-ficha" data-ficha="Catalogos/'+esc(p.id)+'.pdf">↓ Ficha técnica</button></div></article>';
   }
   function renderGrid(el, list){
     el.innerHTML = list.map(function(p){ return cardHTML(p); }).join("");
@@ -231,7 +232,42 @@
     if(window.location.hash === "#/" || window.location.hash === ""){ showPage("home"); }
   }
   window.addEventListener("hashchange", routeFromHash);
+
+  /* ---------- Ficha técnica (PDF en Catalogos/<id>.pdf) ---------- */
+  var toastTimer = null;
+  function showToast(msg){
+    var t = document.getElementById("toast");
+    if(!t) return;
+    t.textContent = msg;
+    t.classList.add("on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove("on"); }, 4500);
+  }
+  function openFicha(url, btn){
+    var label = btn ? btn.innerHTML : "";
+    if(btn){ btn.disabled = true; btn.textContent = "Buscando…"; }
+    fetch(url, {method:"HEAD"}).then(function(r){
+      if(r && r.ok){
+        var a = document.createElement("a");
+        a.href = url;
+        a.download = url.split("/").pop();
+        a.rel = "noopener";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+      } else {
+        showToast("La ficha técnica de este producto aún no está disponible. Pídela por WhatsApp al 55 7204 1452.");
+      }
+    }).catch(function(){
+      showToast("No se pudo abrir la ficha técnica. Pídela por WhatsApp al 55 7204 1452.");
+    }).finally(function(){
+      if(btn){ btn.disabled = false; btn.innerHTML = label; }
+    });
+  }
+
   document.addEventListener("click", function(e){
+    var fic = e.target.closest("[data-ficha]");
+    if(fic){ e.preventDefault(); openFicha(fic.getAttribute("data-ficha"), fic); return; }
     var nav = e.target.closest("[data-nav]");
     if(nav){ e.preventDefault(); closeDetail(); showPage(nav.getAttribute("data-nav")); return; }
     var cat = e.target.closest("[data-cat]");
@@ -363,6 +399,7 @@
             '<a class="btn btn-wa" id="mWaBtn" href="#" target="_blank" rel="noopener">Cotizar por WhatsApp</a>' +
             '<a class="btn btn-mail" id="mMailBtn" href="#">Cotizar por correo</a>' +
           '</div>' +
+          '<button type="button" class="btn btn-ficha" data-ficha="Catalogos/'+esc(p.id)+'.pdf">↓ Ficha técnica</button>' +
           '<p class="m-note">Tus datos cuidados durante toda la compra.</p>' +
           '<p class="m-note">Envíos 100% asegurados a toda la República Mexicana.</p>' +
           '<div class="m-details" id="mDetails" hidden>' +

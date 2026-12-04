@@ -111,6 +111,23 @@ donde viven las imágenes originales. Para autoalojarlas:
 3. Si una imagen no carga, la tarjeta muestra una ilustración de respaldo en
    lugar de romperse.
 
+### Fichas técnicas (PDF)
+
+Cada tarjeta de producto y su detalle tienen un botón "Ficha técnica" que
+descarga el PDF del producto. Para que funcione, sube el PDF a la carpeta
+`Catalogos/` con el nombre del id del producto:
+
+```
+Catalogos/iluminacion-01.pdf
+Catalogos/cables-03.pdf
+```
+
+El id es el mismo que aparece en `data/*.json` y en la ficha del producto
+(SKU). El botón revisa si el archivo existe: si está, lo descarga; si todavía
+no se ha subido, avisa que aún no está disponible y sugiere pedirlo por
+WhatsApp. No hay que tocar el código cuando se suba un PDF nuevo: en cuanto
+el archivo esté en `Catalogos/` con el nombre correcto, el botón ya funciona.
+
 ## Desarrollo local
 
 El sitio ya no depende de `fetch()` para el catálogo (va incluido en

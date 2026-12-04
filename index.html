@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light" />
 <link rel="icon" href="data:," />
 <title>Electrum CDMX — Material Eléctrico de Baja y Media Tensión</title>
-<link rel="stylesheet" href="css/styles.css?v=3" />
+<link rel="stylesheet" href="css/styles.css?v=4" />
 </head>
 <body>
 
@@ -121,15 +121,23 @@
   <div class="page" id="page-quienes">
     <div class="wrap">
       <div class="page-head"><h2>Quiénes Somos</h2><p>Electrum CDMX — Potencia y Precisión en Cada Proyecto</p></div>
-      <div class="prose">
-        <p>Somos especialistas en la comercialización de material eléctrico de baja y media tensión. Operamos bajo un modelo de atención 100% en línea, pensado para contratistas, instaladores, industria y comercio que necesitan material confiable, a tiempo y con respaldo técnico.</p>
-        <h3>Nuestra misión</h3>
-        <p>Suministrar material eléctrico de forma eficiente, con logística Just-in-Time que reduce tiempos de espera y mantiene tus proyectos en marcha: el material correcto, en el momento correcto, con cotización formal y seguimiento en cada pedido.</p>
-        <h3>Nuestra visión</h3>
-        <p>Ser el referente nacional líder en el sector eléctrico, reconocidos por la precisión de nuestro servicio, la amplitud de nuestro catálogo y la confianza de los profesionales que construyen la infraestructura eléctrica del país.</p>
-        <h3>Qué nos distingue</h3>
-        <p>Trabajamos con las marcas que el sector ya conoce — Square D, ERICO CADWELD, IUSA, Condumex, Viakon, Anclo, Tecnolite, Hubbell y más — y acompañamos cada compra con asesoría técnica especializada, de la cotización a la entrega.</p>
-        <div class="hero-cta" style="justify-content:flex-start">
+      <div class="about-intro">
+        <div class="about-img"><img src="assets/img/Elec_Azul.1.png" alt="Mascota de Electrum CDMX, electricista con casco y cable" loading="lazy"></div>
+        <div class="prose">
+          <p>Somos especialistas en la comercialización de material eléctrico de baja y media tensión. Operamos bajo un modelo de atención 100% en línea, pensado para contratistas, instaladores, industria y comercio que necesitan material confiable, a tiempo y con respaldo técnico.</p>
+          <p>Trabajamos con las marcas que el sector ya conoce — Square D, ERICO CADWELD, IUSA, Condumex, Viakon, Anclo, Tecnolite, Hubbell y más — y acompañamos cada compra con asesoría técnica especializada, de la cotización a la entrega.</p>
+          <p>Sin tienda física y sin vueltas: cotizas por WhatsApp o correo, pagas de forma segura y recibes tu material en toda la República Mexicana, con envío gratuito en la CDMX a partir de $4,999.99.</p>
+        </div>
+      </div>
+      <div class="about-cards">
+        <div class="about-card"><h3>Nuestra misión</h3><p>Suministrar material eléctrico de forma eficiente, con logística Just-in-Time que reduce tiempos de espera y mantiene tus proyectos en marcha: el material correcto, en el momento correcto, con cotización formal y seguimiento en cada pedido.</p></div>
+        <div class="about-card"><h3>Nuestra visión</h3><p>Ser el referente nacional líder en el sector eléctrico, reconocidos por la precisión de nuestro servicio, la amplitud de nuestro catálogo y la confianza de los profesionales que construyen la infraestructura eléctrica del país.</p></div>
+        <div class="about-card"><h3>Qué nos distingue</h3><p>Marcas originales, precios claros en pesos con IVA incluido, asesoría técnica de la cotización a la entrega y envíos asegurados a toda la República Mexicana.</p></div>
+      </div>
+      <div class="about-seal">
+        <img src="assets/img/Sello.png" alt="Electrum" loading="lazy">
+        <div class="about-seal-txt"><h3>Energía confiable para tus proyectos</h3><p>Especialistas en soluciones de baja y media tensión.</p></div>
+        <div class="hero-cta">
           <a class="btn btn-orange" href="https://wa.me/525572041452" target="_blank" rel="noopener">Cotizar mi proyecto</a>
           <button class="btn btn-dark" data-nav="catalogos">Ver catálogos por marca</button>
         </div>
@@ -308,6 +316,8 @@
 <div class="modal" id="detailModal" role="dialog" aria-modal="true" aria-label="Detalle del producto">
   <div class="modal-box" id="detailBox"></div>
 </div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="js/catalog-data.js"></script>
 <script src="js/brand-banners.js"></script>
