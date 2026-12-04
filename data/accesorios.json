@@ -1,0 +1,124 @@
+{
+  "categoria": {
+    "id": "accesorios",
+    "nombre": "Accesorios para Instalación Eléctrica",
+    "corto": "Accesorios",
+    "descripcion": "Cinchos, cintas, fusibles, taquetes y conectores, empalmes y terminales termocontráctiles, fotoceldas, sensores y medición.",
+    "subcategorias": [
+      "Cinchos",
+      "Cintas",
+      "Fusibles",
+      "Taquetes & Conectores",
+      "Empalmes & Terminales Termocontráctiles",
+      "Fotoceldas & Sensores de Movimiento",
+      "Medición"
+    ]
+  },
+  "productos": [
+    {
+      "id": "accesorios-01",
+      "nombre": "CINTA PARA AISLAR DE PVC COLOR NEGRO, NITTO",
+      "precio": 45.9,
+      "moneda": "MXN",
+      "marca": "NITTO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cinta-nitto-negro-8095bf2f9ed70b3d8517134696667567-480-0.webp"
+    },
+    {
+      "id": "accesorios-02",
+      "nombre": "DETECTOR DE VOLTAJE CON LINTERNA FLUKE LVD2",
+      "precio": 2333.51,
+      "moneda": "MXN",
+      "marca": "FLUKE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/fluke-lvd2-89d93c254f2790c67e17828388712450-480-0.webp"
+    },
+    {
+      "id": "accesorios-03",
+      "nombre": "MULTÍMETRO DIGITAL FLUKE 17Bplus",
+      "precio": 11254.98,
+      "moneda": "MXN",
+      "marca": "FLUKE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/17b-plus_fluke-58eef9bbd9c673212f17828344734853-480-0.webp"
+    },
+    {
+      "id": "accesorios-04",
+      "nombre": "MULTÍMETRO DIGITAL PARA ELECTRICISTAS FLUKE 117",
+      "precio": 11254.98,
+      "moneda": "MXN",
+      "marca": "FLUKE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/fluke-117-7469af6d772efed69717827789819689-480-0.webp"
+    },
+    {
+      "id": "accesorios-05",
+      "nombre": "MULTÍMETRO DIGITAL DE BOLSILLO CAT III FLUKE 107",
+      "precio": 5697.42,
+      "moneda": "MXN",
+      "marca": "FLUKE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/fluke-107_i-a8353c4f467abf4fd317827770351354-480-0.webp"
+    },
+    {
+      "id": "accesorios-06",
+      "nombre": "SENSOR DE MOVIMIENTO 180° INFRARROJO MULTIPOSICIÓN SM-16F-S TL APPS",
+      "precio": 126.68,
+      "moneda": "MXN",
+      "marca": "TL APPS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/sm-16f-s_tl-apps-1e9dc00cf3ff4cfb5617827589894029-480-0.webp"
+    },
+    {
+      "id": "accesorios-07",
+      "nombre": "SENSOR DE MOVIMIENTO 360° INFRARROJO CON 3 SENSORES SM-360-TS-N TL APPS",
+      "precio": 226.37,
+      "moneda": "MXN",
+      "marca": "TL APPS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/sm-360-ts-n_ii_tl-apps-53cd0b2645c451c7ec17827578985247-480-0.webp"
+    },
+    {
+      "id": "accesorios-08",
+      "nombre": "SENSOR DE MOVIMIENTO 360° INFRARROJO CON UN SENSOR SM-360-1S-N TL APPS",
+      "precio": 115.06,
+      "moneda": "MXN",
+      "marca": "TL APPS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/sm-360-1s-n_tl-apps-4027a3562b85ef64a317827573619431-480-0.webp"
+    },
+    {
+      "id": "accesorios-09",
+      "nombre": "SENSOR DE MOVIMIENTO INTELIGENTE WiFi SM03WVCDBTCW AWARE TECNOLITE",
+      "precio": 318.08,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/sm03wvcdbtcw-pt02-75f8f25a298222b84317827546625526-480-0.webp"
+    },
+    {
+      "id": "accesorios-10",
+      "nombre": "MÉNSULA GALVANIZADA CON TORNILLO 9900 TORK",
+      "precio": 29.9,
+      "moneda": "MXN",
+      "marca": "TORK",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/mensula-para-fotocelda-349fe0a3dd2d8c7e7c17821747086999-480-0.webp"
+    },
+    {
+      "id": "accesorios-11",
+      "nombre": "RECPTÁCULO CON CABLE CAL. 14 AWG DE 25 CM LONGITUD, 2224-1 TORK",
+      "precio": 54.9,
+      "moneda": "MXN",
+      "marca": "TORK",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/2224-1-dec1c2f297a358a78917821737396929-480-0.webp"
+    },
+    {
+      "id": "accesorios-12",
+      "nombre": "FOTOCELDA 220 V 1500 W 1800 VA, 2024 TORK",
+      "precio": 116.9,
+      "moneda": "MXN",
+      "marca": "TORK",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/2024_tork-e15e500b76967c969217821726383232-480-0.webp"
+    },
+    {
+      "id": "accesorios-13",
+      "nombre": "CINTA PARA AISLAR DE VINIL NEGRO, TEMFLEX 1600",
+      "precio": 38.9,
+      "moneda": "MXN",
+      "marca": "TEMFLEX",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/1600-negro-ad8670e8de67b32a1717697963336497-480-0.webp",
+      "destacado": true
+    }
+  ]
+}

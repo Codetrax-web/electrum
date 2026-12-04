@@ -10,7 +10,8 @@
       "Tubo de PVC",
       "Perfiles",
       "Accesorios & Soportería"
-    ]
+    ],
+    "corto": "Tubería"
   },
   "productos": [
     {
@@ -19,8 +20,7 @@
       "precio": 115.28,
       "moneda": "MXN",
       "marca": "ANCLO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/conector-hub-anclo-bf9cca3fe15701b7d917852902510600-480-0.webp",
-      "destacado": true
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/conector-hub-anclo-bf9cca3fe15701b7d917852902510600-480-0.webp"
     },
     {
       "id": "tuberia-02",
@@ -28,8 +28,7 @@
       "precio": 75.61,
       "moneda": "MXN",
       "marca": "ANCLO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/conector-hub-anclo-d1ee5647b830222a4c17852901039615-480-0.webp",
-      "destacado": true
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/conector-hub-anclo-d1ee5647b830222a4c17852901039615-480-0.webp"
     },
     {
       "id": "tuberia-03",

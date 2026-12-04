@@ -8,7 +8,8 @@
       "Tableros Alumbrado BTN",
       "Tableros Alumbrado NF",
       "Tableros Alumbrado NQ"
-    ]
+    ],
+    "corto": "Tableros"
   },
   "productos": [
     {
@@ -17,8 +18,7 @@
       "precio": 15328.5,
       "moneda": "MXN",
       "marca": "BTICINO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/btn41l16030s-bticino-1a4e4b2d6ae0fac40c17418179365518-480-0.webp",
-      "destacado": true
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/btn41l16030s-bticino-1a4e4b2d6ae0fac40c17418179365518-480-0.webp"
     },
     {
       "id": "tableros-02",
@@ -26,8 +26,7 @@
       "precio": 14895.49,
       "moneda": "MXN",
       "marca": "BTICINO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/btn4125l-20s-bticino-3b0a2c224697e65f3e17418179087854-480-0.webp",
-      "destacado": true
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/btn4125l-20s-bticino-3b0a2c224697e65f3e17418179087854-480-0.webp"
     },
     {
       "id": "tableros-03",

@@ -1,0 +1,112 @@
+{
+  "categoria": {
+    "id": "gabinetes-cajas",
+    "nombre": "Gabinetes, Cajas, Registros y Accesorios",
+    "corto": "Gabinetes",
+    "descripcion": "Cajas, registros y accesorios, condulets, gabinetes Himel y bases de medidor.",
+    "subcategorias": [
+      "Cajas, Registros y Accesorios",
+      "Condulets",
+      "Gabinetes Himel",
+      "Bases de Medidor"
+    ]
+  },
+  "productos": [
+    {
+      "id": "gabinetes-cajas-01",
+      "nombre": "CAJA REGISTRO TP RECTANGULAR 3/4\" TP7018 CROUSE HINDS",
+      "precio": 187.27,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tp7010-32f749d67e6f6947d617794017104205-480-0.webp"
+    },
+    {
+      "id": "gabinetes-cajas-02",
+      "nombre": "CAJA REGISTRO TP RECTANGULAR 1/2\" TP7010 CROUSE HINDS",
+      "precio": 110.32,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tp7010-52a3c0adfa77aa377b17794013514490-480-0.webp"
+    },
+    {
+      "id": "gabinetes-cajas-03",
+      "nombre": "BASE PARA MEDIDOR 13 TERMINALES 20 A TRIFÁSICA CUADRADA, 1006745CH CUTLER HAMMER EATON",
+      "precio": 12161.9,
+      "moneda": "MXN",
+      "marca": "EATON",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/1006745ch-13-terminales-e962a52e5c958f7ec017765392354517-480-0.webp"
+    },
+    {
+      "id": "gabinetes-cajas-04",
+      "nombre": "BASE PARA MEDIDOR 200 A TRIFÁSICA CUADRADA, CHM3200 CUTLER HAMMER EATON",
+      "precio": 3434.9,
+      "moneda": "MXN",
+      "marca": "EATON",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/chm3200-7-mordazas-trifasico-faab7049bb2936bc2a17765387116815-480-0.webp"
+    },
+    {
+      "id": "gabinetes-cajas-05",
+      "nombre": "BASE PARA MEDIDOR 100 A MONOFÁSICA CUADRADA, CHM2100-5M CUTLER HAMMER EATON",
+      "precio": 1851.9,
+      "moneda": "MXN",
+      "marca": "EATON",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/chm21005m-85f4ee708a65e7120d17765372596996-480-0.webp"
+    },
+    {
+      "id": "gabinetes-cajas-06",
+      "nombre": "BASE PARA MEDIDOR 100 A MONOFÁSICA CUADRADA, CHM2100B CUTLER HAMMER EATON",
+      "precio": 1572.9,
+      "moneda": "MXN",
+      "marca": "EATON",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/chm2100b-609c58973ec7f5363c17765365727894-480-0.webp"
+    },
+    {
+      "id": "gabinetes-cajas-07",
+      "nombre": "GABINETE METÁLICO CON PLATINA 60 X 60 X 25 CM ANCLO",
+      "precio": 5649.03,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/gabinetes-anclo-e2aad3cc5e5f2d09a517626512619308-480-0.jpg"
+    },
+    {
+      "id": "gabinetes-cajas-08",
+      "nombre": "GABINETE METÁLICO CON PLATINA 50 X 40 X 20 CM ANCLO",
+      "precio": 2561.48,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/gabinetes-anclo-8869ba487f0c46286e17626509158503-480-0.jpg"
+    },
+    {
+      "id": "gabinetes-cajas-09",
+      "nombre": "GABINETE METÁLICO 60 X 50 X 20 CM SCHNEIDER ELECTRIC",
+      "precio": 38558.9,
+      "moneda": "MXN",
+      "marca": "SCHNEIDER ELECTRIC",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/nsycrn54200-6ae2bdee9e6480c3b917626494265120-480-0.webp"
+    },
+    {
+      "id": "gabinetes-cajas-10",
+      "nombre": "GABINETE METÁLICO 50 X 40 X 20 CM SCHNEIDER ELECTRIC",
+      "precio": 2296.9,
+      "moneda": "MXN",
+      "marca": "SCHNEIDER ELECTRIC",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/nsycrn54200-c499a99f5f0f6a15b217626491404183-480-0.webp"
+    },
+    {
+      "id": "gabinetes-cajas-11",
+      "nombre": "BASE DE MEDICIÓN 13 MORDAZAS 200 A TRIFÁSICA MS02013J SQUARE D",
+      "precio": 14710.9,
+      "moneda": "MXN",
+      "marca": "SQUARE D",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/base-ms02013j-c44c5bd9c037e52ecc17387153645301-480-0.webp"
+    },
+    {
+      "id": "gabinetes-cajas-12",
+      "nombre": "BASE DE MEDICIÓN 7 MORDAZAS 200 A TRIFÁSICA MS2007J SQUARE D",
+      "precio": 3229.9,
+      "moneda": "MXN",
+      "marca": "SQUARE D",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/base-ms2007j-59402d8af1069d94b617387149250245-480-0.webp"
+    }
+  ]
+}

@@ -34,7 +34,7 @@
   };
 
   /* ---------- Data: one JSON file per category ---------- */
-  var DATA_FILES = ["data/luminaria.json", "data/cables.json", "data/tuberia.json", "data/tableros.json"];
+  var DATA_FILES = ["data/tuberia.json", "data/cables.json", "data/gabinetes-cajas.json", "data/accesorios.json", "data/tableros.json", "data/centros-carga.json", "data/tierras.json", "data/transformadores.json", "data/luminaria.json", "data/placas.json"];
   var products = [];
   var productsById = {};
   var dataLoaded = false;
@@ -42,16 +42,16 @@
   var buscado = [];
 
   var catInfo = {
-    "iluminacion": {title:"Iluminación", desc:"Iluminación comercial, industrial y residencial: lámparas, downlights, focos LED y spots de riel."},
-    "cables": {title:"Cables", desc:"Cables de baja y media tensión, desnudo, uso rudo y duplex (POT) de las marcas IUSA, Viakon, Kobrex y Condumex. Varios precios son por metro."},
-    "tuberia": {title:"Tubería y Canalización", desc:"Tubo conduit pared delgada y gruesa, tubos flexibles, PVC, perfiles unicanal y accesorios de soportería Anclo."},
-    "accesorios": {title:"Accesorios para Instalación Eléctrica", desc:"Cinchos, cintas, fusibles, taquetes y conectores, empalmes y terminales termocontráctiles, fotoceldas, sensores y medición."},
-    "gabinetes-cajas": {title:"Gabinetes, Cajas, Registros y Accesorios", desc:"Cajas, registros y accesorios, condulets, gabinetes Himel y bases de medidor."},
-    "gabinetes-tableros": {title:"Gabinetes & Tableros", desc:"Gabinetes para interruptores PowerPact y tableros de alumbrado BTN, NF y NQ."},
-    "centros-carga": {title:"Centros de Carga y Dispositivos de Protección", desc:"Centros de carga, centros de carga QO, interruptores de seguridad, breakers atornillables y enchufables e interruptores industriales HDA, HDL, JDA y JDL."},
-    "tierras": {title:"Sistema de Tierras", desc:"Conexiones exotérmicas, compuestos, conectores mecánicos y a compresión, electrodos (varillas) y barras de tierra."},
-    "transformadores": {title:"Transformadores", desc:"Transformadores tipo pedestal y seco, y accesorios para redes subterráneas Elastimold y Chardon."},
-    "placas": {title:"Placas, Contactos & Artefactos de Conexión", desc:"Bticino (Quinziño Go, Living Light), Estevez (Status, Zenit), dispositivos Eaton Arrow Hart y Hubbell Wiring Device-Kellems."}
+    "iluminacion": {title:"Iluminación", short:"Iluminación", desc:"Iluminación comercial, industrial y residencial: lámparas, downlights, focos LED y spots de riel."},
+    "cables": {title:"Cables", short:"Cables", desc:"Cables de baja y media tensión, desnudo, uso rudo y duplex (POT) de las marcas IUSA, Viakon, Kobrex y Condumex. Varios precios son por metro."},
+    "tuberia": {title:"Tubería y Canalización", short:"Tubería", desc:"Tubo conduit pared delgada y gruesa, tubos flexibles, PVC, perfiles unicanal y accesorios de soportería Anclo."},
+    "accesorios": {title:"Accesorios para Instalación Eléctrica", short:"Accesorios", desc:"Cinchos, cintas, fusibles, taquetes y conectores, empalmes y terminales termocontráctiles, fotoceldas, sensores y medición."},
+    "gabinetes-cajas": {title:"Gabinetes, Cajas, Registros y Accesorios", short:"Gabinetes", desc:"Cajas, registros y accesorios, condulets, gabinetes Himel y bases de medidor."},
+    "gabinetes-tableros": {title:"Gabinetes & Tableros", short:"Tableros", desc:"Gabinetes para interruptores PowerPact y tableros de alumbrado BTN, NF y NQ."},
+    "centros-carga": {title:"Centros de Carga y Dispositivos de Protección", short:"Centros de carga", desc:"Centros de carga, centros de carga QO, interruptores de seguridad, breakers atornillables y enchufables e interruptores industriales HDA, HDL, JDA y JDL."},
+    "tierras": {title:"Sistema de Tierras", short:"Tierras", desc:"Conexiones exotérmicas, compuestos, conectores mecánicos y a compresión, electrodos (varillas) y barras de tierra."},
+    "transformadores": {title:"Transformadores", short:"Transformadores", desc:"Transformadores tipo pedestal y seco, y accesorios para redes subterráneas Elastimold y Chardon."},
+    "placas": {title:"Placas, Contactos & Artefactos de Conexión", short:"Placas", desc:"Bticino (Quinziño Go, Living Light), Estevez (Status, Zenit), dispositivos Eaton Arrow Hart y Hubbell Wiring Device-Kellems."}
   };
 
   var families = [
@@ -69,13 +69,17 @@
 
   /* ---------- Rendering ---------- */
   function esc(t){ return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;"); }
+  function catName(key){ return (catInfo[key] && catInfo[key].title) || "Productos"; }
+  function catShort(key){ return (catInfo[key] && catInfo[key].short) || catName(key); }
   function cardHTML(p, tag){
     var img = p.imagen
       ? '<img src="'+esc(p.imagen)+'" alt="'+esc(p.nombre)+'" loading="lazy" onerror="imgFallback(this,\''+esc(p.cat)+'\')">'
       : art(fallbackKind[p.cat] || "box");
     var unit = p.unidad ? '<div class="unit">Precio '+esc(p.unidad)+'</div>' : '';
-    return '<article class="card"><div class="art">' + (tag ? '<span class="tag">'+tag+'</span>' : '') + img +
-      '</div><div class="body"><div class="brandline">'+esc(p.marca||"Electrum")+'</div><h3>'+esc(p.nombre)+'</h3>' +
+    return '<article class="card"><div class="art" data-detail="'+esc(p.id)+'">' +
+      '<button class="tag" data-detail="'+esc(p.id)+'" title="Ver detalle">'+esc(catShort(p.cat))+'</button>' +
+      (tag ? '<span class="tag-nuevo">'+tag+'</span>' : '') + img +
+      '</div><div class="body"><div class="brandline">'+esc(p.marca||"Electrum")+'</div><h3 data-detail="'+esc(p.id)+'">'+esc(p.nombre)+'</h3>' +
       '<div class="price">'+money(p.price)+' <small>MXN</small></div>' + unit +
       '<button class="addbtn" data-add="'+esc(p.id)+'">Agregar al carrito</button></div></article>';
   }
@@ -181,7 +185,9 @@
     var cat = e.target.closest("[data-cat]");
     if(cat){ e.preventDefault(); showCategory(cat.getAttribute("data-cat")); return; }
     var add = e.target.closest("[data-add]");
-    if(add){ addToCart(add.getAttribute("data-add"), add); }
+    if(add){ addToCart(add.getAttribute("data-add"), add); return; }
+    var det = e.target.closest("[data-detail]");
+    if(det){ openDetail(det.getAttribute("data-detail")); }
   });
   document.getElementById("dropBtn").addEventListener("click", function(e){
     e.stopPropagation();
@@ -264,6 +270,44 @@
     topEl.classList.add("fade");
     setTimeout(function(){ mi = (mi+1)%msgs.length; topEl.textContent = msgs[mi]; topEl.classList.remove("fade"); }, 460);
   }, 4200);
+
+  /* ---------- Product detail (modal, like the Codetrax cards) ---------- */
+  function openDetail(id){
+    var p = productsById[id];
+    if(!p) return;
+    var fam = families.find(function(f){ return f.key===p.cat; });
+    var img = p.imagen
+      ? '<img src="'+esc(p.imagen)+'" alt="'+esc(p.nombre)+'" onerror="imgFallback(this,\''+esc(p.cat)+'\')">'
+      : art(fallbackKind[p.cat] || "box");
+    var unit = p.unidad ? ' <span class="unit">· Precio '+esc(p.unidad)+'</span>' : '';
+    var wa = "https://wa.me/525572041452?text=" + encodeURIComponent("Hola, me interesa este producto de Electrum CDMX:\n" + p.nombre + " — " + money(p.price) + " MXN" + (p.unidad ? " (" + p.unidad + ")" : ""));
+    document.getElementById("detailBox").innerHTML =
+      '<button class="modal-close" id="detailClose" aria-label="Cerrar">✕</button>' +
+      '<div class="m-img">' + img + '</div>' +
+      '<div class="m-body">' +
+      '<span class="tag">'+esc(catName(p.cat))+'</span>' +
+      '<h3>'+esc(p.nombre)+'</h3>' +
+      '<div class="brandline">'+esc(p.marca||"Electrum")+' · SKU '+esc(p.id)+'</div>' +
+      '<div class="price">'+money(p.price)+' <small>MXN</small>'+unit+'</div>' +
+      (fam ? '<p class="m-subs">'+esc(fam.subs)+'</p>' : '') +
+      '<p class="m-desc">'+esc((catInfo[p.cat]||{}).desc||"")+'</p>' +
+      '<div class="cart-actions">' +
+      '<button class="btn btn-dark" data-add="'+esc(p.id)+'">Agregar al carrito</button>' +
+      '<a class="btn btn-orange" href="'+wa+'" target="_blank" rel="noopener">Cotizar por WhatsApp</a>' +
+      '</div></div>';
+    document.getElementById("detailModal").classList.add("on");
+    document.body.style.overflow = "hidden";
+  }
+  function closeDetail(){
+    document.getElementById("detailModal").classList.remove("on");
+    document.body.style.overflow = "";
+  }
+  document.getElementById("detailModal").addEventListener("click", function(e){
+    if(e.target===this || e.target.closest("#detailClose")) closeDetail();
+  });
+  document.addEventListener("keydown", function(e){
+    if(e.key==="Escape"){ closeDetail(); document.getElementById("cartModal").classList.remove("on"); }
+  });
 
   /* ---------- Load the catalog from data/*.json ---------- */
   loadCatalog();

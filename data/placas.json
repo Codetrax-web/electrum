@@ -1,0 +1,114 @@
+{
+  "categoria": {
+    "id": "placas",
+    "nombre": "Placas, Contactos & Artefactos de Conexión",
+    "corto": "Placas",
+    "descripcion": "Bticino (Quinziño Go, Living Light), Estevez (Status, Zenit), dispositivos Eaton Arrow Hart y Hubbell Wiring Device-Kellems.",
+    "subcategorias": [
+      "Bticino",
+      "Estevez",
+      "Eaton Arrow Hart",
+      "Hubbell Wiring Device-Kellems"
+    ]
+  },
+  "productos": [
+    {
+      "id": "placas-01",
+      "nombre": "INTERRUPTOR SENCILLO COLOR NEGRO, L4001N LIVING LIGHT",
+      "precio": 176.48,
+      "moneda": "MXN",
+      "marca": "LIVING LIGHT",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/interruptor-sencillo-negro-l4001n_ii-8ffc37887b6b74a9a517612335886475-480-0.webp"
+    },
+    {
+      "id": "placas-02",
+      "nombre": "CLAVIJA MEDIA VUELTA INSULGRIP 15 A 125 V HBL4720C HUBBELL",
+      "precio": 291.89,
+      "moneda": "MXN",
+      "marca": "HUBBELL",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/hbl4720c_2-3a92d55512eee5748d17817508406951-480-0.webp"
+    },
+    {
+      "id": "placas-03",
+      "nombre": "RECEPTÁCULO MEDIA VUELTA INSULGRIP 20 A 250 V HBL2320 HUBBELL",
+      "precio": 490.63,
+      "moneda": "MXN",
+      "marca": "HUBBELL",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/hbl2320_5-395677f54ee1b1d9b617817486510120-480-0.webp"
+    },
+    {
+      "id": "placas-04",
+      "nombre": "CONECTOR MEDIA VUELTA INSULGRIP 20 A 250 V HBL2323 HUBBELL",
+      "precio": 736.6,
+      "moneda": "MXN",
+      "marca": "HUBBELL",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/hbl2323_6-2b4dfcee998a194bcb17817481616340-480-0.webp"
+    },
+    {
+      "id": "placas-05",
+      "nombre": "CLAVIJA MEDIA VUELTA INSULGRIP 15 A 250 V HBL4570C HUBBELL",
+      "precio": 321.24,
+      "moneda": "MXN",
+      "marca": "HUBBELL",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/hbl4570c_7-750ea926097e1caefb17817470639899-480-0.webp"
+    },
+    {
+      "id": "placas-06",
+      "nombre": "PLACA 3 MÓDULOS ACERO INOXIDABLE, N2473OX ZENIT",
+      "precio": 1695.84,
+      "moneda": "MXN",
+      "marca": "ZENIT",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2473-ox-bb0d1ef0000d75a4c417703391670014-480-0.webp"
+    },
+    {
+      "id": "placas-07",
+      "nombre": "PLACA 3 MÓDULOS CRISTAL BLANCO, N2473CB ZENIT",
+      "precio": 1117.6,
+      "moneda": "MXN",
+      "marca": "ZENIT",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2473-cb-1-4c61720e00e077e8b017703390763983-480-0.webp"
+    },
+    {
+      "id": "placas-08",
+      "nombre": "PLACA 3 MÓDULOS CRISTAL PIZARRA, N2473PZ ZENIT",
+      "precio": 1469.56,
+      "moneda": "MXN",
+      "marca": "ZENIT",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2473-pz-1-6f024968637f58a39017703388983767-480-0.webp"
+    },
+    {
+      "id": "placas-09",
+      "nombre": "CONTACTO DÚPLEX CON CARGADORES 2 USB, N2330AN-AN ZENIT",
+      "precio": 1028.32,
+      "moneda": "MXN",
+      "marca": "ZENIT",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2330-an-an-1-d9cdafaa8be67ab98717703352392278-480-0.webp"
+    },
+    {
+      "id": "placas-10",
+      "nombre": "CONTACTO DÚPLEX FALLA A TIERRA ANTRACITA, N2329AN-AN ZENIT",
+      "precio": 582.56,
+      "moneda": "MXN",
+      "marca": "ZENIT",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2329-an-an-1-a596a8b4588180c42f17703348717244-480-0.webp"
+    },
+    {
+      "id": "placas-11",
+      "nombre": "TAPÓN CIEGO ANTRACITA, N2100AN ZENIT",
+      "precio": 60.2,
+      "moneda": "MXN",
+      "marca": "ZENIT",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2100-an-66fd93637ce6f3052217703344625279-480-0.webp",
+      "destacado": true
+    },
+    {
+      "id": "placas-12",
+      "nombre": "APAGADOR ESCALERA ANTRACITA, N2102AN ZENIT",
+      "precio": 199.39,
+      "moneda": "MXN",
+      "marca": "ZENIT",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2101-an-14696385d8570de6e317703340464391-480-0.webp",
+      "destacado": true
+    }
+  ]
+}

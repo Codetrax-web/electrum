@@ -9,7 +9,8 @@
       "Desnudo",
       "Uso Rudo",
       "Cable Duplex (POT)"
-    ]
+    ],
+    "corto": "Cables"
   },
   "productos": [
     {
@@ -18,8 +19,7 @@
       "precio": 1893.9,
       "moneda": "MXN",
       "marca": "IUSA",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable-thw-ls_thhw-ls-12-caja-100-m-d6cf78683356e549fa17126256446481-480-0.webp",
-      "destacado": true
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable-thw-ls_thhw-ls-12-caja-100-m-d6cf78683356e549fa17126256446481-480-0.webp"
     },
     {
       "id": "cables-02",
@@ -28,8 +28,7 @@
       "moneda": "MXN",
       "marca": "VIAKON",
       "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable-drs-xlp-viakon-d53c818555616afeda17938521735454-480-0.webp",
-      "unidad": "por metro",
-      "destacado": true
+      "unidad": "por metro"
     },
     {
       "id": "cables-03",

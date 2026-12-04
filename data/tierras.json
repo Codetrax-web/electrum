@@ -1,0 +1,124 @@
+{
+  "categoria": {
+    "id": "tierras",
+    "nombre": "Sistema de Tierras",
+    "corto": "Tierras",
+    "descripcion": "Conexiones exotérmicas, compuestos, conectores mecánicos y a compresión, electrodos (varillas) y barras de tierra.",
+    "subcategorias": [
+      "Conexiones Exotérmicas",
+      "Compuestos",
+      "Conectores Mecánicos",
+      "Conectores a Compresión",
+      "Electrodos (Varillas) & Barras de Tierra"
+    ]
+  },
+  "productos": [
+    {
+      "id": "tierras-01",
+      "nombre": "KIT BARRA DE TIERRA Cu 1/4\" x 2\" x 10\", 16 ORIFICIOS BURNDY",
+      "precio": 4787.57,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/bbb14210a-burndy-4f71102f42e8393e0a17368825021898-480-0.webp"
+    },
+    {
+      "id": "tierras-02",
+      "nombre": "MOLDE \"GRC\" CABLE 4/0 A VARILLA 5/8\" PARRES",
+      "precio": 2996.1,
+      "moneda": "MXN",
+      "marca": "PARRES",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/parr-grc-162q-parres-d3f03b71b9fb7fa32817864955486178-480-0.webp"
+    },
+    {
+      "id": "tierras-03",
+      "nombre": "MOLDE \"X\" HORIZONTAL CABLE 2/0 - 2/0 PARRES",
+      "precio": 2996.1,
+      "moneda": "MXN",
+      "marca": "PARRES",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/xac-2q2q-bd13213d2f73770c5e17864943719973-480-0.jpg"
+    },
+    {
+      "id": "tierras-04",
+      "nombre": "MOLDE \"T\" HORIZONTAL CABLE 4/0 - 2/0 PARRES",
+      "precio": 2996.1,
+      "moneda": "MXN",
+      "marca": "PARRES",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tac2q2g-5c0c48a95fac06bb3d17864940626889-480-0.jpg"
+    },
+    {
+      "id": "tierras-05",
+      "nombre": "CONECTOR PERICO PARA LÍNEA VIVA 6 - 400, DERIVACIÓN 6 - 4/0 HTES3228W BURNDY",
+      "precio": 1934.99,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/htes3228w-burndy-8923c9f0acd001e10817824297097839-480-0.webp"
+    },
+    {
+      "id": "tierras-06",
+      "nombre": "CONECTOR PERICO PARA LÍNEA VIVA 2 - 350, DERIVACIÓN 6 - 2/0 HTE3126W BURNDY",
+      "precio": 2269.63,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/htes3228w-burndy-9f7b7664460f5e683917824292567742-480-0.webp"
+    },
+    {
+      "id": "tierras-07",
+      "nombre": "REGISTRO CON TAPA 16 x 24 x 21 cm, S610 TOTAL GROUND",
+      "precio": 792.56,
+      "moneda": "MXN",
+      "marca": "TOTAL GROUND",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/s610-35788095ccf55455b317695362708459-480-0.webp"
+    },
+    {
+      "id": "tierras-08",
+      "nombre": "REGISTRO DE FIBRA DE VIDRIO TIPO ALBAÑAL 31 X 90 cm, AME149 AMESA",
+      "precio": 2201.17,
+      "moneda": "MXN",
+      "marca": "AMESA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/registro-ame149-1223e8de42cc1c970817695331990506-480-0.webp",
+      "destacado": true
+    },
+    {
+      "id": "tierras-09",
+      "nombre": "VARILLA TIPO COPPERWELD 1/2\" x 3.00 m S/PROTOCOLO, AME1/2-3E AMESA",
+      "precio": 308.95,
+      "moneda": "MXN",
+      "marca": "AMESA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/varilla-amesa-dfb9a96d015da8d9ff17695322051379-480-0.webp",
+      "destacado": true
+    },
+    {
+      "id": "tierras-10",
+      "nombre": "VARILLA TIPO COPPERWELD 3/4\" x 3.00 m S/PROTOCOLO, AME3/4-3E AMESA",
+      "precio": 604.34,
+      "moneda": "MXN",
+      "marca": "AMESA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/varilla-amesa-d87a71cff52ba5b97f17695319271972-480-0.webp"
+    },
+    {
+      "id": "tierras-11",
+      "nombre": "VARILLA P/TIERRA 5/8\" x 3.00 m S/PROTOCOLO, VAR5/8X3MSP TOTAL GROUND",
+      "precio": 372.49,
+      "moneda": "MXN",
+      "marca": "TOTAL GROUND",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/var583sp-varilla-f1e7a0630ceeb97c0417695273416900-480-0.webp"
+    },
+    {
+      "id": "tierras-12",
+      "nombre": "VARILLA P/TIERRA 5/8\" x 3.00 m C/PROTOCOLO, VAR5/8X3MCP TOTAL GROUND",
+      "precio": 502.32,
+      "moneda": "MXN",
+      "marca": "TOTAL GROUND",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/var583cp-varilla-1ba940873e4db9f81e17695264063744-480-0.webp"
+    },
+    {
+      "id": "tierras-13",
+      "nombre": "KIT BARRA UNIÓN Cu 1/4\" x 2\" x 7 7/8\", TGBUSG10-FA TOTAL GROUND",
+      "precio": 1522.01,
+      "moneda": "MXN",
+      "marca": "TOTAL GROUND",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tgbusg10-f7432ae83e40b2554f17695239424371-480-0.webp",
+      "destacado": true
+    }
+  ]
+}

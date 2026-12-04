@@ -15,11 +15,17 @@ en GitHub Pages.
 │   └── styles.css      # Todos los estilos
 ├── js/
 │   └── script.js       # Lógica: catálogo, búsqueda, carrito, navegación
-├── data/               # Contenido de productos, un archivo JSON por categoría
-│   ├── cables.json
+├── data/               # Contenido de productos, un archivo JSON por categoría (10)
 │   ├── tuberia.json
+│   ├── cables.json
+│   ├── gabinetes-cajas.json
+│   ├── accesorios.json
+│   ├── tableros.json
+│   ├── centros-carga.json
+│   ├── tierras.json
+│   ├── transformadores.json
 │   ├── luminaria.json
-│   └── tableros.json
+│   └── placas.json
 ├── assets/
 │   └── img/            # Imágenes propias (ver "Imágenes")
 └── README.md
@@ -28,9 +34,18 @@ en GitHub Pages.
 ## Contenido y productos
 
 El contenido de los productos **no está en el HTML ni en el JS**: vive en
-`data/*.json`, un archivo por categoría. Al cargar la página, `js/script.js`
-lee los cuatro archivos y dibuja las secciones *Novedades*, *Lo más buscado*,
-las páginas de categoría y los resultados de búsqueda.
+`data/*.json`, un archivo por categoría (10 categorías, 122 productos).
+Al cargar la página, `js/script.js` lee los diez archivos y dibuja las
+secciones *Novedades*, *Lo más buscado*, las páginas de categoría y los
+resultados de búsqueda.
+
+### Detalle de producto
+
+Cada tarjeta lleva arriba una etiqueta con su categoría. Al presionarla (o la
+foto o el nombre) se abre el detalle completo del producto: foto grande,
+marca, SKU, precio (y unidad cuando aplica, como *por metro*), subcategorías
+y los botones de agregar al carrito y cotizar por WhatsApp. Se cierra con la
+✕, con Escape o tocando fuera.
 
 ### Formato de un producto
 
