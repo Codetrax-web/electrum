@@ -70,24 +70,20 @@
   function esc(t){ return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;"); }
   function catName(key){ return (catInfo[key] && catInfo[key].title) || "Productos"; }
   function catShort(key){ return (catInfo[key] && catInfo[key].short) || catName(key); }
-  function cardHTML(p, tag){
+  function cardHTML(p){
     var img = p.imagen
       ? '<img src="'+esc(p.imagen)+'" alt="'+esc(p.nombre)+'" loading="lazy" onerror="imgFallback(this,\''+esc(p.cat)+'\')">'
       : art(fallbackKind[p.cat] || "box");
-    var unit = p.unidad ? '<div class="unit">Precio '+esc(p.unidad)+'</div>' : '';
-    return '<article class="card"><div class="art" data-detail="'+esc(p.id)+'">' +
-      '<button class="tag" data-detail="'+esc(p.id)+'" title="Ver detalle">'+esc(catShort(p.cat))+'</button>' +
-      (tag ? '<span class="tag-nuevo">'+tag+'</span>' : '') + img +
-      '</div><div class="body"><div class="brandline">'+esc(p.marca||"Electrum")+'</div><h3 data-detail="'+esc(p.id)+'">'+esc(p.nombre)+'</h3>' +
-      '<div class="price">'+money(p.price)+' <small>MXN</small></div>' + unit +
-      '<button class="addbtn" data-add="'+esc(p.id)+'">Agregar al carrito</button></div></article>';
+    return '<article class="card"><div class="art" data-detail="'+esc(p.id)+'">' + img +
+      '</div><div class="body"><h3 data-detail="'+esc(p.id)+'">'+esc(p.nombre)+'</h3>' +
+      '<div class="price">'+money(p.price)+' <small>MXN</small></div></div></article>';
   }
-  function renderGrid(el, list, tag){
-    el.innerHTML = list.map(function(p){ return cardHTML(p, tag); }).join("");
+  function renderGrid(el, list){
+    el.innerHTML = list.map(function(p){ return cardHTML(p); }).join("");
   }
   function renderCatalog(){
-    renderGrid(document.getElementById("gridNovedades"), novedades, "Nuevo");
-    renderGrid(document.getElementById("gridBuscado"), buscado, "");
+    renderGrid(document.getElementById("gridNovedades"), novedades);
+    renderGrid(document.getElementById("gridBuscado"), buscado);
   }
   function renderCatalogError(){
     var msg = '<p class="empty-msg">No se pudo cargar el catálogo. Revisa tu conexión o abre el sitio desde GitHub Pages o un servidor local.</p>';
@@ -167,7 +163,7 @@
     document.getElementById("catTitle").textContent = titleOverride || info.title;
     document.getElementById("catCrumb").textContent = titleOverride || info.title;
     document.getElementById("catDesc").textContent = descOverride || info.desc;
-    renderGrid(document.getElementById("gridCat"), list, "");
+    renderGrid(document.getElementById("gridCat"), list);
     var empty = document.getElementById("catEmpty");
     if(!list.length && catInfo[key]){
       empty.textContent = "Esta familia se cotiza sobre pedido. Escríbenos por WhatsApp al 55 7204 1452 o a cotizacion@electrumcdmx.es y te enviamos precio y disponibilidad hoy mismo.";
@@ -196,11 +192,11 @@
   window.addEventListener("hashchange", routeFromHash);
   document.addEventListener("click", function(e){
     var nav = e.target.closest("[data-nav]");
-    if(nav){ e.preventDefault(); showPage(nav.getAttribute("data-nav")); return; }
+    if(nav){ e.preventDefault(); closeDetail(); showPage(nav.getAttribute("data-nav")); return; }
     var cat = e.target.closest("[data-cat]");
-    if(cat){ e.preventDefault(); showCategory(cat.getAttribute("data-cat")); return; }
+    if(cat){ e.preventDefault(); closeDetail(); showCategory(cat.getAttribute("data-cat")); return; }
     var add = e.target.closest("[data-add]");
-    if(add){ addToCart(add.getAttribute("data-add"), add); return; }
+    if(add){ addToCart(add.getAttribute("data-add"), 1, add); return; }
     var det = e.target.closest("[data-detail]");
     if(det){ openDetail(det.getAttribute("data-detail")); }
   });
@@ -247,10 +243,12 @@
     document.getElementById("cartTotal").textContent = money(t) + " MXN";
     var lines = Object.keys(cart).map(function(k){ return "• " + productsById[k].nombre + " x" + cart[k] + " — " + money(productsById[k].price*cart[k]); });
     document.getElementById("cartQuote").href = "https://wa.me/525572041452?text=" + encodeURIComponent("Hola, quiero cotizar estos productos de Electrum CDMX:\n" + lines.join("\n") + "\nTotal: " + money(t) + " MXN");
+    document.getElementById("cartQuoteMail").href = "mailto:cotizacion@electrumcdmx.es?subject=" + encodeURIComponent("Cotización — Electrum CDMX") + "&body=" + encodeURIComponent("Hola, quiero cotizar estos productos de Electrum CDMX:\n" + lines.join("\n") + "\nTotal: " + money(t) + " MXN");
   }
-  function addToCart(id, btn){
+  function addToCart(id, qty, btn){
     if(!productsById[id]) return;
-    cart[id] = (cart[id]||0) + 1;
+    qty = Math.max(1, Number(qty) || 1);
+    cart[id] = (cart[id]||0) + qty;
     refreshCart();
     if(btn){ var old = btn.textContent; btn.textContent = "✓ Agregado"; btn.classList.add("added"); setTimeout(function(){ btn.textContent = old; btn.classList.remove("added"); }, 1100); }
   }
@@ -286,7 +284,7 @@
     setTimeout(function(){ mi = (mi+1)%msgs.length; topEl.textContent = msgs[mi]; topEl.classList.remove("fade"); }, 460);
   }, 4200);
 
-  /* ---------- Product detail (modal, like the Codetrax cards) ---------- */
+  /* ---------- Product detail (modal, como la página de producto de la tienda) ---------- */
   function openDetail(id){
     var p = productsById[id];
     if(!p) return;
@@ -294,22 +292,55 @@
     var img = p.imagen
       ? '<img src="'+esc(p.imagen)+'" alt="'+esc(p.nombre)+'" onerror="imgFallback(this,\''+esc(p.cat)+'\')">'
       : art(fallbackKind[p.cat] || "box");
-    var unit = p.unidad ? ' <span class="unit">· Precio '+esc(p.unidad)+'</span>' : '';
-    var wa = "https://wa.me/525572041452?text=" + encodeURIComponent("Hola, me interesa este producto de Electrum CDMX:\n" + p.nombre + " — " + money(p.price) + " MXN" + (p.unidad ? " (" + p.unidad + ")" : ""));
-    document.getElementById("detailBox").innerHTML =
+    var thumb = p.imagen
+      ? '<div class="m-thumbs"><img src="'+esc(p.imagen)+'" alt="" class="on"></div>'
+      : '';
+    var unit = p.unidad ? ' ('+esc(p.unidad)+')' : '';
+    var box = document.getElementById("detailBox");
+    box.innerHTML =
       '<button class="modal-close" id="detailClose" aria-label="Cerrar">✕</button>' +
-      '<div class="m-img">' + img + '</div>' +
-      '<div class="m-body">' +
-      '<span class="tag">'+esc(catName(p.cat))+'</span>' +
-      '<h3>'+esc(p.nombre)+'</h3>' +
-      '<div class="brandline">'+esc(p.marca||"Electrum")+' · SKU '+esc(p.id)+'</div>' +
-      '<div class="price">'+money(p.price)+' <small>MXN</small>'+unit+'</div>' +
-      (fam ? '<p class="m-subs">'+esc(fam.subs)+'</p>' : '') +
-      '<p class="m-desc">'+esc((catInfo[p.cat]||{}).desc||"")+'</p>' +
-      '<div class="cart-actions">' +
-      '<button class="btn btn-dark" data-add="'+esc(p.id)+'">Agregar al carrito</button>' +
-      '<a class="btn btn-orange" href="'+wa+'" target="_blank" rel="noopener">Cotizar por WhatsApp</a>' +
-      '</div></div>';
+      '<div class="m-crumb"><a href="#" data-nav="home">Inicio</a> &gt; <a href="#/categoria/'+esc(p.cat)+'" data-cat="'+esc(p.cat)+'">'+esc(catName(p.cat))+'</a> &gt; <b>'+esc(p.nombre)+'</b></div>' +
+      '<div class="m-top">' +
+        '<div class="m-gallery">' + thumb + '<div class="m-main">' + img + '</div></div>' +
+        '<div class="m-info">' +
+          '<h3>'+esc(p.nombre)+'</h3>' +
+          '<div class="price">'+money(p.price)+' <small>MXN</small></div>' +
+          '<div class="m-iva">Precio con IVA'+(p.unidad ? ' · Precio '+esc(p.unidad) : '')+'</div>' +
+          '<button class="m-more" id="mMoreBtn">Ver más detalles</button>' +
+          '<div class="m-qtyrow"><span class="qty"><button id="qtyMinus" aria-label="Quitar uno">−</button><input id="qtyInput" value="1" readonly aria-label="Cantidad"><button id="qtyPlus" aria-label="Agregar uno">+</button></span>' +
+          '<button class="m-add" id="mAddBtn">Agregar al carrito</button></div>' +
+          '<div class="m-stock">en stock</div>' +
+          '<div class="m-quote">' +
+            '<a class="btn btn-wa" id="mWaBtn" href="#" target="_blank" rel="noopener">Cotizar por WhatsApp</a>' +
+            '<a class="btn btn-mail" id="mMailBtn" href="#">Cotizar por correo</a>' +
+          '</div>' +
+          '<p class="m-note">Tus datos cuidados durante toda la compra.</p>' +
+          '<p class="m-note">Envíos 100% asegurados a toda la República Mexicana.</p>' +
+          '<div class="m-details" id="mDetails" hidden>' +
+            '<div class="brandline">'+esc(p.marca||"Electrum")+' · SKU '+esc(p.id)+'</div>' +
+            (fam ? '<p class="m-subs">'+esc(fam.subs)+'</p>' : '') +
+            '<p class="m-desc">'+esc((catInfo[p.cat]||{}).desc||"")+'</p>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    var qty = 1;
+    var qtyInput = box.querySelector("#qtyInput");
+    function quoteText(){
+      return "Hola, me interesa cotizar este producto de Electrum CDMX:\n" + p.nombre + " — " + money(p.price) + " MXN" + unit + "\nSKU: " + p.id + "\nMarca: " + (p.marca||"Electrum") + "\nCantidad: " + qty;
+    }
+    function syncQuotes(){
+      box.querySelector("#mWaBtn").href = "https://wa.me/525572041452?text=" + encodeURIComponent(quoteText());
+      box.querySelector("#mMailBtn").href = "mailto:cotizacion@electrumcdmx.es?subject=" + encodeURIComponent("Cotización: " + p.nombre) + "&body=" + encodeURIComponent(quoteText());
+    }
+    box.querySelector("#qtyMinus").addEventListener("click", function(){ if(qty>1){ qty--; qtyInput.value = qty; syncQuotes(); } });
+    box.querySelector("#qtyPlus").addEventListener("click", function(){ if(qty<99){ qty++; qtyInput.value = qty; syncQuotes(); } });
+    box.querySelector("#mAddBtn").addEventListener("click", function(){ addToCart(p.id, qty, this); });
+    box.querySelector("#mMoreBtn").addEventListener("click", function(){
+      var d = box.querySelector("#mDetails");
+      d.hidden = !d.hidden;
+      this.textContent = d.hidden ? "Ver más detalles" : "Ver menos detalles";
+    });
+    syncQuotes();
     document.getElementById("detailModal").classList.add("on");
     document.body.style.overflow = "hidden";
   }
