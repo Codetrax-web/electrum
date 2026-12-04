@@ -1,0 +1,120 @@
+# Electrum CDMX — Tienda en línea (sitio estático)
+
+Sitio estático de la tienda en línea de **Electrum CDMX**, material eléctrico de
+baja y media tensión. Réplica del escaparate de
+[Tiendanube](https://electrumcdmx.mitiendanube.com/), reconstruida con HTML, CSS
+y JavaScript sin dependencias y sin paso de compilación, lista para publicarse
+en GitHub Pages.
+
+## Estructura
+
+```
+/
+├── index.html          # Estructura de la tienda (una sola página, secciones por JS)
+├── css/
+│   └── styles.css      # Todos los estilos
+├── js/
+│   └── script.js       # Lógica: catálogo, búsqueda, carrito, navegación
+├── data/               # Contenido de productos, un archivo JSON por categoría
+│   ├── cables.json
+│   ├── tuberia.json
+│   ├── luminaria.json
+│   └── tableros.json
+├── assets/
+│   └── img/            # Imágenes propias (ver "Imágenes")
+└── README.md
+```
+
+## Contenido y productos
+
+El contenido de los productos **no está en el HTML ni en el JS**: vive en
+`data/*.json`, un archivo por categoría. Al cargar la página, `js/script.js`
+lee los cuatro archivos y dibuja las secciones *Novedades*, *Lo más buscado*,
+las páginas de categoría y los resultados de búsqueda.
+
+### Formato de un producto
+
+```json
+{
+  "id": "cables-01",
+  "nombre": "CABLE THW-LS/THHW-LS RoHS 12 AWG ROJO IUSA",
+  "precio": 1893.90,
+  "moneda": "MXN",
+  "marca": "IUSA",
+  "unidad": "por metro",
+  "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable-thw-ls_thhw-ls-12-caja-100-m-d6cf78683356e549fa17126256446481-480-0.webp",
+  "novedad": false,
+  "destacado": true
+}
+```
+
+| Campo | Obligatorio | Descripción |
+| --- | --- | --- |
+| `id` | Sí | Único en todo el catálogo, con el prefijo de su categoría (`cables-01`). |
+| `nombre` | Sí | Nombre exacto como aparece en la tienda. |
+| `precio` | Sí | Número en pesos mexicanos, sin símbolo ni comas. |
+| `moneda` | Sí | `MXN`. |
+| `marca` | Sí | Marca del producto. |
+| `unidad` | No | Ej. `"por metro"`: se muestra como *Precio por metro*. |
+| `imagen` | Sí | URL de la foto del producto (ver *Imágenes*). |
+| `novedad` | No | `true` lo muestra en la sección *Novedades*. |
+| `destacado` | No | `true` lo muestra en la sección *Lo más buscado*. |
+
+### Cómo agregar o editar productos
+
+1. Abre el JSON de su categoría en `data/`.
+2. Agrega un objeto con el formato de arriba (o edita precio, nombre o imagen).
+3. Guarda y recarga: no hay que tocar el HTML ni el JS.
+4. Para una categoría nueva: crea `data/nueva-categoria.json` con la misma
+   estructura, agrégala a la lista `DATA_FILES` de `js/script.js` y añade su
+   familia en `families` y su descripción en `catInfo`.
+
+### Imágenes
+
+Hoy las fotos apuntan al CDN de la tienda (`dcdn-us.mitiendanube.com`), que es
+donde viven las imágenes originales. Para autoalojarlas:
+
+1. Descarga la imagen a `assets/img/` (por ejemplo `assets/img/cable-thw-12-rojo.webp`).
+2. Cambia el campo `imagen` del producto a la ruta relativa
+   (`"assets/img/cable-thw-12-rojo.webp"`).
+3. Si una imagen no carga, la tarjeta muestra una ilustración de respaldo en
+   lugar de romperse.
+
+## Desarrollo local
+
+`fetch()` no permite leer los JSON con `file://`, así que el sitio debe servirse
+por HTTP. Desde la raíz del repo:
+
+```bash
+python3 -m http.server 8000
+# abrir http://localhost:8000
+```
+
+o con Node:
+
+```bash
+npx serve .
+```
+
+## Publicación (GitHub Pages)
+
+1. En GitHub: *Settings → Pages → Build and deployment → Deploy from a branch*.
+2. Rama `main`, carpeta `/ (root)`. Guardar.
+3. El sitio queda en `https://<usuario>.github.io/electrum/`.
+
+Cada `git push` a `main` actualiza el sitio publicado.
+
+## Tecnologías
+
+- HTML + CSS + JavaScript vanilla, sin frameworks ni dependencias.
+- Sin paso de compilación: lo que se ve en el repo es lo que se publica.
+- Precios en MXN, carrito en memoria y cotización por WhatsApp o correo.
+
+## Contacto
+
+- WhatsApp: [55 7204 1452](https://wa.me/525572041452)
+- Teléfono: 5518143584
+- Correo: [cotizacion@electrumcdmx.es](mailto:cotizacion@electrumcdmx.es)
+- Horario: lunes a viernes 8:00 am - 18:00 pm y sábado 8:30 am - 14:00 pm
+
+Copyright ELECTRUM CDMX - 2026. Todos los derechos reservados.

@@ -1,0 +1,115 @@
+{
+  "categoria": {
+    "id": "tuberia",
+    "nombre": "Tubería y Canalización",
+    "descripcion": "Tubo conduit pared delgada y gruesa, tubos flexibles, PVC, perfiles unicanal y accesorios de soportería Anclo.",
+    "subcategorias": [
+      "Tubo Conduit Pared Delgada",
+      "Tubo Conduit Pared Gruesa",
+      "Tubos Flexibles Metálicos y Plásticos",
+      "Tubo de PVC",
+      "Perfiles",
+      "Accesorios & Soportería"
+    ]
+  },
+  "productos": [
+    {
+      "id": "tuberia-01",
+      "nombre": "CONECTOR HUB TIPO MYERS 1\" (25 mm) ANCLO",
+      "precio": 115.28,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/conector-hub-anclo-bf9cca3fe15701b7d917852902510600-480-0.webp",
+      "destacado": true
+    },
+    {
+      "id": "tuberia-02",
+      "nombre": "CONECTOR HUB TIPO MYERS 3/4\" (19 mm) ANCLO",
+      "precio": 75.61,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/conector-hub-anclo-d1ee5647b830222a4c17852901039615-480-0.webp",
+      "destacado": true
+    },
+    {
+      "id": "tuberia-03",
+      "nombre": "CONECTOR HUB TIPO MYERS 1/2\" (13 mm) ANCLO",
+      "precio": 59.99,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/conector-hub-anclo-d331bf61fe679e30d717852891656472-480-0.webp"
+    },
+    {
+      "id": "tuberia-04",
+      "nombre": "PERFIL UNICANAL PERFORADO C16 - VERDE 4 x 4 cm x 3.00 m UOE4X4 ANCLO",
+      "precio": 397.52,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/unicanal-anclo-14f4815d51ced75dcf17785382824282-480-0.webp"
+    },
+    {
+      "id": "tuberia-05",
+      "nombre": "PERFIL UNICANAL PERFORADO C16 - VERDE 4 x 2 cm x 3.00 m UOE4X2 ANCLO",
+      "precio": 286.96,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/unicanal-anclo-fab4013778a546ef2a17785381651354-480-0.webp"
+    },
+    {
+      "id": "tuberia-06",
+      "nombre": "PERFIL UNICANAL SÓLIDO C16 - VERDE 4 x 4 cm x 3.00 m USE4X4 ANCLO",
+      "precio": 397.52,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/unicanal-solido-anclo-eb51389dbfd81bb7b817785277179563-480-0.webp"
+    },
+    {
+      "id": "tuberia-07",
+      "nombre": "PERFIL UNICANAL SÓLIDO C16 - VERDE 4 x 2 cm x 3.00 m USE4X2 ANCLO",
+      "precio": 302.81,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/unicanal-solido-anclo-9ac5fe1a860588e66817785269137700-480-0.webp"
+    },
+    {
+      "id": "tuberia-08",
+      "nombre": "CONTRATUERCA CUERDA NPS 32 mm (1 1/4\"), CON-X",
+      "precio": 4.98,
+      "moneda": "MXN",
+      "marca": "CON-X",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/contratuerca-con-x-3ba88b9d1d5dc24b0e17697803982868-480-0.webp"
+    },
+    {
+      "id": "tuberia-09",
+      "nombre": "ABRAZADERA UNICANAL 32 mm (1 1/4\")",
+      "precio": 16.01,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/abrazadera-unicanal-9daed36d7b4488c46b17681046775577-480-0.webp"
+    },
+    {
+      "id": "tuberia-10",
+      "nombre": "ABRAZADERA UNICANAL 25 mm (1\")",
+      "precio": 10.17,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/abrazadera-unicanal-d2a875447f03349f0217681045191652-480-0.webp"
+    },
+    {
+      "id": "tuberia-11",
+      "nombre": "ABRAZADERA UNICANAL 19 mm (3/4\")",
+      "precio": 9.62,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/abrazadera-unicanal-845a96b430b465eb1517681044483633-480-0.webp"
+    },
+    {
+      "id": "tuberia-12",
+      "nombre": "ABRAZADERA UNICANAL 13 mm (1/2\")",
+      "precio": 7.72,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/abrazadera-unicanal-15b11028996350fa4617681041271803-480-0.webp"
+    }
+  ]
+}

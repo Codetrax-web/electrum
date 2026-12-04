@@ -1,0 +1,125 @@
+{
+  "categoria": {
+    "id": "cables",
+    "nombre": "Cables",
+    "descripcion": "Cables de baja y media tensión, desnudo, uso rudo y duplex (POT) de IUSA, Viakon, Kobrex y Condumex.",
+    "subcategorias": [
+      "Baja Tensión",
+      "Media Tensión",
+      "Desnudo",
+      "Uso Rudo",
+      "Cable Duplex (POT)"
+    ]
+  },
+  "productos": [
+    {
+      "id": "cables-01",
+      "nombre": "CABLE THW-LS/THHW-LS RoHS 12 AWG ROJO IUSA",
+      "precio": 1893.9,
+      "moneda": "MXN",
+      "marca": "IUSA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable-thw-ls_thhw-ls-12-caja-100-m-d6cf78683356e549fa17126256446481-480-0.webp",
+      "destacado": true
+    },
+    {
+      "id": "cables-02",
+      "nombre": "CABLE AL DRS XLP CUÁDRUPLEX 3 x 350 KCM + 1 x 4/0 AWG, VIAKON",
+      "precio": 625.9,
+      "moneda": "MXN",
+      "marca": "VIAKON",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable-drs-xlp-viakon-d53c818555616afeda17938521735454-480-0.webp",
+      "unidad": "por metro",
+      "destacado": true
+    },
+    {
+      "id": "cables-03",
+      "nombre": "CABLE AL DRS XLP CUÁDRUPLEX 3 x 3/0 + 1 x 1/0 AWG, VIAKON",
+      "precio": 249.9,
+      "moneda": "MXN",
+      "marca": "VIAKON",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable-drs-xlp-viakon-ac6a7a02abf4138d5617938522077552-480-0.webp",
+      "unidad": "por metro"
+    },
+    {
+      "id": "cables-04",
+      "nombre": "CABLE AL DRS XLP CUÁDRUPLEX 3 x 1/0 + 1 x 2 AWG, VIAKON",
+      "precio": 178.9,
+      "moneda": "MXN",
+      "marca": "VIAKON",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable-drs-xlp-viakon-701fe323352d3c5cf517938521898331-480-0.webp",
+      "unidad": "por metro"
+    },
+    {
+      "id": "cables-05",
+      "nombre": "CABLE DE ALUMINIO XLP-RA 15 KV 3/0 AWG, VIAKON",
+      "precio": 188.9,
+      "moneda": "MXN",
+      "marca": "VIAKON",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable-xlp-viakon-62311f61c60afbaa9817938484272589-480-0.webp",
+      "unidad": "por metro"
+    },
+    {
+      "id": "cables-06",
+      "nombre": "CABLE DE ALUMINIO XLP-RA 15 KV 1/0 AWG, VIAKON",
+      "precio": 146.9,
+      "moneda": "MXN",
+      "marca": "VIAKON",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable-xlp-viakon-1b57bf9440202cb49817938481104878-480-0.webp",
+      "unidad": "por metro"
+    },
+    {
+      "id": "cables-07",
+      "nombre": "CABLE CU DESNUDO 2/0 AWG KOBREX",
+      "precio": 323.9,
+      "moneda": "MXN",
+      "marca": "KOBREX",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable-cu-desnudo-kobrex-9be5bac22bf1138c3217495224723041-480-0.webp",
+      "unidad": "por metro"
+    },
+    {
+      "id": "cables-08",
+      "nombre": "CABLE CU DESNUDO 1/0 AWG KOBREX",
+      "precio": 261.9,
+      "moneda": "MXN",
+      "marca": "KOBREX",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable-cu-desnudo-kobrex-19592fdae5b9cc990c17495223473200-480-0.webp",
+      "unidad": "por metro"
+    },
+    {
+      "id": "cables-09",
+      "nombre": "CABLE CU DESNUDO 2 AWG KOBREX",
+      "precio": 160.9,
+      "moneda": "MXN",
+      "marca": "KOBREX",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable-cu-desnudo-kobrex-1fed994383d4f10df917495218580276-480-0.webp",
+      "unidad": "por metro"
+    },
+    {
+      "id": "cables-10",
+      "nombre": "CABLE CU DESNUDO 4 AWG KOBREX",
+      "precio": 100.9,
+      "moneda": "MXN",
+      "marca": "KOBREX",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable-cu-desnudo-kobrex-14eb6ba5138dc4727517495216345605-480-0.webp",
+      "unidad": "por metro"
+    },
+    {
+      "id": "cables-11",
+      "nombre": "CABLE CU DESNUDO 6 AWG KOBREX",
+      "precio": 63.9,
+      "moneda": "MXN",
+      "marca": "KOBREX",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable-cu-desnudo-kobrex-314791b0a38553d97917495210786633-480-0.webp",
+      "unidad": "por metro"
+    },
+    {
+      "id": "cables-12",
+      "nombre": "CABLE DE Cu DESNUDO 2/0 AWG, POR METRO, CONDUMEX",
+      "precio": 312.9,
+      "moneda": "MXN",
+      "marca": "CONDUMEX",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable_cu_desnudo_condumex-b14fef7ce3cee602bf17495201598210-480-0.webp",
+      "unidad": "por metro"
+    }
+  ]
+}
