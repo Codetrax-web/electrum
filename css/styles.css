@@ -219,11 +219,11 @@
     .steps,.cat-grid,.adv{grid-template-columns:1fr}
     .topbar{font-size:10.5px}
     .brands{padding:12px 0}
-    .car-arrow{width:34px;height:34px;font-size:20px}
-    .car-prev{left:6px}
-    .car-next{right:6px}
+    .car-arrow{width:30px;height:30px;font-size:18px;top:auto;bottom:8px;transform:none}
+    .car-prev{left:8px}
+    .car-next{right:8px}
     .car-dots{bottom:6px;gap:5px}
-    .car-dots button{width:7px;height:7px}
+    .car-dots button{width:9px;height:9px}
     .cartbar{bottom:88px;left:12px;right:12px;transform:translateY(340%);justify-content:space-between}
     .cartbar.on{transform:translateY(0)}
   }
