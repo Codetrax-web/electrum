@@ -100,6 +100,12 @@
           /* El JSON trae el precio como "precio"; el resto del código lo
              lee como "price". Se normaliza aquí para no tocar los JSON. */
           if(p.price === undefined && p.precio !== undefined) p.price = p.precio;
+          /* Índice de búsqueda: todo lo cargado en los JSON para este
+             producto — nombre, marca, SKU, categoría, subcategorías,
+             descripción de la categoría, unidad y precio. */
+          var fam = families.find(function(f){ return f.key===cat; });
+          var info = catInfo[cat] || {};
+          p._search = norm([p.nombre, p.marca||"", p.id, info.title||"", info.short||"", info.desc||"", fam ? fam.subs : "", p.unidad||"", String(p.price)].join(" "));
           products.push(p);
           productsById[p.id] = p;
         });
@@ -217,7 +223,8 @@
     e.preventDefault();
     var q = norm(document.getElementById("searchInput").value.trim());
     if(!q) return;
-    var hits = products.filter(function(p){ return norm(p.nombre + " " + (p.marca||"")).indexOf(q) !== -1; });
+    var words = q.split(/\s+/);
+    var hits = products.filter(function(p){ return words.every(function(w){ return p._search.indexOf(w) !== -1; }); });
     showCategory(null, "Resultados para: " + document.getElementById("searchInput").value.trim(),
       hits.length ? hits.length + " producto(s) encontrado(s) en el catálogo." : "", hits);
     if(!hits.length) document.getElementById("catEmpty").style.display = "block";
