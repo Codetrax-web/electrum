@@ -18,7 +18,7 @@
 
   /* HEADER */
   header{background:var(--black);color:#fff}
-  .header-top{display:flex;align-items:center;gap:22px;padding:14px 0}
+  .header-top{display:flex;align-items:center;gap:22px;padding:14px 0;flex-wrap:wrap}
   .brand{flex:none;display:flex;align-items:center;max-width:320px}
   .brand-logo{height:64px;width:auto;display:block}
   .brand-text .logo,.brand-text .slogan{display:block}
