@@ -8,7 +8,8 @@
       "Industrial",
       "Residencial"
     ],
-    "corto": "Iluminación"
+    "corto": "Iluminación",
+    "tension": "Baja Tensión"
   },
   "productos": [
     {

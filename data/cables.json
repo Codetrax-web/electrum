@@ -10,7 +10,8 @@
       "Uso Rudo",
       "Cable Duplex (POT)"
     ],
-    "corto": "Cables"
+    "corto": "Cables",
+    "tension": "Baja Tensión, Media Tensión"
   },
   "productos": [
     {

@@ -6,7 +6,10 @@
 <meta name="color-scheme" content="light" />
 <link rel="icon" href="data:," />
 <title>Electrum CDMX — Material Eléctrico de Baja y Media Tensión</title>
-<link rel="stylesheet" href="css/styles.css?v=4" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=5" />
 </head>
 <body>
 
@@ -25,7 +28,7 @@
       </form>
       <div class="account-links">
         <a href="#" data-nav="faq"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm.1 17.3a1.4 1.4 0 1 1 0-2.8 1.4 1.4 0 0 1 0 2.8zm1.2-6.1c-.6.3-.8.5-.8 1.3h-1.9c0-1.6.6-2.3 1.6-2.8.6-.3.8-.6.8-1.1 0-.7-.5-1.1-1.2-1.1-.8 0-1.3.5-1.4 1.5H8.5c.1-2.3 1.5-3.6 3.5-3.6 2 0 3.3 1.2 3.3 2.9 0 1.3-.7 2.2-2 2.9z"/></svg><span>Ayuda</span></a>
-        <a href="#" id="cartLink"><svg viewBox="0 0 24 24"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3 2h3l2.6 12.4A2 2 0 0 0 10.6 16h7.9a2 2 0 0 0 2-1.6L22 6H6"/></svg><span>Mi carrito</span><span class="cart-count" id="cartCount">0</span></a>
+        <a href="#" id="cartLink"><svg viewBox="0 0 24 24"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3 2h3l2.6 12.4A2 2 0 0 0 10.6 16h7.9a2 2 0 0 0 2-1.6L22 6H6"/></svg><span>Mi Cotización</span><span class="cart-count" id="cartCount">0</span></a>
       </div>
     </div>
   </div>
@@ -53,11 +56,25 @@
   <!-- HOME -->
   <div class="page on" id="page-home">
     <div class="hero">
-      <h1>Energía confiable para tus proyectos. <em>Especialistas en soluciones de baja y media tensión.</em></h1>
-      <p class="hours"><strong>Horario de Atención:</strong> lunes a viernes 8:00 am - 18:00 pm y sábado 8:30 am - 14:00 pm</p>
-      <div class="hero-cta">
-        <button class="btn btn-orange" data-nav="catalogos">Ver catálogos</button>
-        <a class="btn btn-dark" href="https://wa.me/525572041452" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+      <div class="wrap hero-in">
+        <p class="hero-kicker">Suministro industrial · Baja y media tensión</p>
+        <h1>El futuro de la<br>distribución eléctrica</h1>
+        <p class="hero-sub">Suministro industrial de baja y media tensión para grandes obras.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://wa.me/525572041452?text=Hola%2C%20quiero%20solicitar%20una%20cotizaci%C3%B3n%20para%20mi%20proyecto." target="_blank" rel="noopener">Solicitar Cotización</a>
+          <button class="btn btn-ghost" data-nav="catalogos">Ver Catálogo</button>
+        </div>
+        <form class="searchbox hero-search" id="heroSearchForm">
+          <input type="search" id="heroSearchInput" placeholder="Buscar material, transformadores, cableado..." aria-label="Buscar productos" />
+          <button type="submit" aria-label="Buscar"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/></svg></button>
+        </form>
+        <div class="hero-chips">
+          <button type="button" data-tension="Baja Tensión">Baja Tensión</button>
+          <button type="button" data-tension="Media Tensión">Media Tensión</button>
+          <button type="button" data-cat="cables">Cables</button>
+          <button type="button" data-cat="gabinetes-tableros">Tableros</button>
+        </div>
+        <p class="hours"><strong>Horario de Atención:</strong> lunes a viernes 8:00 am - 18:00 pm y sábado 8:30 am - 14:00 pm</p>
       </div>
     </div>
 
@@ -95,11 +112,11 @@
       </div>
       <div class="benefit">
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M2 6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zm2 2v2h16V8zm2 8a1.6 1.6 0 1 0 0-3.2A1.6 1.6 0 0 0 6 16z"/></svg></div>
-        <h3>Pagá como quieras</h3><p>Paga fácilmente con transferencia o depósito bancario.</p>
+        <h3>Paga como quieras</h3><p>Paga fácilmente con transferencia o depósito bancario.</p>
       </div>
       <div class="benefit">
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5zm-1.2 14.6-3-3 1.4-1.4 1.6 1.6 4-4 1.4 1.4z"/></svg></div>
-        <h3>Comprá con seguridad</h3><p>Navega y compra con total tranquilidad.</p>
+        <h3>Compra con seguridad</h3><p>Navega y compra con total tranquilidad.</p>
       </div>
     </div></div>
   </div>
@@ -138,8 +155,8 @@
         <img src="assets/img/Sello.png" alt="Electrum" loading="lazy">
         <div class="about-seal-txt"><h3>Energía confiable para tus proyectos</h3><p>Especialistas en soluciones de baja y media tensión.</p></div>
         <div class="hero-cta">
-          <a class="btn btn-orange" href="https://wa.me/525572041452" target="_blank" rel="noopener">Cotizar mi proyecto</a>
-          <button class="btn btn-dark" data-nav="catalogos">Ver catálogos por marca</button>
+          <a class="btn btn-primary" href="https://wa.me/525572041452" target="_blank" rel="noopener">Cotizar mi proyecto</a>
+          <button class="btn btn-ghost" data-nav="catalogos">Ver catálogos por marca</button>
         </div>
       </div>
     </div>
@@ -173,13 +190,25 @@
         <strong>WhatsApp:</strong> <a href="https://wa.me/525572041452" target="_blank" rel="noopener" style="color:var(--orange-dark);font-weight:700">55 7204 1452</a> · <strong>Teléfono:</strong> 5518143584 · <strong>Correo:</strong> <a href="mailto:cotizacion@electrumcdmx.es" style="color:var(--orange-dark);font-weight:700">cotizacion@electrumcdmx.es</a></p>
         <p style="color:var(--muted);font-size:14px">ELECTRUM opera bajo un modelo de atención 100% en línea, por lo que no contamos con dirección física de atención al público.</p>
       </div>
+      <div class="contact-grid">
+        <div class="coverage">
+          <h3>Cobertura en CDMX y Área Metropolitana</h3>
+          <p>Enviamos a toda la República Mexicana. En la CDMX el envío es gratuito con una compra mínima de $4,999.99 y la entrega toma de 1 a 2 días hábiles según existencias.</p>
+          <p class="cov-note">Atención 100% en línea, sin tienda física de atención al público.</p>
+        </div>
+        <div class="contact-cards">
+          <a class="contact-card" href="https://wa.me/525572041452" target="_blank" rel="noopener"><b>WhatsApp</b><span>55 7204 1452</span></a>
+          <a class="contact-card" href="tel:+525518143584"><b>Llamar por teléfono</b><span>55 1814 3584</span></a>
+          <a class="contact-card" href="mailto:cotizacion@electrumcdmx.es"><b>Correo electrónico</b><span>cotizacion@electrumcdmx.es</span></a>
+        </div>
+      </div>
       <form class="contact" id="contactForm">
         <label>Nombre<input required name="nombre" autocomplete="name" placeholder="Tu nombre completo"></label>
         <label>Correo electrónico<input required type="email" name="correo" autocomplete="email" placeholder="tucorreo@ejemplo.com"></label>
         <label>Teléfono<input name="telefono" autocomplete="tel" placeholder="55 0000 0000"></label>
         <label>Mensaje<textarea required name="mensaje" placeholder="Cuéntanos qué material necesitas o los datos de tu proyecto"></textarea></label>
         <div class="form-ok" id="formOk">¡Gracias! Preparamos tu mensaje: al enviarlo se abrirá tu correo dirigido a cotizacion@electrumcdmx.es con los datos que escribiste.</div>
-        <button class="btn btn-orange" type="submit">ENVIAR</button>
+        <button class="btn btn-primary" type="submit">ENVIAR</button>
       </form>
     </div>
   </div>
@@ -291,19 +320,19 @@
 
 <div class="cartbar" id="cartBar">
   <span class="total" id="cartBarText">Total: $0.00 MXN</span>
-  <button id="cartBarBtn">Ver carrito</button>
+  <button id="cartBarBtn">Ver Cotización</button>
 </div>
 
-<div class="cart-modal" id="cartModal" role="dialog" aria-label="Mi carrito">
+<div class="cart-modal" id="cartModal" role="dialog" aria-label="Tu cotización">
   <div class="cart-box">
-    <h3>Mi carrito</h3>
+    <h3>Tu Cotización</h3>
     <div class="sub">Revisa tu pedido y cotízalo por WhatsApp o correo.</div>
     <div id="cartItems"></div>
     <div class="cart-total-row"><span>Total</span><span id="cartTotal">$0.00 MXN</span></div>
     <p class="cart-note">El costo de envío se calcula según tu ubicación. Envío gratuito en la CDMX con una compra mínima de $4,999.99. Los precios están en pesos mexicanos (MXN).</p>
     <div class="cart-actions">
-      <button class="btn btn-dark" id="cartClose">Seguir comprando</button>
-      <a class="btn btn-orange" id="cartQuote" href="https://wa.me/525572041452" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+      <button class="btn btn-outline" id="cartClose">Seguir comprando</button>
+      <a class="btn btn-primary" id="cartQuote" href="https://wa.me/525572041452" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
       <a class="btn btn-dark" id="cartQuoteMail" href="mailto:cotizacion@electrumcdmx.es">Cotizar por correo</a>
     </div>
   </div>

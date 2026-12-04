@@ -54,16 +54,16 @@
   };
 
   var families = [
-    {key:"tuberia", name:"Tubería y Canalización", subs:"Tubo Conduit Pared Delgada · Tubo Conduit Pared Gruesa · Tubos Flexibles Metálicos y Plásticos (Tubo Flexible, Tubo Licuatite, Tubos Corrugados) · Tubo de PVC (Ligero, Pesado) · Perfiles · Accesorios & Soportería", tag:"Tubo conduit y charolas", tint:"#ede9fe", ink:"#7c3aed", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>'},
-    {key:"cables", name:"Cables", subs:"Baja Tensión · Media Tensión · Desnudo · Uso Rudo · Cable Duplex (POT)", tag:"Cables y alambres", tint:"#dcfce7", ink:"#16a34a", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7V3"/><path d="M15 7V3"/><path d="M7 7h10v4a5 5 0 0 1-10 0V7z"/><path d="M12 16v5"/></svg>'},
-    {key:"gabinetes-cajas", name:"Gabinetes, Cajas, Registros y Accesorios", subs:"Cajas, Registros y Accesorios · Condulets · Gabinetes Himel · Bases de Medidor", tag:"Cajas, registros y condulets", tint:"#fce7f3", ink:"#db2777", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>'},
-    {key:"accesorios", name:"Accesorios para Instalación Eléctrica", subs:"Cinchos · Cintas · Fusibles · Taquetes & Conectores · Empalmes & Terminales Termocontráctiles · Fotoceldas & Sensores de Movimiento · Medición", tag:"Cinchos, cintas y conectores", tint:"#fee2e2", ink:"#dc2626", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>'},
-    {key:"gabinetes-tableros", name:"Gabinetes & Tableros", subs:"Gabinetes para Interruptores PowerPact · Tableros (Alumbrado BTN, Alumbrado NF, Alumbrado NQ)", tag:"Tableros de alumbrado", tint:"#dbeafe", ink:"#2563eb", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>'},
-    {key:"centros-carga", name:"Centros de Carga y Dispositivos Protección", subs:"Centros de Carga · Centros de Carga QO · Interruptores de Seguridad · Interruptores (Breakers) (Atornillables, Enchufables) · Interruptores Industriales (HDA, HDL, JDA, JDL)", tag:"Centros de carga y tableros", tint:"#ccfbf1", ink:"#0d9488", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="5"/><circle cx="16" cy="12" r="2.6" fill="currentColor" stroke="none"/></svg>'},
-    {key:"tierras", name:"Sistema de Tierras", subs:"Conexiones Exotérmicas · Compuestos · Conectores Mecánicos · Conectores a Compresión · Electrodos (Varillas) & Barras de Tierra", tag:"Pararrayos y conexiones", tint:"#d1fae5", ink:"#059669", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>'},
-    {key:"transformadores", name:"Transformadores", subs:"Pedestal · Seco · Accesorios para Redes Subterráneas (Elastimold, Chardon)", tag:"Transformadores y redes", tint:"#ffedd5", ink:"#ea580c", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>'},
-    {key:"iluminacion", name:"Iluminación", subs:"Comercial · Industrial · Residencial", tag:"Led, focos y luminarias", tint:"#fef3c7", ink:"#d97706", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg>'},
-    {key:"placas", name:"Placas, Contactos & Artefactos de Conexión", subs:"Bticino (Quinziño Go, Living Light) · Estevez (Status, Zenit) · Dispositivos de Entrada Recta (Eaton Arrow Hart) · Dispositivos con Seguro de Media Vuelta (Eaton Arrow Hart, Hubbell Wiring Device-Kellems) · Placas Uso Industrial & Comercial (Eaton Arrow Hart)", tag:"Contactos y conectores", tint:"#e0e7ff", ink:"#4f46e5", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="9" cy="10" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r="1.1" fill="currentColor" stroke="none"/><circle cx="9" cy="15" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="15" r="1.1" fill="currentColor" stroke="none"/></svg>'}
+    {key:"tuberia", name:"Tubería y Canalización", subs:"Tubo Conduit Pared Delgada · Tubo Conduit Pared Gruesa · Tubos Flexibles Metálicos y Plásticos (Tubo Flexible, Tubo Licuatite, Tubos Corrugados) · Tubo de PVC (Ligero, Pesado) · Perfiles · Accesorios & Soportería", tag:"Tubo conduit y charolas", tint:"#111111", ink:"#FF6A00", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>'},
+    {key:"cables", name:"Cables", subs:"Baja Tensión · Media Tensión · Desnudo · Uso Rudo · Cable Duplex (POT)", tag:"Cables y alambres", tint:"#111111", ink:"#FF6A00", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7V3"/><path d="M15 7V3"/><path d="M7 7h10v4a5 5 0 0 1-10 0V7z"/><path d="M12 16v5"/></svg>'},
+    {key:"gabinetes-cajas", name:"Gabinetes, Cajas, Registros y Accesorios", subs:"Cajas, Registros y Accesorios · Condulets · Gabinetes Himel · Bases de Medidor", tag:"Cajas, registros y condulets", tint:"#111111", ink:"#FF6A00", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>'},
+    {key:"accesorios", name:"Accesorios para Instalación Eléctrica", subs:"Cinchos · Cintas · Fusibles · Taquetes & Conectores · Empalmes & Terminales Termocontráctiles · Fotoceldas & Sensores de Movimiento · Medición", tag:"Cinchos, cintas y conectores", tint:"#111111", ink:"#FF6A00", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>'},
+    {key:"gabinetes-tableros", name:"Gabinetes & Tableros", subs:"Gabinetes para Interruptores PowerPact · Tableros (Alumbrado BTN, Alumbrado NF, Alumbrado NQ)", tag:"Tableros de alumbrado", tint:"#111111", ink:"#FF6A00", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>'},
+    {key:"centros-carga", name:"Centros de Carga y Dispositivos Protección", subs:"Centros de Carga · Centros de Carga QO · Interruptores de Seguridad · Interruptores (Breakers) (Atornillables, Enchufables) · Interruptores Industriales (HDA, HDL, JDA, JDL)", tag:"Centros de carga y tableros", tint:"#111111", ink:"#FF6A00", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="5"/><circle cx="16" cy="12" r="2.6" fill="currentColor" stroke="none"/></svg>'},
+    {key:"tierras", name:"Sistema de Tierras", subs:"Conexiones Exotérmicas · Compuestos · Conectores Mecánicos · Conectores a Compresión · Electrodos (Varillas) & Barras de Tierra", tag:"Pararrayos y conexiones", tint:"#111111", ink:"#FF6A00", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>'},
+    {key:"transformadores", name:"Transformadores", subs:"Pedestal · Seco · Accesorios para Redes Subterráneas (Elastimold, Chardon)", tag:"Transformadores y redes", tint:"#111111", ink:"#FF6A00", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>'},
+    {key:"iluminacion", name:"Iluminación", subs:"Comercial · Industrial · Residencial", tag:"Led, focos y luminarias", tint:"#111111", ink:"#FF6A00", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg>'},
+    {key:"placas", name:"Placas, Contactos & Artefactos de Conexión", subs:"Bticino (Quinziño Go, Living Light) · Estevez (Status, Zenit) · Dispositivos de Entrada Recta (Eaton Arrow Hart) · Dispositivos con Seguro de Media Vuelta (Eaton Arrow Hart, Hubbell Wiring Device-Kellems) · Placas Uso Industrial & Comercial (Eaton Arrow Hart)", tag:"Contactos y conectores", tint:"#111111", ink:"#FF6A00", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="9" cy="10" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r="1.1" fill="currentColor" stroke="none"/><circle cx="9" cy="15" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="15" r="1.1" fill="currentColor" stroke="none"/></svg>'}
   ];
 
   /* ---------- Rendering ---------- */
@@ -74,10 +74,15 @@
     var img = p.imagen
       ? '<img src="'+esc(p.imagen)+'" alt="'+esc(p.nombre)+'" loading="lazy" onerror="imgFallback(this,\''+esc(p.cat)+'\')">'
       : art(fallbackKind[p.cat] || "box");
-    return '<article class="card"><div class="art" data-detail="'+esc(p.id)+'">' + img +
+    var badge = p.marca ? '<span class="brand-badge">'+esc(p.marca)+'</span>' : '';
+    var specs = [p.marca||"", "SKU "+p.id].filter(Boolean).join(" · ");
+    return '<article class="card"><div class="art" data-detail="'+esc(p.id)+'">' + badge + img +
       '</div><div class="body"><h3 data-detail="'+esc(p.id)+'">'+esc(p.nombre)+'</h3>' +
+      '<div class="card-specs">'+esc(specs)+'</div>' +
+      '<div class="card-tags"><span class="tag">'+esc(p.tension||"Baja Tensión")+'</span></div>' +
       '<div class="price">'+money(p.price)+' <small>MXN</small></div>' +
-      '<button type="button" class="btn btn-ficha" data-ficha="Catalogos/'+esc(p.id)+'.pdf">↓ Ficha técnica</button></div></article>';
+      '<div class="card-actions"><button type="button" class="btn btn-cotizar" data-add="'+esc(p.id)+'">Cotizar</button>' +
+      '<button type="button" class="btn btn-ficha" data-ficha="Catalogos/'+esc(p.id)+'.pdf">↓ Ficha técnica</button></div></div></article>';
   }
   function renderGrid(el, list){
     el.innerHTML = list.map(function(p){ return cardHTML(p); }).join("");
@@ -106,7 +111,9 @@
              descripción de la categoría, unidad y precio. */
           var fam = families.find(function(f){ return f.key===cat; });
           var info = catInfo[cat] || {};
-          p._search = norm([p.nombre, p.marca||"", p.id, info.title||"", info.short||"", info.desc||"", fam ? fam.subs : "", p.unidad||"", String(p.price)].join(" "));
+          var tension = (file.categoria.tension||"");
+          p.tension = tension;
+          p._search = norm([p.nombre, p.marca||"", p.id, info.title||"", info.short||"", info.desc||"", fam ? fam.subs : "", p.unidad||"", String(p.price), tension].join(" "));
           products.push(p);
           productsById[p.id] = p;
         });
@@ -274,6 +281,8 @@
     if(cat){ e.preventDefault(); closeDetail(); showCategory(cat.getAttribute("data-cat")); return; }
     var bs = e.target.closest("[data-brand-search]");
     if(bs){ e.preventDefault(); if(!carSwiped) runSearch(bs.getAttribute("data-brand-search")); return; }
+    var chip = e.target.closest("[data-tension]");
+    if(chip){ runTension(chip.getAttribute("data-tension")); return; }
     var add = e.target.closest("[data-add]");
     if(add){ addToCart(add.getAttribute("data-add"), 1, add); return; }
     var det = e.target.closest("[data-detail]");
@@ -303,9 +312,24 @@
     if(!hits.length) document.getElementById("catEmpty").style.display = "block";
   }
 
+  /* Los chips de tensión del inicio filtran por el campo "tension" de la
+     categoría, no por texto libre: "Media Tensión" no debe traer los
+     productos "MEDIA VUELTA" de Placas, que solo comparten la palabra. */
+  function runTension(t){
+    var hits = products.filter(function(p){ return (p.tension||"").indexOf(t) !== -1; });
+    showCategory(null, "Tensión: " + t,
+      hits.length ? hits.length + " producto(s) encontrado(s) en el catálogo." : "", hits);
+    if(!hits.length) document.getElementById("catEmpty").style.display = "block";
+  }
+
   document.getElementById("searchForm").addEventListener("submit", function(e){
     e.preventDefault();
     runSearch(document.getElementById("searchInput").value);
+  });
+
+  document.getElementById("heroSearchForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    runSearch(document.getElementById("heroSearchInput").value);
   });
 
   /* ---------- Cart (in-memory) ---------- */
@@ -318,7 +342,7 @@
     document.getElementById("cartBarText").textContent = n + (n===1?" producto · ":" productos · ") + "Total: " + money(t) + " MXN";
     document.getElementById("cartBar").classList.toggle("on", n>0);
     var box = document.getElementById("cartItems");
-    if(!n){ box.innerHTML = '<p style="color:var(--muted);font-size:14px">Tu carrito está vacío. Agrega productos con el botón “Agregar al carrito”.</p>'; }
+    if(!n){ box.innerHTML = '<p style="color:var(--muted);font-size:14px">Tu cotización está vacía. Agrega productos con el botón “Cotizar” o “Agregar a Cotización”.</p>'; }
     else{
       box.innerHTML = Object.keys(cart).map(function(k){
         var p = productsById[k];
@@ -389,21 +413,29 @@
         '<div class="m-gallery">' + thumb + '<div class="m-main">' + img + '</div></div>' +
         '<div class="m-info">' +
           '<h3>'+esc(p.nombre)+'</h3>' +
+          '<div class="card-specs">SKU '+esc(p.id)+' · '+esc(p.marca||"Electrum")+'</div>' +
           '<div class="price">'+money(p.price)+' <small>MXN</small></div>' +
           '<div class="m-iva">Precio con IVA'+(p.unidad ? ' · Precio '+esc(p.unidad) : '')+'</div>' +
-          '<button class="m-more" id="mMoreBtn">Ver más detalles</button>' +
+          '<h4 class="m-spec-title">Especificaciones Técnicas</h4>' +
+          '<table class="m-spec">' +
+            '<tr><td>Marca</td><td>'+esc(p.marca||"Electrum")+'</td></tr>' +
+            '<tr><td>SKU</td><td>'+esc(p.id)+'</td></tr>' +
+            '<tr><td>Categoría</td><td>'+esc(catName(p.cat))+'</td></tr>' +
+            '<tr><td>Tensión</td><td>'+esc(p.tension||"Baja Tensión")+'</td></tr>' +
+            (p.unidad ? '<tr><td>Unidad</td><td>'+esc(p.unidad)+'</td></tr>' : '') +
+          '</table>' +
+          '<button type="button" class="btn btn-ficha" data-ficha="Catalogos/'+esc(p.id)+'.pdf">↓ Descargar Ficha Técnica (PDF)</button>' +
           '<div class="m-qtyrow"><span class="qty"><button id="qtyMinus" aria-label="Quitar uno">−</button><input id="qtyInput" value="1" readonly aria-label="Cantidad"><button id="qtyPlus" aria-label="Agregar uno">+</button></span>' +
-          '<button class="m-add" id="mAddBtn">Agregar al carrito</button></div>' +
+          '<button class="m-add" id="mAddBtn">Agregar a Cotización</button></div>' +
           '<div class="m-stock">en stock</div>' +
           '<div class="m-quote">' +
             '<a class="btn btn-wa" id="mWaBtn" href="#" target="_blank" rel="noopener">Cotizar por WhatsApp</a>' +
             '<a class="btn btn-mail" id="mMailBtn" href="#">Cotizar por correo</a>' +
           '</div>' +
-          '<button type="button" class="btn btn-ficha" data-ficha="Catalogos/'+esc(p.id)+'.pdf">↓ Ficha técnica</button>' +
+          '<button class="m-more" id="mMoreBtn">Ver más detalles</button>' +
           '<p class="m-note">Tus datos cuidados durante toda la compra.</p>' +
           '<p class="m-note">Envíos 100% asegurados a toda la República Mexicana.</p>' +
           '<div class="m-details" id="mDetails" hidden>' +
-            '<div class="brandline">'+esc(p.marca||"Electrum")+' · SKU '+esc(p.id)+'</div>' +
             (fam ? '<p class="m-subs">'+esc(fam.subs)+'</p>' : '') +
             '<p class="m-desc">'+esc((catInfo[p.cat]||{}).desc||"")+'</p>' +
           '</div>' +

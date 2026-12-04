@@ -9,7 +9,8 @@
       "Tableros Alumbrado NF",
       "Tableros Alumbrado NQ"
     ],
-    "corto": "Tableros"
+    "corto": "Tableros",
+    "tension": "Baja Tensión"
   },
   "productos": [
     {

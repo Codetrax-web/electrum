@@ -128,6 +128,29 @@ no se ha subido, avisa que aún no está disponible y sugiere pedirlo por
 WhatsApp. No hay que tocar el código cuando se suba un PDF nuevo: en cuanto
 el archivo esté en `Catalogos/` con el nombre correcto, el botón ya funciona.
 
+## Diseño
+
+El sitio usa el sistema de diseño de Electrum: fondo oscuro `#111111`,
+naranja primario `#FF6A00`, fondo claro `#F2F2F2`, texto secundario
+`#6B6B6B` y azul de acento `#1E5BFF`. Tipografías: Space Grotesk
+(títulos) y Plus Jakarta Sans (texto), cargadas desde Google Fonts.
+
+- Botón primario: naranja con texto oscuro ("Solicitar Cotización",
+  "Agregar a Cotización"). Botón oscuro: negro con texto blanco.
+  Botón fantasma: transparente con borde blanco (solo sobre fondo oscuro).
+  Botón contorno: blanco con borde negro (sobre fondo claro).
+- Las tarjetas muestran insignia de marca, nombre, marca · SKU, etiqueta de
+  tensión, precio y los botones "Cotizar" (agrega a la cotización) y
+  "Ficha técnica".
+- El carrito se llama "Mi Cotización": no es una compra, es una solicitud
+  de cotización por WhatsApp o correo.
+- El campo `tension` de cada categoría en `data/*.json` clasifica la
+  familia como "Baja Tensión", "Media Tensión" o "Baja y Media Tensión"
+  (cables). Los chips del buscador del inicio usan esa clasificación.
+- La hoja de estilos se carga versionada (`css/styles.css?v=N`): sube el
+  número `v` cada vez que cambie el CSS, o los navegadores seguirán
+  sirviendo la versión vieja.
+
 ## Desarrollo local
 
 El sitio ya no depende de `fetch()` para el catálogo (va incluido en

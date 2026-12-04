@@ -10,7 +10,8 @@
       "Conectores Mecánicos",
       "Conectores a Compresión",
       "Electrodos (Varillas) & Barras de Tierra"
-    ]
+    ],
+    "tension": "Baja Tensión"
   },
   "productos": [
     {
