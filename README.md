@@ -14,7 +14,10 @@ en GitHub Pages.
 ├── css/
 │   └── styles.css      # Todos los estilos
 ├── js/
+│   ├── catalog-data.js # Catálogo completo incluido en la página (generado, ver abajo)
 │   └── script.js       # Lógica: catálogo, búsqueda, carrito, navegación
+├── tools/
+│   └── build-catalog-data.py  # Regenera js/catalog-data.js desde data/
 ├── data/               # Contenido de productos, un archivo JSON por categoría (10)
 │   ├── tuberia.json
 │   ├── cables.json
@@ -33,11 +36,17 @@ en GitHub Pages.
 
 ## Contenido y productos
 
-El contenido de los productos **no está en el HTML ni en el JS**: vive en
-`data/*.json`, un archivo por categoría (10 categorías, 122 productos).
-Al cargar la página, `js/script.js` lee los diez archivos y dibuja las
-secciones *Novedades*, *Lo más buscado*, las páginas de categoría y los
-resultados de búsqueda.
+El contenido de los productos **no está en el HTML**: vive en `data/*.json`,
+un archivo por categoría (10 categorías, 122 productos). Para que la tienda
+no dependa de cargar esos archivos en el navegador, el catálogo va incluido
+en la página en `js/catalog-data.js` (generado desde los JSON), y
+`js/script.js` lo lee directamente al cargar. Las secciones *Novedades*,
+*Lo más buscado*, las páginas de categoría y los resultados de búsqueda se
+dibujan desde ahí.
+
+Cada categoría tiene además su propia dirección, por ejemplo
+`#/categoria/cables`, así que se puede compartir el enlace directo a una
+categoría y abrirla sin pasar por el menú.
 
 ### Detalle de producto
 
@@ -79,10 +88,17 @@ y los botones de agregar al carrito y cotizar por WhatsApp. Se cierra con la
 
 1. Abre el JSON de su categoría en `data/`.
 2. Agrega un objeto con el formato de arriba (o edita precio, nombre o imagen).
-3. Guarda y recarga: no hay que tocar el HTML ni el JS.
-4. Para una categoría nueva: crea `data/nueva-categoria.json` con la misma
-   estructura, agrégala a la lista `DATA_FILES` de `js/script.js` y añade su
-   familia en `families` y su descripción en `catInfo`.
+3. Regenera el catálogo incluido (obligatorio, o el cambio no se verá en el sitio):
+
+```bash
+python3 tools/build-catalog-data.py
+```
+
+4. Sube los cambios. No hay que tocar el HTML ni el JS.
+5. Para una categoría nueva: crea `data/nueva-categoria.json` con la misma
+   estructura, agrégala a la lista `ORDER` de `tools/build-catalog-data.py`
+   y añade su familia en `families` y su descripción en `catInfo` de
+   `js/script.js`.
 
 ### Imágenes
 
@@ -97,8 +113,10 @@ donde viven las imágenes originales. Para autoalojarlas:
 
 ## Desarrollo local
 
-`fetch()` no permite leer los JSON con `file://`, así que el sitio debe servirse
-por HTTP. Desde la raíz del repo:
+El sitio ya no depende de `fetch()` para el catálogo (va incluido en
+`js/catalog-data.js`), así que también abre directo con doble clic, pero
+para probarlo como se publica es mejor servirlo por HTTP. Desde la raíz del
+repo:
 
 ```bash
 python3 -m http.server 8000

@@ -1,6 +1,6 @@
 (function(){
   "use strict";
-  var money = function(n){ return "$" + n.toLocaleString("es-MX",{minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var money = function(n){ n = Number(n) || 0; return "$" + n.toLocaleString("es-MX",{minimumFractionDigits:2, maximumFractionDigits:2}); };
 
   /* ---------- Product art (fallback illustration if a photo fails to load) ---------- */
   function art(kind){
@@ -33,12 +33,10 @@
     if(d) d.innerHTML = art(fallbackKind[cat] || "box");
   };
 
-  /* ---------- Data: one JSON file per category ---------- */
-  var DATA_FILES = ["data/tuberia.json", "data/cables.json", "data/gabinetes-cajas.json", "data/accesorios.json", "data/tableros.json", "data/centros-carga.json", "data/tierras.json", "data/transformadores.json", "data/luminaria.json", "data/placas.json"];
+  /* ---------- Data: catálogo incluido en la página (js/catalog-data.js) ---------- */
   var products = [];
   var productsById = {};
   var dataLoaded = false;
-  var catalogPromise = null;
   var novedades = [];
   var buscado = [];
 
@@ -98,27 +96,26 @@
   }
 
   function loadCatalog(){
-    return Promise.all(DATA_FILES.map(function(f){
-      return fetch(f).then(function(r){
-        if(!r.ok) throw new Error("No se pudo cargar " + f);
-        return r.json();
-      });
-    })).then(function(files){
-      files.forEach(function(file){
+    try {
+      (window.CATALOG_DATA || []).forEach(function(file){
         var cat = file.categoria.id;
         file.productos.forEach(function(p){
           p.cat = cat;
+          /* El JSON trae el precio como "precio"; el resto del código lo
+             lee como "price". Se normaliza aquí para no tocar los JSON. */
+          if(p.price === undefined && p.precio !== undefined) p.price = p.precio;
           products.push(p);
           productsById[p.id] = p;
         });
       });
+      if(!products.length) throw new Error("Catálogo vacío");
       novedades = products.filter(function(p){ return p.novedad; });
       buscado = products.filter(function(p){ return p.destacado; });
       dataLoaded = true;
       renderCatalog();
-    }).catch(function(){
+    } catch(e){
       renderCatalogError();
-    });
+    }
   }
 
   document.getElementById("brandStrip").innerHTML = [
@@ -127,11 +124,11 @@
   ].map(function(b){ return '<span class="brand-chip '+b[2]+'">'+b[0]+(b[1]?'<small>'+b[1]+'</small>':'')+'</span>'; }).join("");
 
   document.getElementById("famGrid").innerHTML = families.map(function(f){
-    return '<div class="fam"><h3>'+esc(f.name)+'</h3><p>'+esc(f.subs)+'</p><button data-cat="'+f.key+'">Ver productos</button></div>';
+    return '<div class="fam"><h3>'+esc(f.name)+'</h3><p>'+esc(f.subs)+'</p><a class="fam-link" href="#/categoria/'+f.key+'" data-cat="'+f.key+'">Ver productos</a></div>';
   }).join("");
 
   document.getElementById("dropPanel").innerHTML = families.map(function(f){
-    return '<a href="#" data-cat="'+f.key+'">'+esc(f.name)+'<span class="subs">'+esc(f.subs)+'</span></a>';
+    return '<a href="#/categoria/'+f.key+'" data-cat="'+f.key+'">'+esc(f.name)+'<span class="subs">'+esc(f.subs)+'</span></a>';
   }).join("");
 
   var catalogs = [
@@ -159,6 +156,9 @@
     document.querySelectorAll(".menu a[data-nav]").forEach(function(a){ a.classList.toggle("active", a.getAttribute("data-nav")===id); });
     document.getElementById("mainMenu").classList.remove("open");
     document.getElementById("dropLi").classList.remove("open");
+    if(id !== "cat"){
+      try { history.replaceState(null, "", window.location.pathname + window.location.search); } catch(e){}
+    }
     window.scrollTo({top:0, behavior:"smooth"});
   }
   function showCategory(key, titleOverride, descOverride, listOverride){
@@ -169,27 +169,31 @@
     document.getElementById("catDesc").textContent = descOverride || info.desc;
     renderGrid(document.getElementById("gridCat"), list, "");
     var empty = document.getElementById("catEmpty");
-    if(!dataLoaded && !listOverride){
-      empty.textContent = "Cargando catálogo…";
-      empty.style.display = "block";
-      var shownTitle = titleOverride || info.title;
-      catalogPromise.then(function(){
-        if(!document.getElementById("page-cat").classList.contains("on")) return;
-        if(document.getElementById("catTitle").textContent !== shownTitle) return;
-        if(dataLoaded){ showCategory(key, titleOverride, descOverride); }
-        else {
-          empty.textContent = "No se pudo cargar el catálogo. Revisa tu conexión y vuelve a intentarlo.";
-          empty.style.display = "block";
-        }
-      });
-    } else if(!list.length && catInfo[key]){
+    if(!list.length && catInfo[key]){
       empty.textContent = "Esta familia se cotiza sobre pedido. Escríbenos por WhatsApp al 55 7204 1452 o a cotizacion@electrumcdmx.es y te enviamos precio y disponibilidad hoy mismo.";
       empty.style.display = "block";
     } else {
       empty.style.display = list.length ? "none" : "block";
     }
+    if(key && catInfo[key]){
+      var want = "#/categoria/" + key;
+      if(window.location.hash !== want){
+        try { history.replaceState(null, "", want); } catch(e){}
+      }
+    } else if(!key){
+      try { history.replaceState(null, "", window.location.pathname + window.location.search); } catch(e){}
+    }
     showPage("cat");
   }
+  /* Las categorías también tienen dirección propia (#/categoria/cables):
+     si el clic no llegara al manejador, el navegador cambia el hash
+     por sí solo y este escucha lo abre igual. */
+  function routeFromHash(){
+    var m = window.location.hash.match(/^#\/categoria\/([\w-]+)$/);
+    if(m && catInfo[m[1]]){ showCategory(m[1]); return; }
+    if(window.location.hash === "#/" || window.location.hash === ""){ showPage("home"); }
+  }
+  window.addEventListener("hashchange", routeFromHash);
   document.addEventListener("click", function(e){
     var nav = e.target.closest("[data-nav]");
     if(nav){ e.preventDefault(); showPage(nav.getAttribute("data-nav")); return; }
@@ -320,6 +324,7 @@
     if(e.key==="Escape"){ closeDetail(); document.getElementById("cartModal").classList.remove("on"); }
   });
 
-  /* ---------- Load the catalog from data/*.json ---------- */
-  catalogPromise = loadCatalog();
+  /* ---------- Load the catalog (incluido en js/catalog-data.js) ---------- */
+  loadCatalog();
+  routeFromHash();
 })();

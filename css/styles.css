@@ -110,8 +110,8 @@
   .fam{border:1px solid var(--line);border-radius:8px;padding:16px 18px;background:#fff}
   .fam h3{margin:0 0 8px;font-size:15px;text-transform:uppercase;color:var(--blue3)}
   .fam p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.7}
-  .fam button{margin-top:10px;background:none;border:1px solid var(--orange);color:var(--orange-dark);border-radius:6px;padding:8px 14px;font-weight:700;font-size:13px;min-height:38px}
-  .fam button:hover{background:var(--orange);color:#fff}
+  .fam button,.fam a.fam-link{margin-top:10px;background:none;border:1px solid var(--orange);color:var(--orange-dark);border-radius:6px;padding:8px 14px;font-weight:700;font-size:13px;min-height:38px;display:inline-flex;align-items:center;text-decoration:none}
+  .fam button:hover,.fam a.fam-link:hover{background:var(--orange);color:#fff}
 
   /* PAGES */
   .page{display:none}
