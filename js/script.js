@@ -38,6 +38,7 @@
   var products = [];
   var productsById = {};
   var dataLoaded = false;
+  var catalogPromise = null;
   var novedades = [];
   var buscado = [];
 
@@ -130,7 +131,7 @@
   }).join("");
 
   document.getElementById("dropPanel").innerHTML = families.map(function(f){
-    return '<a href="#" data-cat="'+f.key+'">'+esc(f.name)+'</a><span class="subs">'+esc(f.subs)+'</span>';
+    return '<a href="#" data-cat="'+f.key+'">'+esc(f.name)+'<span class="subs">'+esc(f.subs)+'</span></a>';
   }).join("");
 
   var catalogs = [
@@ -168,9 +169,19 @@
     document.getElementById("catDesc").textContent = descOverride || info.desc;
     renderGrid(document.getElementById("gridCat"), list, "");
     var empty = document.getElementById("catEmpty");
-    if(!dataLoaded){
+    if(!dataLoaded && !listOverride){
       empty.textContent = "Cargando catálogo…";
       empty.style.display = "block";
+      var shownTitle = titleOverride || info.title;
+      catalogPromise.then(function(){
+        if(!document.getElementById("page-cat").classList.contains("on")) return;
+        if(document.getElementById("catTitle").textContent !== shownTitle) return;
+        if(dataLoaded){ showCategory(key, titleOverride, descOverride); }
+        else {
+          empty.textContent = "No se pudo cargar el catálogo. Revisa tu conexión y vuelve a intentarlo.";
+          empty.style.display = "block";
+        }
+      });
     } else if(!list.length && catInfo[key]){
       empty.textContent = "Esta familia se cotiza sobre pedido. Escríbenos por WhatsApp al 55 7204 1452 o a cotizacion@electrumcdmx.es y te enviamos precio y disponibilidad hoy mismo.";
       empty.style.display = "block";
@@ -310,5 +321,5 @@
   });
 
   /* ---------- Load the catalog from data/*.json ---------- */
-  loadCatalog();
+  catalogPromise = loadCatalog();
 })();
