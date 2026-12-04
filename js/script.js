@@ -120,10 +120,45 @@
     }
   }
 
-  document.getElementById("brandStrip").innerHTML = [
-    ["SQUARE D","by Schneider Electric","blue"],["ERICO","CADWELD","red"],["IUSA","","teal"],["CONDUMEX","","blue"],
-    ["VIAKON","",""],["ANCLO","","red"],["TECNOLITE","","teal"],["HUBBELL","","blue"],["KOBREX","",""],["BTICINO","","red"]
-  ].map(function(b){ return '<span class="brand-chip '+b[2]+'">'+b[0]+(b[1]?'<small>'+b[1]+'</small>':'')+'</span>'; }).join("");
+  /* ---------- Carrusel de marcas (banners de la tienda, avance automático) ---------- */
+  var brandBanners = window.BRAND_BANNERS || [];
+  var carIndex = 0, carTimer = null, carSwiped = false;
+  var carTrack = document.getElementById("carTrack");
+  var carDots = document.getElementById("carDots");
+  var carousel = document.getElementById("brandCarousel");
+  carTrack.innerHTML = brandBanners.map(function(b, i){
+    return '<a class="car-slide" href="#" data-brand-search="' + esc(b.q) + '" aria-label="Ver productos ' + esc(b.name) + '"><img src="' + esc(b.img) + '" srcset="' + esc(b.img640) + ' 640w, ' + esc(b.img) + ' 1024w, ' + esc(b.img1920) + ' 1920w" sizes="(max-width:640px) 100vw, 1240px" alt="' + esc(b.name) + '" loading="' + (i === 0 ? "eager" : "lazy") + '"></a>';
+  }).join("");
+  carDots.innerHTML = brandBanners.map(function(b, i){
+    return '<button data-dot="' + i + '" aria-label="Marca ' + (i+1) + ": " + esc(b.name) + '"></button>';
+  }).join("");
+  function carGo(i){
+    carIndex = (i + brandBanners.length) % brandBanners.length;
+    carTrack.style.transform = "translateX(-" + (carIndex*100) + "%)";
+    Array.prototype.forEach.call(carDots.children, function(d, j){ d.classList.toggle("on", j === carIndex); });
+  }
+  function carStop(){ if(carTimer){ clearInterval(carTimer); carTimer = null; } }
+  function carAuto(){ carStop(); carTimer = setInterval(function(){ carGo(carIndex + 1); }, 4500); }
+  document.getElementById("carPrev").addEventListener("click", function(){ carGo(carIndex - 1); carAuto(); });
+  document.getElementById("carNext").addEventListener("click", function(){ carGo(carIndex + 1); carAuto(); });
+  carDots.addEventListener("click", function(e){
+    var d = e.target.closest("[data-dot]");
+    if(d){ carGo(Number(d.getAttribute("data-dot"))); carAuto(); }
+  });
+  carousel.addEventListener("mouseenter", carStop);
+  carousel.addEventListener("mouseleave", carAuto);
+  document.addEventListener("visibilitychange", function(){ if(document.hidden) carStop(); else carAuto(); });
+  var touchX = null;
+  carousel.addEventListener("touchstart", function(e){ touchX = e.changedTouches[0].clientX; carStop(); }, {passive:true});
+  carousel.addEventListener("touchend", function(e){
+    if(touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    if(Math.abs(dx) > 40){ carGo(carIndex + (dx < 0 ? 1 : -1)); carSwiped = true; setTimeout(function(){ carSwiped = false; }, 100); }
+    touchX = null;
+    carAuto();
+  }, {passive:true});
+  carGo(0);
+  carAuto();
 
   document.getElementById("famGrid").innerHTML = families.map(function(f){
     return '<div class="fam"><h3>'+esc(f.name)+'</h3><p>'+esc(f.subs)+'</p><a class="fam-link" href="#/categoria/'+f.key+'" data-cat="'+f.key+'">Ver productos</a></div>';
@@ -201,6 +236,8 @@
     if(nav){ e.preventDefault(); closeDetail(); showPage(nav.getAttribute("data-nav")); return; }
     var cat = e.target.closest("[data-cat]");
     if(cat){ e.preventDefault(); closeDetail(); showCategory(cat.getAttribute("data-cat")); return; }
+    var bs = e.target.closest("[data-brand-search]");
+    if(bs){ e.preventDefault(); if(!carSwiped) runSearch(bs.getAttribute("data-brand-search")); return; }
     var add = e.target.closest("[data-add]");
     if(add){ addToCart(add.getAttribute("data-add"), 1, add); return; }
     var det = e.target.closest("[data-detail]");
@@ -219,15 +256,20 @@
 
   /* ---------- Search ---------- */
   function norm(t){ return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""); }
-  document.getElementById("searchForm").addEventListener("submit", function(e){
-    e.preventDefault();
-    var q = norm(document.getElementById("searchInput").value.trim());
-    if(!q) return;
-    var words = q.split(/\s+/);
+  function runSearch(q){
+    document.getElementById("searchInput").value = q;
+    var nq = norm(q.trim());
+    if(!nq) return;
+    var words = nq.split(/\s+/);
     var hits = products.filter(function(p){ return words.every(function(w){ return p._search.indexOf(w) !== -1; }); });
-    showCategory(null, "Resultados para: " + document.getElementById("searchInput").value.trim(),
+    showCategory(null, "Resultados para: " + q.trim(),
       hits.length ? hits.length + " producto(s) encontrado(s) en el catálogo." : "", hits);
     if(!hits.length) document.getElementById("catEmpty").style.display = "block";
+  }
+
+  document.getElementById("searchForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    runSearch(document.getElementById("searchInput").value);
   });
 
   /* ---------- Cart (in-memory) ---------- */

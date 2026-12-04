@@ -66,12 +66,19 @@
   .btn-dark{background:var(--black);color:#fff}
   .btn-dark:hover{background:#2a2a30}
 
-  /* BRAND STRIP */
-  .brands{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;padding:16px 0}
-  .brands .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;align-items:center}
-  .brand-chip{font-weight:900;letter-spacing:.08em;font-size:15px;color:#3a3f4a;text-transform:uppercase;white-space:nowrap}
-  .brand-chip small{display:block;font-size:9px;letter-spacing:.3em;color:#9a9aa4;font-weight:700;text-align:center}
-  .brand-chip.blue{color:var(--blue3)} .brand-chip.red{color:#b3271e} .brand-chip.teal{color:#0e6e6e}
+  /* BRAND CAROUSEL */
+  .brands{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;padding:18px 0}
+  .carousel{position:relative;overflow:hidden;border-radius:12px}
+  .car-track{display:flex;transition:transform .55s ease}
+  .car-slide{flex:0 0 100%;min-width:0;display:block}
+  .car-slide img{width:100%;height:auto;display:block}
+  .car-arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.7);background:rgba(0,0,0,.35);color:#fff;font-size:26px;line-height:1;display:grid;place-items:center;z-index:2;padding:0 0 2px}
+  .car-arrow:hover{background:rgba(0,0,0,.6)}
+  .car-prev{left:12px}
+  .car-next{right:12px}
+  .car-dots{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);display:flex;gap:7px;z-index:2}
+  .car-dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.55);cursor:pointer}
+  .car-dots button.on{background:#fff;transform:scale(1.25)}
 
   /* SECTIONS */
   section.block{padding:38px 0 8px}
@@ -211,6 +218,12 @@
     .foot-grid{grid-template-columns:1fr}
     .steps,.cat-grid,.adv{grid-template-columns:1fr}
     .topbar{font-size:10.5px}
+    .brands{padding:12px 0}
+    .car-arrow{width:34px;height:34px;font-size:20px}
+    .car-prev{left:6px}
+    .car-next{right:6px}
+    .car-dots{bottom:6px;gap:5px}
+    .car-dots button{width:7px;height:7px}
     .cartbar{bottom:88px;left:12px;right:12px;transform:translateY(340%);justify-content:space-between}
     .cartbar.on{transform:translateY(0)}
   }
