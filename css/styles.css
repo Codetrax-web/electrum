@@ -77,7 +77,7 @@
   .car-prev{left:12px}
   .car-next{right:12px}
   .car-dots{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);display:flex;gap:7px;z-index:2}
-  .car-dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.55);cursor:pointer}
+  .car-dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.55);cursor:pointer;box-shadow:0 0 0 1px rgba(0,0,0,.45)}
   .car-dots button.on{background:#fff;transform:scale(1.25)}
 
   /* SECTIONS */
