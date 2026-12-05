@@ -152,9 +152,15 @@ naranja primario `#FF6A00`, fondo claro `#F2F2F2`, texto secundario
 - La página de categoría/lista (Productos, resultados de búsqueda) lleva
   una barra lateral a la izquierda: las 10 categorías (con la actual
   marcada), un botón "Ver todo" (los 122 productos) y un filtro por marca
-  con casillas y conteos, que filtra la vista actual sin recargar. El
-  buscador del hero se quitó (el del encabezado sigue siendo el buscador
-  del sitio).
+  con casillas y conteos, que filtra la vista actual sin recargar. En
+  móvil (≤980px) la barra no se apila arriba: se abre como cajón desde la
+  izquierda con el botón "Filtrar" (con fondo oscuro y botón ✕ para
+  cerrarla; al elegir una categoría se cierra sola). Junto a "Filtrar"
+  hay un selector de orden — "Más vendidos" (los destacados primero, es
+  el orden por defecto), "Precio: menor a mayor", "Precio: mayor a
+  menor" y "Nombre: A a Z" — que ordena la vista actual sin recargar.
+  El buscador del hero se quitó (el del encabezado sigue siendo el
+  buscador del sitio).
 - La hoja de estilos se carga versionada (`css/styles.css?v=N`): sube el
   número `v` cada vez que cambie el CSS, o los navegadores seguirán
   sirviendo la versión vieja.

@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=7" />
+<link rel="stylesheet" href="css/styles.css?v=8" />
 </head>
 <body>
 
@@ -116,6 +116,7 @@
     <div class="wrap">
       <div class="cat-layout">
         <aside class="cat-sidebar">
+          <button type="button" class="cat-close" id="catCloseBtn" aria-label="Cerrar filtros">✕</button>
           <h3>Categorías</h3>
           <ul class="cat-list" id="catList"></ul>
           <button type="button" class="btn btn-outline cat-all" id="catAllBtn">Ver todo</button>
@@ -124,11 +125,21 @@
             <div class="filter-group"><h4>Marca</h4><div id="brandFilter"></div></div>
           </div>
         </aside>
+        <div class="cat-backdrop" id="catBackdrop"></div>
         <div class="cat-main">
           <div class="page-head">
             <div class="crumb">Inicio · <b id="catCrumb">Categoría</b></div>
             <h2 id="catTitle">Categoría</h2>
             <p id="catDesc"></p>
+          </div>
+          <div class="cat-toolbar">
+            <button type="button" class="btn btn-outline cat-filter-btn" id="catFilterBtn">Filtrar <svg viewBox="0 0 24 24"><path d="M3 5h18l-7 8v5l-4 2v-7L3 5z"/></svg></button>
+            <select class="cat-sort" id="catSort" aria-label="Ordenar productos">
+              <option value="vendidos">Más vendidos</option>
+              <option value="precio-asc">Precio: menor a mayor</option>
+              <option value="precio-desc">Precio: mayor a menor</option>
+              <option value="nombre">Nombre: A a Z</option>
+            </select>
           </div>
           <div class="grid" id="gridCat" style="padding-bottom:20px"></div>
           <p class="empty-msg" id="catEmpty" style="display:none">No encontramos productos con ese criterio. Prueba con otra palabra o revisa las categorías del menú Productos.</p>

@@ -282,7 +282,7 @@
     var nav = e.target.closest("[data-nav]");
     if(nav){ e.preventDefault(); closeDetail(); showPage(nav.getAttribute("data-nav")); return; }
     var cat = e.target.closest("[data-cat]");
-    if(cat){ e.preventDefault(); closeDetail(); showCategory(cat.getAttribute("data-cat")); return; }
+    if(cat){ e.preventDefault(); closeDetail(); showCategory(cat.getAttribute("data-cat")); closeDrawer(); return; }
     var bs = e.target.closest("[data-brand-search]");
     if(bs){ e.preventDefault(); if(!carSwiped) runSearch(bs.getAttribute("data-brand-search")); return; }
     var add = e.target.closest("[data-add]");
@@ -309,6 +309,7 @@
   }).join("");
   document.getElementById("catAllBtn").addEventListener("click", function(){
     showCategory(null, "Todos los productos", products.length + " productos en el catálogo.", products);
+    closeDrawer();
   });
   function renderBrandFilter(){
     var box = document.getElementById("brandFilter");
@@ -321,6 +322,10 @@
   }
   function applyCatFilter(){
     var list = currentList.filter(function(p){ return !activeBrands.size || activeBrands.has(p.marca||"Electrum"); });
+    if(sortMode === "precio-asc") list.sort(function(a,b){ return a.price - b.price; });
+    else if(sortMode === "precio-desc") list.sort(function(a,b){ return b.price - a.price; });
+    else if(sortMode === "nombre") list.sort(function(a,b){ return a.nombre.localeCompare(b.nombre, "es"); });
+    else list.sort(function(a,b){ return (b.destacado?1:0)-(a.destacado?1:0); });
     renderGrid(document.getElementById("gridCat"), list);
     var empty = document.getElementById("catEmpty");
     if(currentList.length && !list.length){
@@ -334,6 +339,21 @@
     var cb = e.target.closest("input[type=checkbox]");
     if(!cb) return;
     if(cb.checked) activeBrands.add(cb.value); else activeBrands.delete(cb.value);
+    applyCatFilter();
+  });
+
+  /* En móvil la barra lateral es un cajón que se abre con "Filtrar" */
+  var sidebar = document.querySelector(".cat-sidebar");
+  var backdrop = document.getElementById("catBackdrop");
+  var sortMode = "vendidos";
+  function openDrawer(){ sidebar.classList.add("open"); backdrop.classList.add("open"); }
+  function closeDrawer(){ sidebar.classList.remove("open"); backdrop.classList.remove("open"); }
+  document.getElementById("catFilterBtn").addEventListener("click", openDrawer);
+  document.getElementById("catCloseBtn").addEventListener("click", closeDrawer);
+  backdrop.addEventListener("click", closeDrawer);
+  document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeDrawer(); });
+  document.getElementById("catSort").addEventListener("change", function(e){
+    sortMode = e.target.value;
     applyCatFilter();
   });
 
