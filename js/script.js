@@ -209,7 +209,7 @@
         a.click();
         a.remove();
       } else {
-        showToast("El catálogo " + name + " aún no está disponible para descarga. Pídelo por WhatsApp al 55 7204 1452.");
+        showToast(name + " aún no está disponible para descarga. Pídelo por WhatsApp al 55 7204 1452.");
       }
     }).catch(function(){
       showToast("No se pudo abrir el catálogo. Pídelo por WhatsApp al 55 7204 1452.");
