@@ -282,7 +282,7 @@
     var nav = e.target.closest("[data-nav]");
     if(nav){ e.preventDefault(); closeDetail(); showPage(nav.getAttribute("data-nav")); return; }
     var cat = e.target.closest("[data-cat]");
-    if(cat){ e.preventDefault(); closeDetail(); showCategory(cat.getAttribute("data-cat")); closeDrawer(); return; }
+    if(cat){ e.preventDefault(); closeDetail(); showCategory(cat.getAttribute("data-cat")); closeFilter(); return; }
     var bs = e.target.closest("[data-brand-search]");
     if(bs){ e.preventDefault(); if(!carSwiped) runSearch(bs.getAttribute("data-brand-search")); return; }
     var add = e.target.closest("[data-add]");
@@ -309,7 +309,7 @@
   }).join("");
   document.getElementById("catAllBtn").addEventListener("click", function(){
     showCategory(null, "Todos los productos", products.length + " productos en el catálogo.", products);
-    closeDrawer();
+    closeFilter();
   });
   function renderBrandFilter(){
     var box = document.getElementById("brandFilter");
@@ -342,16 +342,22 @@
     applyCatFilter();
   });
 
-  /* En móvil la barra lateral es un cajón que se abre con "Filtrar" */
+  /* En móvil "Filtrar" despliega las categorías como un menú debajo del
+     botón, igual que el selector de orden: no es un cajón lateral. */
   var sidebar = document.querySelector(".cat-sidebar");
   var backdrop = document.getElementById("catBackdrop");
   var sortMode = "vendidos";
-  function openDrawer(){ sidebar.classList.add("open"); backdrop.classList.add("open"); }
-  function closeDrawer(){ sidebar.classList.remove("open"); backdrop.classList.remove("open"); }
-  document.getElementById("catFilterBtn").addEventListener("click", openDrawer);
-  document.getElementById("catCloseBtn").addEventListener("click", closeDrawer);
-  backdrop.addEventListener("click", closeDrawer);
-  document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeDrawer(); });
+  function openFilter(){
+    var r = document.getElementById("catFilterBtn").getBoundingClientRect();
+    sidebar.style.top = (r.bottom + window.scrollY + 8) + "px";
+    sidebar.classList.add("open"); backdrop.classList.add("open");
+  }
+  function closeFilter(){ sidebar.classList.remove("open"); backdrop.classList.remove("open"); }
+  document.getElementById("catFilterBtn").addEventListener("click", openFilter);
+  document.getElementById("catCloseBtn").addEventListener("click", closeFilter);
+  backdrop.addEventListener("click", closeFilter);
+  document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeFilter(); });
+  window.addEventListener("scroll", function(){ if(window.innerWidth <= 980) closeFilter(); }, { passive: true });
   document.getElementById("catSort").addEventListener("change", function(e){
     sortMode = e.target.value;
     applyCatFilter();
