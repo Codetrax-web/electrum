@@ -145,8 +145,16 @@ naranja primario `#FF6A00`, fondo claro `#F2F2F2`, texto secundario
 - El carrito se llama "Mi Cotización": no es una compra, es una solicitud
   de cotización por WhatsApp o correo.
 - El campo `tension` de cada categoría en `data/*.json` clasifica la
-  familia como "Baja Tensión", "Media Tensión" o "Baja y Media Tensión"
-  (cables). Los chips del buscador del inicio usan esa clasificación.
+  familia como "Baja Tensión", "Media Tensión" o "Baja Tensión, Media
+  Tensión" (cables). Se muestra en la etiqueta de cada tarjeta y en la
+  tabla de especificaciones del detalle, y forma parte del índice de
+  búsqueda.
+- La página de categoría/lista (Productos, resultados de búsqueda) lleva
+  una barra lateral a la izquierda: las 10 categorías (con la actual
+  marcada), un botón "Ver todo" (los 122 productos) y un filtro por marca
+  con casillas y conteos, que filtra la vista actual sin recargar. El
+  buscador del hero se quitó (el del encabezado sigue siendo el buscador
+  del sitio).
 - La hoja de estilos se carga versionada (`css/styles.css?v=N`): sube el
   número `v` cada vez que cambie el CSS, o los navegadores seguirán
   sirviendo la versión vieja.

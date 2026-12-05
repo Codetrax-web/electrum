@@ -212,13 +212,17 @@
     document.getElementById("catTitle").textContent = titleOverride || info.title;
     document.getElementById("catCrumb").textContent = titleOverride || info.title;
     document.getElementById("catDesc").textContent = descOverride || info.desc;
-    renderGrid(document.getElementById("gridCat"), list);
+    currentList = list;
+    activeBrands = new Set();
+    renderBrandFilter();
+    applyCatFilter();
+    document.querySelectorAll("#catList a").forEach(function(a){ a.classList.toggle("on", a.getAttribute("data-cat")===key); });
     var empty = document.getElementById("catEmpty");
     if(!list.length && catInfo[key]){
       empty.textContent = "Esta familia se cotiza sobre pedido. Escríbenos por WhatsApp al 55 7204 1452 o a cotizacion@electrumcdmx.es y te enviamos precio y disponibilidad hoy mismo.";
       empty.style.display = "block";
-    } else {
-      empty.style.display = list.length ? "none" : "block";
+    } else if(!list.length){
+      empty.style.display = "block";
     }
     if(key && catInfo[key]){
       var want = "#/categoria/" + key;
@@ -281,8 +285,6 @@
     if(cat){ e.preventDefault(); closeDetail(); showCategory(cat.getAttribute("data-cat")); return; }
     var bs = e.target.closest("[data-brand-search]");
     if(bs){ e.preventDefault(); if(!carSwiped) runSearch(bs.getAttribute("data-brand-search")); return; }
-    var chip = e.target.closest("[data-tension]");
-    if(chip){ runTension(chip.getAttribute("data-tension")); return; }
     var add = e.target.closest("[data-add]");
     if(add){ addToCart(add.getAttribute("data-add"), 1, add); return; }
     var det = e.target.closest("[data-detail]");
@@ -299,6 +301,42 @@
     document.getElementById("mainMenu").classList.toggle("open");
   });
 
+  /* ---------- Category sidebar: categorías + filtro por marca ---------- */
+  var currentList = [];
+  var activeBrands = new Set();
+  document.getElementById("catList").innerHTML = families.map(function(f){
+    return '<li><a href="#/categoria/'+f.key+'" data-cat="'+f.key+'">'+esc(f.name)+'</a></li>';
+  }).join("");
+  document.getElementById("catAllBtn").addEventListener("click", function(){
+    showCategory(null, "Todos los productos", products.length + " productos en el catálogo.", products);
+  });
+  function renderBrandFilter(){
+    var box = document.getElementById("brandFilter");
+    var counts = {};
+    currentList.forEach(function(p){ var m = p.marca || "Electrum"; counts[m] = (counts[m]||0)+1; });
+    var brands = Object.keys(counts).sort();
+    box.innerHTML = brands.length ? brands.map(function(b){
+      return '<label class="brand-check"><input type="checkbox" value="'+esc(b)+'"'+(activeBrands.has(b)?" checked":"")+'> '+esc(b)+' <span>('+counts[b]+')</span></label>';
+    }).join("") : '<p class="filter-empty">Sin marcas en esta vista.</p>';
+  }
+  function applyCatFilter(){
+    var list = currentList.filter(function(p){ return !activeBrands.size || activeBrands.has(p.marca||"Electrum"); });
+    renderGrid(document.getElementById("gridCat"), list);
+    var empty = document.getElementById("catEmpty");
+    if(currentList.length && !list.length){
+      empty.textContent = "No hay productos de esa marca en esta vista. Quita el filtro o revisa otra categoría.";
+      empty.style.display = "block";
+    } else if(list.length){
+      empty.style.display = "none";
+    }
+  }
+  document.getElementById("brandFilter").addEventListener("change", function(e){
+    var cb = e.target.closest("input[type=checkbox]");
+    if(!cb) return;
+    if(cb.checked) activeBrands.add(cb.value); else activeBrands.delete(cb.value);
+    applyCatFilter();
+  });
+
   /* ---------- Search ---------- */
   function norm(t){ return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""); }
   function runSearch(q){
@@ -312,24 +350,9 @@
     if(!hits.length) document.getElementById("catEmpty").style.display = "block";
   }
 
-  /* Los chips de tensión del inicio filtran por el campo "tension" de la
-     categoría, no por texto libre: "Media Tensión" no debe traer los
-     productos "MEDIA VUELTA" de Placas, que solo comparten la palabra. */
-  function runTension(t){
-    var hits = products.filter(function(p){ return (p.tension||"").indexOf(t) !== -1; });
-    showCategory(null, "Tensión: " + t,
-      hits.length ? hits.length + " producto(s) encontrado(s) en el catálogo." : "", hits);
-    if(!hits.length) document.getElementById("catEmpty").style.display = "block";
-  }
-
   document.getElementById("searchForm").addEventListener("submit", function(e){
     e.preventDefault();
     runSearch(document.getElementById("searchInput").value);
-  });
-
-  document.getElementById("heroSearchForm").addEventListener("submit", function(e){
-    e.preventDefault();
-    runSearch(document.getElementById("heroSearchInput").value);
   });
 
   /* ---------- Cart (in-memory) ---------- */

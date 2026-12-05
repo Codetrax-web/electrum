@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=6" />
+<link rel="stylesheet" href="css/styles.css?v=7" />
 </head>
 <body>
 
@@ -64,16 +64,6 @@
           <a class="btn btn-primary" href="https://wa.me/525572041452?text=Hola%2C%20quiero%20solicitar%20una%20cotizaci%C3%B3n%20para%20mi%20proyecto." target="_blank" rel="noopener">Solicitar Cotización</a>
           <button class="btn btn-ghost" data-nav="catalogos">Ver Catálogo</button>
         </div>
-        <form class="searchbox hero-search" id="heroSearchForm">
-          <input type="search" id="heroSearchInput" placeholder="Buscar material, transformadores, cableado..." aria-label="Buscar productos" />
-          <button type="submit" aria-label="Buscar"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/></svg></button>
-        </form>
-        <div class="hero-chips">
-          <button type="button" data-tension="Baja Tensión">Baja Tensión</button>
-          <button type="button" data-tension="Media Tensión">Media Tensión</button>
-          <button type="button" data-cat="cables">Cables</button>
-          <button type="button" data-cat="gabinetes-tableros">Tableros</button>
-        </div>
         <p class="hours"><strong>Horario de Atención:</strong> lunes a viernes 8:00 am - 18:00 pm y sábado 8:30 am - 14:00 pm</p>
       </div>
     </div>
@@ -124,13 +114,26 @@
   <!-- CATEGORY / SEARCH -->
   <div class="page" id="page-cat">
     <div class="wrap">
-      <div class="page-head">
-        <div class="crumb">Inicio · <b id="catCrumb">Categoría</b></div>
-        <h2 id="catTitle">Categoría</h2>
-        <p id="catDesc"></p>
+      <div class="cat-layout">
+        <aside class="cat-sidebar">
+          <h3>Categorías</h3>
+          <ul class="cat-list" id="catList"></ul>
+          <button type="button" class="btn btn-outline cat-all" id="catAllBtn">Ver todo</button>
+          <div class="cat-filter">
+            <h3>Filtrar por</h3>
+            <div class="filter-group"><h4>Marca</h4><div id="brandFilter"></div></div>
+          </div>
+        </aside>
+        <div class="cat-main">
+          <div class="page-head">
+            <div class="crumb">Inicio · <b id="catCrumb">Categoría</b></div>
+            <h2 id="catTitle">Categoría</h2>
+            <p id="catDesc"></p>
+          </div>
+          <div class="grid" id="gridCat" style="padding-bottom:20px"></div>
+          <p class="empty-msg" id="catEmpty" style="display:none">No encontramos productos con ese criterio. Prueba con otra palabra o revisa las categorías del menú Productos.</p>
+        </div>
       </div>
-      <div class="grid" id="gridCat" style="padding-bottom:20px"></div>
-      <p class="empty-msg" id="catEmpty" style="display:none">No encontramos productos con ese criterio. Prueba con otra palabra o revisa las categorías del menú Productos.</p>
     </div>
   </div>
 
