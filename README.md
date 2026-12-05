@@ -144,11 +144,20 @@ naranja primario `#FF6A00`, fondo claro `#F2F2F2`, texto secundario
   "Ficha técnica".
 - El carrito se llama "Mi Cotización": no es una compra, es una solicitud
   de cotización por WhatsApp o correo.
-- El campo `tension` de cada categoría en `data/*.json` clasifica la
-  familia como "Baja Tensión", "Media Tensión" o "Baja Tensión, Media
-  Tensión" (cables). Se muestra en la etiqueta de cada tarjeta y en la
-  tabla de especificaciones del detalle, y forma parte del índice de
-  búsqueda.
+- La página Cómo Comprar muestra los 4 pasos con iconos de línea naranja
+  sobre círculo oscuro (documento con lupa, carrito con +, sobre con
+  palomita, camión con CDMX) en el orden de la referencia, no con
+  números.
+- La página Catálogos muestra 12 tarjetas con foto real de producto de
+  la tienda, título, descripción y botón naranja "Descargar PDF". El
+  botón descarga `Catalogos/<marca>.pdf` si el archivo ya está subido
+  (square-d.pdf, condumex.pdf, eaton.pdf, anclo.pdf, cadweld-erico.pdf,
+  catusa.pdf, hubbell-burndy.pdf, tecnolite.pdf, rymco-poliflex.pdf,
+  electrum-material-basico.pdf, electrum-sistemas-proteccion.pdf,
+  otras-marcas.pdf); si no, avisa con un toast que se pida por WhatsApp
+  — igual que las fichas técnicas. No se muestran tamaños de archivo
+  inventados: los MB de la referencia no corresponden a archivos reales
+  del repositorio.
 - La página de categoría/lista (Productos, resultados de búsqueda) lleva
   una barra lateral a la izquierda: las 10 categorías (con la actual
   marcada), un botón "Ver todo" (los 122 productos) y un filtro por marca
