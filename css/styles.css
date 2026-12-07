@@ -215,8 +215,13 @@
   form.contact input,form.contact textarea{border:1px solid #d9d9de;border-radius:10px;padding:12px 14px;font-size:15px;font-family:inherit;min-height:46px;width:100%}
   form.contact input:focus,form.contact textarea:focus{outline:0;border-color:var(--orange);box-shadow:0 0 0 3px rgba(255,106,0,.15)}
   form.contact textarea{min-height:120px;resize:vertical}
+  form.contact select{border:1px solid #d9d9de;border-radius:10px;padding:12px 14px;font-size:15px;font-family:inherit;min-height:46px;width:100%;background:#fff}
+  form.contact input[type=file]{padding:10px 12px}
+  form.contact .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:560px){form.contact .form-row{grid-template-columns:1fr}}
   .form-ok{background:#e9f9ee;border:1px solid #bfe8cc;color:#14532d;padding:14px 16px;border-radius:8px;font-size:14.5px;display:none}
   .form-ok.on{display:block}
+  .form-error{background:#fdecec;border:1px solid #f5c2c2;color:#7a1f1f;padding:14px 16px;border-radius:8px;font-size:14.5px;display:none}
 
   /* CONTACTO: cobertura + tarjetas */
   .contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;padding:8px 0 26px}
