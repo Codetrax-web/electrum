@@ -218,10 +218,13 @@
       </div>
       <form class="contact" id="contactForm">
         <label>Nombre<input required name="nombre" autocomplete="name" placeholder="Tu nombre completo"></label>
-        <label>Correo electrónico<input required type="email" name="correo" autocomplete="email" placeholder="tucorreo@ejemplo.com"></label>
+        <label>Correo electrónico<input required type="email" name="email" autocomplete="email" placeholder="tucorreo@ejemplo.com"></label>
         <label>Teléfono<input name="telefono" autocomplete="tel" placeholder="55 0000 0000"></label>
         <label>Mensaje<textarea required name="mensaje" placeholder="Cuéntanos qué material necesitas o los datos de tu proyecto"></textarea></label>
-        <div class="form-ok" id="formOk">¡Gracias! Preparamos tu mensaje: al enviarlo se abrirá tu correo dirigido a cotizacion@electrumcdmx.es con los datos que escribiste.</div>
+        <input type="hidden" name="_subject" value="Cotización — Electrum CDMX">
+        <input type="text" name="_gotcha" style="display:none">
+        <div class="form-ok" id="formOk">¡Gracias! Recibimos tu mensaje y te contactaremos para preparar tu cotización formal.</div>
+        <div class="form-error" id="formError" style="display:none">Hubo un problema al enviar tu mensaje. Inténtalo de nuevo o escríbenos por WhatsApp al 55 7204 1452.</div>
         <button class="btn btn-primary" type="submit">ENVIAR</button>
       </form>
     </div>
