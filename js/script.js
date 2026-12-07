@@ -455,6 +455,17 @@
     var ok = document.getElementById("formOk");
     var err = document.getElementById("formError");
     ok.classList.remove("on"); err.style.display = "none";
+    // El asunto refleja el tipo de solicitud elegido
+    var tipo = this.querySelector('select[name="tipo"]').value;
+    var nombre = this.querySelector('input[name="nombre"]').value;
+    document.getElementById("formSubject").value = tipo + " — " + nombre;
+    // Formspree acepta hasta 25 MB por archivo
+    var file = this.querySelector('input[name="archivo"]').files[0];
+    if (file && file.size > 25 * 1024 * 1024) {
+      err.textContent = "El archivo supera los 25 MB. Súbelo más ligero o mándalo por WhatsApp al 55 7204 1452.";
+      err.style.display = "block";
+      return;
+    }
     btn.disabled = true; btn.textContent = "ENVIANDO...";
     try {
       var res = await fetch("https://formspree.io/f/xkjbgjga", {
