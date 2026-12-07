@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=11" />
+<link rel="stylesheet" href="css/styles.css?v=12" />
 </head>
 <body>
 
@@ -216,7 +216,7 @@
           <a class="contact-card" href="mailto:cotizacion@electrumcdmx.es"><b>Correo electrónico</b><span>cotizacion@electrumcdmx.es</span></a>
         </div>
       </div>
-      <form class="contact" id="contactForm" enctype="multipart/form-data">
+      <form class="contact" id="contactForm">
         <label>Nombre<input required name="nombre" autocomplete="name" placeholder="Tu nombre completo"></label>
         <div class="form-row">
           <label>Correo electrónico<input required type="email" name="email" autocomplete="email" placeholder="tucorreo@ejemplo.com"></label>
@@ -231,7 +231,7 @@
           </select>
         </label>
         <label>Mensaje<textarea required name="mensaje" placeholder="Cuéntanos qué material necesitas o los datos de tu proyecto"></textarea></label>
-        <label>Adjuntar archivo<input type="file" name="archivo" accept=".pdf,.doc,.docx,.xls,.xlsx,.png,.jpg,.jpeg"></label>
+        <p class="form-hint">Si necesitas adjuntar un archivo (PDF, fotos o planos), mándalo por WhatsApp al 55 7204 1452 después de enviar este formulario.</p>
         <input type="hidden" name="_subject" id="formSubject" value="Cotización — Electrum CDMX">
         <input type="text" name="_gotcha" style="display:none">
         <div class="form-ok" id="formOk">¡Gracias! Recibimos tu mensaje y te contactaremos para preparar tu cotización formal.</div>
