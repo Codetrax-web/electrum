@@ -448,13 +448,28 @@
   document.getElementById("cartModal").addEventListener("click", function(e){ if(e.target===this) this.classList.remove("on"); });
   refreshCart();
 
-  /* ---------- Contact form -> mailto ---------- */
-  document.getElementById("contactForm").addEventListener("submit", function(e){
+  /* ---------- Contact form -> Formspree ---------- */
+  document.getElementById("contactForm").addEventListener("submit", async function(e){
     e.preventDefault();
-    var f = new FormData(this);
-    var body = "Nombre: " + f.get("nombre") + "\nCorreo: " + f.get("correo") + "\nTeléfono: " + (f.get("telefono")||"") + "\n\nMensaje:\n" + f.get("mensaje");
-    document.getElementById("formOk").classList.add("on");
-    window.location.href = "mailto:cotizacion@electrumcdmx.es?subject=" + encodeURIComponent("Cotización — " + f.get("nombre")) + "&body=" + encodeURIComponent(body);
+    var btn = this.querySelector('button[type="submit"]');
+    var ok = document.getElementById("formOk");
+    var err = document.getElementById("formError");
+    ok.classList.remove("on"); err.style.display = "none";
+    btn.disabled = true; btn.textContent = "ENVIANDO...";
+    try {
+      var res = await fetch("https://formspree.io/f/xkjbgjga", {
+        method: "POST",
+        body: new FormData(this),
+        headers: { "Accept": "application/json" }
+      });
+      if (!res.ok) throw new Error("Formspree error");
+      ok.classList.add("on");
+      this.reset();
+    } catch (ex) {
+      err.style.display = "block";
+    } finally {
+      btn.disabled = false; btn.textContent = "ENVIAR";
+    }
   });
 
   /* ---------- Rotating top bar ---------- */
