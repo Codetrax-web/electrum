@@ -454,9 +454,12 @@
   var PAYPAL_ME = "https://paypal.me/electrum172";
   var MP_LINK = "https://link.mercadopago.com.mx/electrumcdmx";
   var SUPABASE_URL = ""; // Se llena con la URL del proyecto (https://....supabase.co) cuando Damian lo cree; vacía = el botón de Mercado Pago abre el link de monto abierto
+  var PAYPAL_CLIENT_ID = ""; // Client ID en vivo de PayPal (developer.paypal.com, cuenta Business de Electrum); vacío = PayPal abre el link paypal.me
   var ORIGIN_CP = ""; // CP de origen (bodega de Electrum), lo pone Damian
   var coShipping = { state: "none", cost: 0, label: "" }; // state: none|calc|ok|free|na
   var coPaypalUrl = "";
+  var coPaypalOrderId = "";
+  var paypalBtnRendered = false;
   var coOrder = null;
   function orderTotal(){ return cartTotal() + (coShipping.cost || 0); }
   function isCdmxCp(cp){ var n = Number(cp); return n >= 1000 && n <= 16999; }
@@ -503,6 +506,7 @@
     if(coShipping.state === "ok") text += "\nEnvío (" + coOrder.ship + "): " + money(coShipping.cost) + " MXN";
     else if(coShipping.state === "free") text += "\nEnvío gratis en CDMX";
     else if(coShipping.state === "na") text += "\nEnvío: por cotizar";
+    if(coPaypalOrderId) text += "\nReferencia PayPal: " + coPaypalOrderId;
     if(coOrder.bill) text += coOrder.billText;
     text += "\nTe mando mi comprobante.";
     document.getElementById("coWaConfirm").href = "https://wa.me/525572041452?text=" + encodeURIComponent(text);
@@ -608,6 +612,8 @@
     updateMpNote();
     showCoStep(3);
     quoteShipping();
+    loadPaypalSdk(function(){ updatePayButtons(); });
+    updatePayButtons();
   });
   function mpCartItems(){
     var items = Object.keys(cart).map(function(k){
@@ -630,11 +636,63 @@
       else window.open(MP_LINK, "_blank");
     }).catch(function(){ window.open(MP_LINK, "_blank"); }).finally(function(){ if(btn) btn.innerHTML = orig; });
   }
+  function loadPaypalSdk(cb){
+    if(window.paypal){ cb(true); return; }
+    if(!PAYPAL_CLIENT_ID){ cb(false); return; }
+    var s = document.createElement("script");
+    s.src = "https://www.paypal.com/sdk/js?client-id=" + encodeURIComponent(PAYPAL_CLIENT_ID) + "&currency=MXN&intent=capture&locale=es_MX";
+    s.onload = function(){ cb(true); };
+    s.onerror = function(){ cb(false); };
+    document.head.appendChild(s);
+  }
+  function renderPaypalBtn(){
+    var box = document.getElementById("coPaypalBtn");
+    if(!box || paypalBtnRendered || !window.paypal) return;
+    if(!document.getElementById("checkoutModal").classList.contains("on")) return;
+    paypalBtnRendered = true;
+    window.paypal.Buttons({
+      style: { layout: "vertical", color: "gold", shape: "rect", label: "paypal" },
+      createOrder: function(){
+        return fetch(SUPABASE_URL + "/functions/v1/create-paypal-order", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ items: mpCartItems() })
+        }).then(function(r){ return r.json(); }).then(function(d){
+          if(!d.id) throw new Error("No se pudo crear la orden de PayPal");
+          return d.id;
+        });
+      },
+      onApprove: function(data){
+        return fetch(SUPABASE_URL + "/functions/v1/capture-paypal-order", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ orderID: data.orderID })
+        }).then(function(r){ return r.json(); }).then(function(d){
+          if(!d.captureId) throw new Error("No se pudo cobrar la orden");
+          coPaypalOrderId = d.captureId;
+          document.getElementById("coPayList").hidden = true;
+          document.getElementById("coPayGo").hidden = true;
+          box.hidden = true;
+          document.getElementById("coPayRef").textContent = d.captureId;
+          document.getElementById("coPaySuccess").hidden = false;
+          refreshPayLinks();
+        });
+      },
+      onError: function(){ window.open(coPaypalUrl, "_blank"); }
+    }).render("#coPaypalBtn");
+  }
+  function updatePayButtons(){
+    var isPp = payMethod() === "paypal";
+    var sdkReady = !!PAYPAL_CLIENT_ID && !!SUPABASE_URL && !!window.paypal;
+    document.getElementById("coPayGo").hidden = isPp && sdkReady;
+    document.getElementById("coPaypalBtn").hidden = !(isPp && sdkReady);
+    if(isPp && sdkReady) renderPaypalBtn();
+  }
   document.getElementById("coPayGo").addEventListener("click", function(){
     if(payMethod() === "paypal") window.open(coPaypalUrl, "_blank");
     else openMp(this); // Mercado Pago, Tarjeta, Efectivo y Mercado Crédito se pagan dentro de Mercado Pago
   });
-  Array.prototype.forEach.call(document.querySelectorAll('input[name="payMethod"]'), function(r){ r.addEventListener("change", updateMpNote); });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="payMethod"]'), function(r){ r.addEventListener("change", function(){ updateMpNote(); updatePayButtons(); }); });
   document.getElementById("coBack").addEventListener("click", function(){ showCoStep(2); });
   document.getElementById("checkoutClose").addEventListener("click", closeCheckout);
   document.getElementById("checkoutModal").addEventListener("click", function(e){ if(e.target===this) closeCheckout(); });
