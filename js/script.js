@@ -63,7 +63,9 @@
     {key:"tierras", name:"Sistema de Tierras", subs:"Conexiones Exotérmicas · Compuestos · Conectores Mecánicos · Conectores a Compresión · Electrodos (Varillas) & Barras de Tierra", tag:"Pararrayos y conexiones", tint:"#111111", ink:"#FF6A00", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>'},
     {key:"transformadores", name:"Transformadores", subs:"Pedestal · Seco · Accesorios para Redes Subterráneas (Elastimold, Chardon)", tag:"Transformadores y redes", tint:"#111111", ink:"#FF6A00", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>'},
     {key:"iluminacion", name:"Iluminación", subs:"Comercial · Industrial · Residencial", tag:"Led, focos y luminarias", tint:"#111111", ink:"#FF6A00", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg>'},
-    {key:"placas", name:"Placas, Contactos & Artefactos de Conexión", subs:"Bticino (Quinziño Go, Living Light) · Estevez (Status, Zenit) · Dispositivos de Entrada Recta (Eaton Arrow Hart) · Dispositivos con Seguro de Media Vuelta (Eaton Arrow Hart, Hubbell Wiring Device-Kellems) · Placas Uso Industrial & Comercial (Eaton Arrow Hart)", tag:"Contactos y conectores", tint:"#111111", ink:"#FF6A00", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="9" cy="10" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r="1.1" fill="currentColor" stroke="none"/><circle cx="9" cy="15" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="15" r="1.1" fill="currentColor" stroke="none"/></svg>'}
+    {key:"placas", name:"Placas, Contactos & Artefactos de Conexión", subs:"Bticino (Quinziño Go, Living Light) · Estevez (Status, Zenit) · Dispositivos de Entrada Recta (Eaton Arrow Hart) · Dispositivos con Seguro de Media Vuelta (Eaton Arrow Hart, Hubbell Wiring Device-Kellems) · Placas Uso Industrial & Comercial (Eaton Arrow Hart)", tag:"Contactos y conectores", tint:"#111111", ink:"#FF6A00", icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="9" cy="10" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r="1.1" fill="currentColor" stroke="none"/><circle cx="9" cy="15" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="15" r="1.1" fill="currentColor" stroke="none"/></svg>'},
+    {key:"proteccion", name:"Equipo de Protección Personal", subs:"Alta visibilidad", tag:"Alta visibilidad", tint:"#111111", ink:"#FF6A00", icon:'<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 17a8 8 0 0 1 16 0\"/><path d=\"M2 17h20\"/><path d=\"M12 9v3\"/></svg>'},
+    {key:"automatizacion", name:"Automatización y Control Industrial", subs:"Botones pulsadores · Selectores", tag:"Botones y selectores", tint:"#111111", ink:"#FF6A00", icon:'<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"4\" y1=\"21\" x2=\"4\" y2=\"14\"/><line x1=\"4\" y1=\"10\" x2=\"4\" y2=\"3\"/><line x1=\"12\" y1=\"21\" x2=\"12\" y2=\"12\"/><line x1=\"12\" y1=\"8\" x2=\"12\" y2=\"3\"/><line x1=\"20\" y1=\"21\" x2=\"20\" y2=\"16\"/><line x1=\"20\" y1=\"12\" x2=\"20\" y2=\"3\"/><line x1=\"1\" y1=\"14\" x2=\"7\" y2=\"14\"/><line x1=\"9\" y1=\"8\" x2=\"15\" y2=\"8\"/><line x1=\"17\" y1=\"16\" x2=\"23\" y2=\"16\"/></svg>'}
   ];
 
   /* ---------- Rendering ---------- */
@@ -79,7 +81,7 @@
     return '<article class="card"><div class="art" data-detail="'+esc(p.id)+'">' + badge + img +
       '</div><div class="body"><h3 data-detail="'+esc(p.id)+'">'+esc(p.nombre)+'</h3>' +
       '<div class="card-specs">'+esc(specs)+'</div>' +
-      '<div class="card-tags"><span class="tag">'+esc(p.tension||"Baja Tensión")+'</span></div>' +
+      (p.tension ? '<div class="card-tags"><span class="tag">'+esc(p.tension)+'</span></div>' : '') +
       '<div class="price">'+money(p.price)+' <small>MXN</small></div>' +
       '</div></article>';
   }
@@ -685,9 +687,9 @@
           '<h4 class="m-spec-title">Especificaciones Técnicas</h4>' +
           '<table class="m-spec">' +
             '<tr><td>Marca</td><td>'+esc(p.marca||"Electrum")+'</td></tr>' +
-            '<tr><td>SKU</td><td>'+esc(p.id)+'</td></tr>' +
+            '<tr><td>SKU</td><td>'+esc(p.sku||p.id)+'</td></tr>' +
             '<tr><td>Categoría</td><td>'+esc(catName(p.cat))+'</td></tr>' +
-            '<tr><td>Tensión</td><td>'+esc(p.tension||"Baja Tensión")+'</td></tr>' +
+            (p.tension ? '<tr><td>Tensión</td><td>'+esc(p.tension)+'</td></tr>' : '') +
             (p.unidad ? '<tr><td>Unidad</td><td>'+esc(p.unidad)+'</td></tr>' : '') +
           '</table>' +
           '<button type="button" class="btn btn-ficha" data-ficha="Catalogos/'+esc(p.id)+'.pdf">↓ Descargar Ficha Técnica (PDF)</button>' +
