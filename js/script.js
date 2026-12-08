@@ -652,24 +652,28 @@
     paypalBtnRendered = true;
     window.paypal.Buttons({
       style: { layout: "vertical", color: "gold", shape: "rect", label: "paypal" },
-      createOrder: function(){
-        return fetch(SUPABASE_URL + "/functions/v1/create-paypal-order", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ items: mpCartItems() })
-        }).then(function(r){ return r.json(); }).then(function(d){
-          if(!d.id) throw new Error("No se pudo crear la orden de PayPal");
-          return d.id;
+      createOrder: function(data, actions){
+        var items = mpCartItems();
+        var total = items.reduce(function(s, it){ return s + Number(it.unit_price) * Number(it.quantity); }, 0);
+        return actions.order.create({
+          purchase_units: [{
+            amount: {
+              currency_code: "MXN",
+              value: total.toFixed(2),
+              breakdown: { item_total: { currency_code: "MXN", value: total.toFixed(2) } }
+            },
+            items: items.map(function(it){
+              return { name: String(it.title).slice(0, 127), quantity: String(it.quantity), unit_amount: { currency_code: "MXN", value: Number(it.unit_price).toFixed(2) } };
+            })
+          }]
         });
       },
-      onApprove: function(data){
-        return fetch(SUPABASE_URL + "/functions/v1/capture-paypal-order", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ orderID: data.orderID })
-        }).then(function(r){ return r.json(); }).then(function(d){
-          if(!d.captureId) throw new Error("No se pudo cobrar la orden");
-          coPaypalOrderId = d.captureId;
+      onApprove: function(data, actions){
+        return actions.order.capture().then(function(details){
+          var pu = details.purchase_units && details.purchase_units[0];
+          var cap = pu && pu.payments && pu.payments.captures && pu.payments.captures[0];
+          if(!cap || cap.status !== "COMPLETED") throw new Error("No se pudo cobrar la orden");
+          coPaypalOrderId = cap.id;
           document.getElementById("coPayList").hidden = true;
           document.getElementById("coPayGo").hidden = true;
           box.hidden = true;
@@ -683,7 +687,7 @@
   }
   function updatePayButtons(){
     var isPp = payMethod() === "paypal";
-    var sdkReady = !!PAYPAL_CLIENT_ID && !!SUPABASE_URL && !!window.paypal;
+    var sdkReady = !!PAYPAL_CLIENT_ID && !!window.paypal;
     document.getElementById("coPayGo").hidden = isPp && sdkReady;
     document.getElementById("coPaypalBtn").hidden = !(isPp && sdkReady);
     if(isPp && sdkReady) renderPaypalBtn();
