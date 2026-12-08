@@ -389,8 +389,8 @@
   .m-stock{color:var(--muted);font-size:13.5px;font-weight:700;margin-bottom:8px}
   .m-quote{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
   .m-quote .btn{flex:1;min-width:170px}
-  .m-quote .btn-icon{flex:0 0 auto;min-width:0;width:48px;height:48px;padding:0;display:inline-flex;align-items:center;justify-content:center;border-radius:12px}
-  .m-quote .btn-icon svg{width:22px;height:22px}
+  .m-quote .btn-icon,.cart-actions .btn-icon{flex:0 0 auto;min-width:0;width:48px;height:48px;padding:0;display:inline-flex;align-items:center;justify-content:center;border-radius:12px}
+  .m-quote .btn-icon svg,.cart-actions .btn-icon svg{width:22px;height:22px}
   /* .btn-wa y .btn-mail usan el estilo único de .btn (ver arriba) */
   .m-note{font-size:13px;color:var(--muted);line-height:1.55;margin:0 0 6px}
   .m-details{border-top:1px solid var(--line);margin-top:6px;padding-top:12px}
