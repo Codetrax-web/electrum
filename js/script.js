@@ -451,6 +451,7 @@
   /* ---------- Checkout (PayPal + Mercado Pago) ---------- */
   var PAYPAL_ME = "https://paypal.me/electrum172";
   var MP_LINK = "https://link.mercadopago.com.mx/electrumcdmx";
+  var SUPABASE_URL = ""; // Se llena con la URL del proyecto (https://....supabase.co) cuando Damian lo cree; vacía = el botón de Mercado Pago abre el link de monto abierto
   function renderCheckoutSummary(){
     var t = cartTotal();
     document.getElementById("coItems").innerHTML = Object.keys(cart).map(function(k){
@@ -494,7 +495,28 @@
     var lines = Object.keys(cart).map(function(k){ return "• " + productsById[k].nombre + " x" + cart[k] + " — " + money(productsById[k].price*cart[k]); });
     var text = "Hola, acabo de pagar mi pedido en Electrum CDMX:\n" + lines.join("\n") + "\nTotal: " + money(t) + " MXN\nNombre: " + name + "\nCorreo: " + email + "\nC.P.: " + cp + "\nTe mando mi comprobante.";
     document.getElementById("coWaConfirm").href = "https://wa.me/525572041452?text=" + encodeURIComponent(text);
+    document.getElementById("coMpNote").hidden = !!SUPABASE_URL;
     showCoStep(3);
+  });
+  function mpCartItems(){
+    return Object.keys(cart).map(function(k){
+      var p = productsById[k];
+      return { title: p.nombre, quantity: cart[k], unit_price: p.price };
+    });
+  }
+  document.getElementById("coMp").addEventListener("click", function(e){
+    if(!SUPABASE_URL) return; // sin configurar: abre el link de monto abierto
+    e.preventDefault();
+    var btn = this;
+    btn.textContent = "Creando tu pago…";
+    fetch(SUPABASE_URL + "/functions/v1/create-mp-preference", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ items: mpCartItems(), payer: { name: document.getElementById("coName").value.trim(), email: document.getElementById("coEmail").value.trim() } })
+    }).then(function(r){ return r.json(); }).then(function(d){
+      if(d.init_point) window.open(d.init_point, "_blank");
+      else window.open(MP_LINK, "_blank");
+    }).catch(function(){ window.open(MP_LINK, "_blank"); }).finally(function(){ btn.textContent = "Pagar con Mercado Pago"; });
   });
   document.getElementById("coBack").addEventListener("click", function(){ showCoStep(2); });
   document.getElementById("checkoutClose").addEventListener("click", closeCheckout);
