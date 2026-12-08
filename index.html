@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=16" />
+<link rel="stylesheet" href="css/styles.css?v=17" />
 </head>
 <body>
 
@@ -433,12 +433,28 @@
           <button class="btn btn-dark co-continue" id="coToPay">CONTINUAR</button>
         </div>
         <div id="coStepPago" hidden>
-          <h3>Pago</h3>
+          <h3>Opción de pago</h3>
           <p class="co-text">Elige cómo pagar tu pedido de <b id="coPayTotal">$0.00 MXN</b>.</p>
-          <div class="co-pay">
-            <a class="btn btn-paypal" id="coPaypal" href="#" target="_blank" rel="noopener">Pagar con PayPal</a>
-            <a class="btn btn-mp" id="coMp" href="https://link.mercadopago.com.mx/electrumcdmx" target="_blank" rel="noopener">Pagar con Mercado Pago</a>
+          <div class="co-pay-list">
+            <label class="co-pay-opt"><input type="radio" name="payMethod" value="mercadopago" checked>
+              <span class="co-pay-body"><span class="co-pay-name">Mercado Pago</span></span>
+              <span class="co-pay-mark mp-logo">mercado pago</span></label>
+            <label class="co-pay-opt"><input type="radio" name="payMethod" value="tarjeta">
+              <span class="co-pay-body"><span class="co-pay-name">Tarjeta de crédito o débito</span>
+              <span class="co-pay-amount">Pagas <b class="coPayPill">$0.00</b></span></span>
+              <span class="co-pay-marks"><span class="card-visa">VISA</span><svg class="card-mc" viewBox="0 0 36 24" aria-label="Mastercard"><circle cx="13" cy="12" r="10" fill="#EB001B"/><circle cx="23" cy="12" r="10" fill="#F79E1B" fill-opacity="0.85"/></svg><span class="card-amex">AMEX</span></span></label>
+            <label class="co-pay-opt"><input type="radio" name="payMethod" value="efectivo">
+              <span class="co-pay-body"><span class="co-pay-name">Efectivo</span></span>
+              <span class="co-pay-mark"><svg class="barcode" viewBox="0 0 40 24" aria-label="Efectivo"><rect x="2" y="2" width="2" height="20"/><rect x="6" y="2" width="1" height="20"/><rect x="9" y="2" width="3" height="20"/><rect x="14" y="2" width="1" height="20"/><rect x="17" y="2" width="2" height="20"/><rect x="21" y="2" width="1" height="20"/><rect x="24" y="2" width="3" height="20"/><rect x="29" y="2" width="2" height="20"/><rect x="33" y="2" width="1" height="20"/><rect x="36" y="2" width="2" height="20"/></svg></span></label>
+            <label class="co-pay-opt"><input type="radio" name="payMethod" value="mercadocredito">
+              <span class="co-pay-body"><span class="co-pay-name">Mercado Crédito</span></span>
+              <span class="co-pay-mark mc-logo">M</span></label>
+            <label class="co-pay-opt"><input type="radio" name="payMethod" value="paypal">
+              <span class="co-pay-body"><span class="co-pay-name">PayPal</span>
+              <span class="co-pay-amount">Pagas <b class="coPayPill">$0.00</b></span></span>
+              <span class="co-pay-mark pp-logo"><span style="color:#003087">Pay</span><span style="color:#009cde">Pal</span></span></label>
           </div>
+          <button class="btn btn-dark co-continue" id="coPayGo" type="button">Pagar <span id="coPayGoTotal">$0.00 MXN</span></button>
           <p class="co-note" id="coMpNote">En Mercado Pago escribe el monto exacto de tu pedido: <b id="coMpTotal">$0.00 MXN</b>.</p>
           <p class="co-text">Después de pagar, confírmalo por WhatsApp con tu comprobante:</p>
           <a class="btn btn-wa co-wa" id="coWaConfirm" href="#" target="_blank" rel="noopener">Confirmar pago por WhatsApp</a>
