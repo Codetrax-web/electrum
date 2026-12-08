@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=17" />
+<link rel="stylesheet" href="css/styles.css?v=18" />
 </head>
 <body>
 
@@ -435,7 +435,7 @@
         <div id="coStepPago" hidden>
           <h3>Opción de pago</h3>
           <p class="co-text">Elige cómo pagar tu pedido de <b id="coPayTotal">$0.00 MXN</b>.</p>
-          <div class="co-pay-list">
+          <div class="co-pay-list" id="coPayList">
             <label class="co-pay-opt"><input type="radio" name="payMethod" value="mercadopago" checked>
               <span class="co-pay-body"><span class="co-pay-name">Mercado Pago</span></span>
               <span class="co-pay-mark mp-logo">mercado pago</span></label>
@@ -455,6 +455,10 @@
               <span class="co-pay-mark pp-logo"><span style="color:#003087">Pay</span><span style="color:#009cde">Pal</span></span></label>
           </div>
           <button class="btn btn-dark co-continue" id="coPayGo" type="button">Pagar <span id="coPayGoTotal">$0.00 MXN</span></button>
+          <div id="coPaypalBtn" hidden></div>
+          <div id="coPaySuccess" hidden>
+            <p class="co-text"><b>✓ Pago recibido por PayPal.</b><br>Referencia: <span id="coPayRef"></span><br>Mándanos tu comprobante por WhatsApp para confirmar tu pedido.</p>
+          </div>
           <p class="co-note" id="coMpNote">En Mercado Pago escribe el monto exacto de tu pedido: <b id="coMpTotal">$0.00 MXN</b>.</p>
           <p class="co-text">Después de pagar, confírmalo por WhatsApp con tu comprobante:</p>
           <a class="btn btn-wa co-wa" id="coWaConfirm" href="#" target="_blank" rel="noopener">Confirmar pago por WhatsApp</a>

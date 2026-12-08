@@ -430,6 +430,7 @@
   .co-continue{width:100%;min-height:48px;border-radius:12px;font-size:15px;letter-spacing:.04em}
   .co-text{font-size:14px;line-height:1.6;margin:0 0 14px}
   .co-pay-list{display:grid;margin-bottom:14px;border:1.5px solid #d9d9de;border-radius:12px;overflow:hidden}
+  #coPaypalBtn{margin-bottom:14px}
   .co-pay-opt{display:flex;align-items:center;gap:12px;padding:13px 14px;cursor:pointer;border-bottom:1px solid #e3e3e8;background:#fff}
   .co-pay-opt:last-child{border-bottom:0}
   .co-pay-opt input{width:18px;height:18px;accent-color:var(--orange);flex:none}
