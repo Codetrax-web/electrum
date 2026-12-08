@@ -456,6 +456,7 @@
   var SUPABASE_URL = ""; // Se llena con la URL del proyecto (https://....supabase.co) cuando Damian lo cree; vacía = el botón de Mercado Pago abre el link de monto abierto
   var ORIGIN_CP = ""; // CP de origen (bodega de Electrum), lo pone Damian
   var coShipping = { state: "none", cost: 0, label: "" }; // state: none|calc|ok|free|na
+  var coPaypalUrl = "";
   var coOrder = null;
   function orderTotal(){ return cartTotal() + (coShipping.cost || 0); }
   function isCdmxCp(cp){ var n = Number(cp); return n >= 1000 && n <= 16999; }
@@ -479,11 +480,24 @@
     document.getElementById("coTotal").textContent = money(orderTotal()) + " MXN";
     document.getElementById("coPayTotal").textContent = money(orderTotal()) + " MXN";
     document.getElementById("coMpTotal").textContent = money(orderTotal()) + " MXN";
+    document.getElementById("coPayGoTotal").textContent = money(orderTotal()) + " MXN";
     refreshPayLinks();
+  }
+  function payMethod(){
+    var sel = document.querySelector('input[name="payMethod"]:checked');
+    return sel ? sel.value : "mercadopago";
+  }
+  function updateMpNote(){
+    var note = document.getElementById("coMpNote");
+    if(note) note.hidden = !!SUPABASE_URL || payMethod() === "paypal";
   }
   function refreshPayLinks(){
     if(!coOrder) return;
-    document.getElementById("coPaypal").href = PAYPAL_ME + "/" + orderTotal().toFixed(2) + "/MXN";
+    coPaypalUrl = PAYPAL_ME + "/" + orderTotal().toFixed(2) + "/MXN";
+    Array.prototype.forEach.call(document.querySelectorAll(".coPayPill"), function(el){ el.textContent = money(orderTotal()); });
+    var goTotal = document.getElementById("coPayGoTotal");
+    if(goTotal) goTotal.textContent = money(orderTotal()) + " MXN";
+    updateMpNote();
     var lines = Object.keys(cart).map(function(k){ return "• " + productsById[k].nombre + " x" + cart[k] + " — " + money(productsById[k].price*cart[k]); });
     var text = "Hola, acabo de pagar mi pedido en Electrum CDMX:\n" + lines.join("\n") + "\nTotal: " + money(orderTotal()) + " MXN\nDestinatario: " + coOrder.name + "\nCorreo: " + coOrder.email + "\nTeléfono: " + coOrder.phone + "\nDirección: " + coOrder.addr + "\nPaquetería: " + coOrder.ship;
     if(coShipping.state === "ok") text += "\nEnvío (" + coOrder.ship + "): " + money(coShipping.cost) + " MXN";
@@ -591,7 +605,7 @@
       if(!sameBill) billText += "\nDirección de facturación: " + coVal("coBillStreet") + " " + coVal("coBillExt") + ", C.P. " + coVal("coBillCp");
     }
     coOrder = { name: coVal("coName") + " " + coVal("coLastName"), email: coVal("coEmail"), phone: phone, addr: addr, ship: coShip(), bill: bill, billText: billText };
-    document.getElementById("coMpNote").hidden = !!SUPABASE_URL;
+    updateMpNote();
     showCoStep(3);
     quoteShipping();
   });
@@ -603,11 +617,10 @@
     if(coShipping.state === "ok" && coShipping.cost > 0) items.push({ title: "Envío — " + (coOrder ? coOrder.ship : ""), quantity: 1, unit_price: coShipping.cost });
     return items;
   }
-  document.getElementById("coMp").addEventListener("click", function(e){
-    if(!SUPABASE_URL) return; // sin configurar: abre el link de monto abierto
-    e.preventDefault();
-    var btn = this;
-    btn.textContent = "Creando tu pago…";
+  function openMp(btn){
+    if(!SUPABASE_URL){ window.open(MP_LINK, "_blank"); return; } // sin configurar: abre el link de monto abierto
+    var orig = btn ? btn.innerHTML : "";
+    if(btn) btn.textContent = "Creando tu pago…";
     fetch(SUPABASE_URL + "/functions/v1/create-mp-preference", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -615,8 +628,13 @@
     }).then(function(r){ return r.json(); }).then(function(d){
       if(d.init_point) window.open(d.init_point, "_blank");
       else window.open(MP_LINK, "_blank");
-    }).catch(function(){ window.open(MP_LINK, "_blank"); }).finally(function(){ btn.textContent = "Pagar con Mercado Pago"; });
+    }).catch(function(){ window.open(MP_LINK, "_blank"); }).finally(function(){ if(btn) btn.innerHTML = orig; });
+  }
+  document.getElementById("coPayGo").addEventListener("click", function(){
+    if(payMethod() === "paypal") window.open(coPaypalUrl, "_blank");
+    else openMp(this); // Mercado Pago, Tarjeta, Efectivo y Mercado Crédito se pagan dentro de Mercado Pago
   });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="payMethod"]'), function(r){ r.addEventListener("change", updateMpNote); });
   document.getElementById("coBack").addEventListener("click", function(){ showCoStep(2); });
   document.getElementById("checkoutClose").addEventListener("click", closeCheckout);
   document.getElementById("checkoutModal").addEventListener("click", function(e){ if(e.target===this) closeCheckout(); });
