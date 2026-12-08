@@ -11,7 +11,8 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORDER = ["tuberia", "cables", "gabinetes-cajas", "accesorios", "tableros",
-         "centros-carga", "tierras", "transformadores", "luminaria", "placas"]
+         "centros-carga", "tierras", "transformadores", "luminaria", "placas",
+         "proteccion", "automatizacion"]
 
 data = []
 total = 0

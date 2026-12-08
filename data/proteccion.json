@@ -1,0 +1,31 @@
+{
+  "categoria": {
+    "id": "proteccion",
+    "nombre": "Equipo de Protección Personal",
+    "corto": "Protección",
+    "descripcion": "Equipo de protección personal de alta visibilidad para el trabajo en sitio.",
+    "subcategorias": [
+      "Alta visibilidad"
+    ]
+  },
+  "productos": [
+    {
+      "id": "proteccion-01",
+      "nombre": "CUBRE NUCA DE ALTA VISIBILIDAD AMARILLO LICA",
+      "precio": 44.0,
+      "moneda": "MXN",
+      "marca": "MR",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cubre-nuca-nq001-lica-3d38623a789e2df35317379977258556-480-0.webp",
+      "sku": "NQ001"
+    },
+    {
+      "id": "proteccion-02",
+      "nombre": "CUBRE NUCA DE ALTA VISIBILIDAD NARANJA MR",
+      "precio": 84.0,
+      "moneda": "MXN",
+      "marca": "MR",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cubre-nuca-sr1040-mr-867df998ac80eb9b2417379977985635-480-0.webp",
+      "sku": "SR1040"
+    }
+  ]
+}

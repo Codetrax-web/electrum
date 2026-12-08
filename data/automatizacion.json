@@ -1,0 +1,46 @@
+{
+  "categoria": {
+    "id": "automatizacion",
+    "nombre": "Automatización y Control Industrial",
+    "corto": "Automatización",
+    "descripcion": "Botones pulsadores y selectores para control industrial.",
+    "subcategorias": [
+      "Botones pulsadores",
+      "Selectores"
+    ],
+    "tension": "Baja Tensión"
+  },
+  "productos": [
+    {
+      "id": "automatizacion-01",
+      "nombre": "BOTÓN PULSADOR UNIVERSAL 7 COLORES 30 mm Ø SIN CONTACTO, 9001KR1U SCHNEIDER ELECTRIC",
+      "precio": 309.15,
+      "moneda": "MXN",
+      "marca": "SCHNEIDER ELECTRIC",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/9001kr1u_m-419c96358306e8f3aa17649791318880-480-0.webp",
+      "sku": "9001KR1U"
+    },
+    {
+      "id": "automatizacion-02",
+      "nombre": "BOTÓN PULSADOR UNIVERSAL ROJO 30 mm Ø SIN CONTACTO, 9001KR1R SCHNEIDER ELECTRIC",
+      "precio": 285.81,
+      "moneda": "MXN",
+      "marca": "SCHNEIDER ELECTRIC",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/9001kr1r-e0137a306c787c250817649777431477-480-0.webp",
+      "sku": "9001KR1R"
+    },
+    {
+      "id": "automatizacion-03",
+      "nombre": "BOTÓN SELECTOR 2 POSICIONES 30 mm Ø, 9001KS11B SCHNEIDER ELECTRIC",
+      "precio": 507.48,
+      "moneda": "MXN",
+      "marca": "SCHNEIDER ELECTRIC",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ks11b-cff67ff9a2c30b4e1517652164012169-480-0.webp",
+      "peso": 1.0,
+      "alto": 15.0,
+      "ancho": 15.0,
+      "profundidad": 12.0,
+      "sku": "9001KS11B"
+    }
+  ]
+}

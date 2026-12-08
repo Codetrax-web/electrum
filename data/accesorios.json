@@ -177,37 +177,6 @@
       "sku": "CNTEMF1600"
     },
     {
-      "id": "accesorios-14",
-      "nombre": "BOTÓN PULSADOR UNIVERSAL 7 COLORES 30 mm Ø SIN CONTACTO, 9001KR1U SCHNEIDER ELECTRIC",
-      "precio": 309.15,
-      "moneda": "MXN",
-      "marca": "SCHNEIDER ELECTRIC",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/9001kr1u_m-419c96358306e8f3aa17649791318880-480-0.webp",
-      "sku": "9001KR1U"
-    },
-    {
-      "id": "accesorios-15",
-      "nombre": "BOTÓN PULSADOR UNIVERSAL ROJO 30 mm Ø SIN CONTACTO, 9001KR1R SCHNEIDER ELECTRIC",
-      "precio": 285.81,
-      "moneda": "MXN",
-      "marca": "SCHNEIDER ELECTRIC",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/9001kr1r-e0137a306c787c250817649777431477-480-0.webp",
-      "sku": "9001KR1R"
-    },
-    {
-      "id": "accesorios-16",
-      "nombre": "BOTÓN SELECTOR 2 POSICIONES 30 mm Ø, 9001KS11B SCHNEIDER ELECTRIC",
-      "precio": 507.48,
-      "moneda": "MXN",
-      "marca": "SCHNEIDER ELECTRIC",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ks11b-cff67ff9a2c30b4e1517652164012169-480-0.webp",
-      "peso": 1.0,
-      "alto": 15.0,
-      "ancho": 15.0,
-      "profundidad": 12.0,
-      "sku": "9001KS11B"
-    },
-    {
       "id": "accesorios-17",
       "nombre": "CAJA TMK AUTO-EXTINGUIBLE THORSMAN",
       "precio": 32.9,
@@ -491,24 +460,6 @@
       "marca": "LEGRAND",
       "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/conector-glandula-legrand-5ca74d2f96e7baae1517702296393702-480-0.webp",
       "sku": "LGRCG410"
-    },
-    {
-      "id": "accesorios-42",
-      "nombre": "CUBRE NUCA DE ALTA VISIBILIDAD AMARILLO LICA",
-      "precio": 44.0,
-      "moneda": "MXN",
-      "marca": "MR",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cubre-nuca-nq001-lica-3d38623a789e2df35317379977258556-480-0.webp",
-      "sku": "NQ001"
-    },
-    {
-      "id": "accesorios-43",
-      "nombre": "CUBRE NUCA DE ALTA VISIBILIDAD NARANJA MR",
-      "precio": 84.0,
-      "moneda": "MXN",
-      "marca": "MR",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cubre-nuca-sr1040-mr-867df998ac80eb9b2417379977985635-480-0.webp",
-      "sku": "SR1040"
     },
     {
       "id": "accesorios-44",
