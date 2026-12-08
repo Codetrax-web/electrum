@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=15" />
+<link rel="stylesheet" href="css/styles.css?v=16" />
 </head>
 <body>
 
@@ -378,11 +378,57 @@
     <div class="co-grid">
       <div class="co-main">
         <div id="coStepDatos">
-          <h3>Datos de contacto</h3>
-          <label class="co-label">Nombre<input id="coName" type="text" placeholder="Tu nombre" autocomplete="name"></label>
+          <h3>Datos del destinatario</h3>
+          <label class="co-label">Nombre<input id="coName" type="text" placeholder="Nombre" autocomplete="given-name"></label>
+          <label class="co-label">Apellidos<input id="coLastName" type="text" placeholder="Apellidos" autocomplete="family-name"></label>
           <label class="co-label">E-mail<input id="coEmail" type="email" placeholder="tu@correo.com" autocomplete="email"></label>
-          <h3>Entrega</h3>
+          <label class="co-label">Teléfono<input id="coPhone" type="tel" inputmode="tel" placeholder="55 1234 5678" autocomplete="tel"></label>
+          <label class="co-label">Calle<input id="coStreet" type="text" placeholder="Calle" autocomplete="street-address"></label>
+          <div class="co-row">
+            <label class="co-label">Número exterior<input id="coExt" type="text" inputmode="numeric" placeholder="123"></label>
+            <label class="co-check"><input type="checkbox" id="coNoNum"> Sin número</label>
+            <label class="co-label">Número interior (opcional)<input id="coInt" type="text" placeholder="Depto, int."></label>
+          </div>
+          <label class="co-label">Referencia, entre calles, etc. (opcional)<input id="coRef" type="text" placeholder="Referencia"></label>
           <label class="co-label">Código Postal<input id="coCp" type="text" inputmode="numeric" maxlength="5" placeholder="06600" autocomplete="postal-code"></label>
+          <h3>Paquetería</h3>
+          <div class="co-ship" id="coShip">
+            <label class="co-ship-opt"><input type="radio" name="coShip" value="Tres Guerras"><span>Tres Guerras</span></label>
+            <label class="co-ship-opt"><input type="radio" name="coShip" value="Paquetexpress"><span>Paquetexpress</span></label>
+            <label class="co-ship-opt"><input type="radio" name="coShip" value="Estafeta"><span>Estafeta</span></label>
+          </div>
+          <h3>Datos de facturación</h3>
+          <label class="co-check"><input type="checkbox" id="coBill"> Facturar como empresa/persona jurídica</label>
+          <div id="coBillFields" hidden>
+            <label class="co-label">RFC (Empresa)<input id="coRfc" type="text" placeholder="RFC" maxlength="13" style="text-transform:uppercase"></label>
+            <label class="co-label">Razón social<input id="coRazon" type="text" placeholder="Razón social"></label>
+            <label class="co-label">Régimen fiscal
+              <select id="coRegimen">
+                <option value="601">General de Ley Personas Morales</option>
+                <option value="612">Personas Físicas con Actividades Empresariales y Profesionales</option>
+                <option value="625">625 · Régimen Simplificado de Confianza</option>
+                <option value="626">626 · Régimen Simplificado de Confianza</option>
+                <option value="603">Personas Morales con Fines no Lucrativos</option>
+                <option value="607">Régimen de Enajenación o Adquisición de Bienes</option>
+              </select>
+            </label>
+            <label class="co-label">Uso de factura
+              <select id="coUso">
+                <option value="G01">Adquisición de mercancías</option>
+                <option value="G02">Devoluciones, descuentos o bonificaciones</option>
+                <option value="G03">Gastos en general</option>
+                <option value="I01">Construcciones</option>
+                <option value="I02">Mobiliario y equipo de oficina</option>
+                <option value="P01">Por definir</option>
+              </select>
+            </label>
+            <label class="co-check"><input type="checkbox" id="coSameBill" checked> Mis datos de facturación y entrega son los mismos</label>
+            <div id="coBillAddr" hidden>
+              <label class="co-label">Calle de facturación<input id="coBillStreet" type="text" placeholder="Calle"></label>
+              <label class="co-label">Número exterior<input id="coBillExt" type="text" placeholder="123"></label>
+              <label class="co-label">Código Postal de facturación<input id="coBillCp" type="text" inputmode="numeric" maxlength="5" placeholder="06600"></label>
+            </div>
+          </div>
           <p class="co-error" id="coError" hidden></p>
           <button class="btn btn-dark co-continue" id="coToPay">CONTINUAR</button>
         </div>
