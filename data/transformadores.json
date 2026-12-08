@@ -135,6 +135,69 @@
       "marca": "CHARDON",
       "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/codo-apartarrayo-15-kv-10fd36cc24353892f017605796291782-480-0.webp",
       "sku": "15LEA10"
+    },
+    {
+      "id": "transformadores-13",
+      "nombre": "ADAPTADOR PARA TIERRA 15 KV 1/0 21MA-F ELASTIMOLD",
+      "precio": 893.2,
+      "moneda": "MXN",
+      "marca": "ELASTIMOLD",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/sadp-0022b11eeff4eb6e4217605734110882-480-0.webp",
+      "sku": "21MA-F"
+    },
+    {
+      "id": "transformadores-14",
+      "nombre": "ADAPTADOR PARA TIERRA 15 KV 1/0, SADP-B CHARDON",
+      "precio": 420.7,
+      "moneda": "MXN",
+      "marca": "CHARDON",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/sadp-deb94b636bd4a46d1017605679561797-480-0.webp",
+      "sku": "SADP-B"
+    },
+    {
+      "id": "transformadores-15",
+      "nombre": "ADAPTADOR PARA TIERRA 15 KV 3/0 21MA-G ELASTIMOLD",
+      "precio": 928.0,
+      "moneda": "MXN",
+      "marca": "ELASTIMOLD",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/sadp-e41eea81eb59d9f2f917605754937004-480-0.webp",
+      "sku": "21MA-G"
+    },
+    {
+      "id": "transformadores-16",
+      "nombre": "ADAPTADOR PARA TIERRA 15 KV 3/0, SADP-C CHARDON",
+      "precio": 420.7,
+      "moneda": "MXN",
+      "marca": "CHARDON",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/sadp-afc7ce1dd50255c23317605680929504-480-0.webp",
+      "sku": "SADP-C"
+    },
+    {
+      "id": "transformadores-17",
+      "nombre": "ADAPTADOR PARA TIERRA 25 KV 3/0 21MA-H ELASTIMOLD",
+      "precio": 916.4,
+      "moneda": "MXN",
+      "marca": "ELASTIMOLD",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/sadp-fd432e6b572660d36217605756000168-480-0.webp",
+      "sku": "21MA-H"
+    },
+    {
+      "id": "transformadores-18",
+      "nombre": "ADAPTADOR PARA TIERRA 25 KV 3/0, SADP-D CHARDON",
+      "precio": 420.7,
+      "moneda": "MXN",
+      "marca": "CHARDON",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/sadp-2d41d61f5c8c490ea517605679772908-480-0.webp",
+      "sku": "SADP-D"
+    },
+    {
+      "id": "transformadores-19",
+      "nombre": "INSERTO OCC 15 KV 200 A, 15LBI200 CHARDON",
+      "precio": 961.59,
+      "moneda": "MXN",
+      "marca": "CHARDON",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/boquilla-tipo-inserto-15kv-a5c2ff81878850c37817605685455911-480-0.webp",
+      "sku": "15LBI200"
     }
   ]
 }

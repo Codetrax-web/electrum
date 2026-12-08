@@ -138,6 +138,573 @@
       "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2101-an-14696385d8570de6e317703340464391-480-0.webp",
       "destacado": true,
       "sku": "2102AN"
+    },
+    {
+      "id": "placas-13",
+      "nombre": "APAGADOR ESCALERA BLANCO ALBINO, 2102BA STATUS",
+      "precio": 92.64,
+      "moneda": "MXN",
+      "marca": "ESTEVEZ",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/2101-ba_3-dc999fea0b10601d7b17703279120708-480-0.webp",
+      "sku": "2102BA"
+    },
+    {
+      "id": "placas-14",
+      "nombre": "APAGADOR SENCILLO ANTRACITA, N2101AN ZENIT",
+      "precio": 155.32,
+      "moneda": "MXN",
+      "marca": "ESTEVEZ",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2101-an-ad3924c28f65a4c14917703339338090-480-0.webp",
+      "sku": "2101AN"
+    },
+    {
+      "id": "placas-15",
+      "nombre": "APAGADOR SENCILLO BLANCO ALBINO, 2101BA STATUS",
+      "precio": 75.91,
+      "moneda": "MXN",
+      "marca": "ESTEVEZ",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/2101-ba_3-680441e9c3d36b7f4f17703278097059-480-0.webp",
+      "sku": "2101BA"
+    },
+    {
+      "id": "placas-16",
+      "nombre": "CARGADOR USB TIPO \"A\" COLOR BLANCO, JW4191AQ QUINZIÑO GO",
+      "precio": 427.7,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jw4191aq-cargador-usb-a-bco-8e3771d7358bbbd69417611862619600-480-0.webp",
+      "sku": "JW4191AQ"
+    },
+    {
+      "id": "placas-17",
+      "nombre": "CARGADOR USB TIPO \"C\" COLOR BLANCO, JW4192CQ QUINZIÑO GO",
+      "precio": 470.48,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jw4192cq-cargador-usb-c-bco-b5c54f5e5f7bab644c17611862839129-480-0.webp",
+      "sku": "JW4192CQ"
+    },
+    {
+      "id": "placas-18",
+      "nombre": "CLAVIJA MEDIA VUELTA ULTRAGRIP - CC 20 A AHCL520P EATON ARROW HART",
+      "precio": 363.4,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ahcl520p-74cc89d4aaea8fa13e17646186391266-480-0.webp",
+      "sku": "AHCL520P"
+    },
+    {
+      "id": "placas-19",
+      "nombre": "CLAVIJA MEDIA VUELTA ULTRAGRIP - CC 20 A AHCL620P EATON ARROW HART",
+      "precio": 368.31,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ahcl620p-e5d61116cf82358d0117646213902740-480-0.webp",
+      "sku": "AHCL620P"
+    },
+    {
+      "id": "placas-20",
+      "nombre": "CLAVIJA MEDIA VUELTA ULTRAGRIP - CC 20 A AHCL720P EATON ARROW HART",
+      "precio": 376.48,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ahcl720p-e85c1b331b93d8b5bf17646327039837-480-0.webp",
+      "sku": "AHCL720P"
+    },
+    {
+      "id": "placas-21",
+      "nombre": "CLAVIJA MEDIA VUELTA ULTRAGRIP - CC 30 A AHCL1630P EATON ARROW HART",
+      "precio": 696.03,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ahcl1630p-5c85dd995505f5fbde17646336851242-480-0.webp",
+      "sku": "AHCL1630P"
+    },
+    {
+      "id": "placas-22",
+      "nombre": "CLAVIJA ULTRAGRIP 15 A AH5266 EATON ARROW HART",
+      "precio": 221.41,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ah5266_c-48eb6089f4156f12a717646104740360-480-0.webp",
+      "sku": "AH5266"
+    },
+    {
+      "id": "placas-23",
+      "nombre": "CLAVIJA ULTRAGRIP 15 A AH5666 EATON ARROW HART",
+      "precio": 191.59,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ah5666-5ffb6945bcdb67336017646121262480-480-0.webp",
+      "sku": "AH5666"
+    },
+    {
+      "id": "placas-24",
+      "nombre": "CLAVIJA ULTRAGRIP 20 A AH5466 EATON ARROW HART",
+      "precio": 283.26,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ah5466_c-15e1361851b29cb64117646164547631-480-0.webp",
+      "sku": "AH5466"
+    },
+    {
+      "id": "placas-25",
+      "nombre": "CONECTOR MEDIA VUELTA ULTRAGRIP - CC 20 A AHCL520C EATON ARROW HART",
+      "precio": 547.1,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ahcl520c_c-ab5a4821593db87d3b17646187890963-480-0.webp",
+      "sku": "AHCL520C"
+    },
+    {
+      "id": "placas-26",
+      "nombre": "CONECTOR MEDIA VUELTA ULTRAGRIP - CC 20 A AHCL620C EATON ARROW HART",
+      "precio": 570.6,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ahcl620c-6234e138fa727929ea17646219181236-480-0.webp",
+      "sku": "AHCL620C"
+    },
+    {
+      "id": "placas-27",
+      "nombre": "CONECTOR MEDIA VUELTA ULTRAGRIP - CC 20 A AHCL720C EATON ARROW HART",
+      "precio": 545.56,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ahcl720c-b0a15f0513b2e1879d17646328625521-480-0.webp",
+      "sku": "AHCL720C"
+    },
+    {
+      "id": "placas-28",
+      "nombre": "CONECTOR ULTRAGRIP 15 A AH5269 EATON ARROW HART",
+      "precio": 273.36,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ah5269_c-ce8dead6dd624ec24217646113621250-480-0.webp",
+      "sku": "AH5269"
+    },
+    {
+      "id": "placas-29",
+      "nombre": "CONECTOR ULTRAGRIP 15 A AH5669 EATON ARROW HART",
+      "precio": 214.24,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ah5669-ad9453dae1d25e2e7117646127683305-480-0.webp",
+      "sku": "AH5669"
+    },
+    {
+      "id": "placas-30",
+      "nombre": "CONECTOR ULTRAGRIP 20 A AH5469 EATON ARROW HART",
+      "precio": 366.73,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ah5469_c-b6aed81183e4f156ef17646165333670-480-0.webp",
+      "sku": "AH5469"
+    },
+    {
+      "id": "placas-31",
+      "nombre": "CONTACTO ANTRACITA, N2128AN ZENIT",
+      "precio": 155.32,
+      "moneda": "MXN",
+      "marca": "ESTEVEZ",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2128-an-6b6354b4dca82ecf7717703329569166-480-0.webp",
+      "sku": "2573BA"
+    },
+    {
+      "id": "placas-32",
+      "nombre": "CONTACTO BLANCO ALBINO, 2128BA STATUS",
+      "precio": 89.12,
+      "moneda": "MXN",
+      "marca": "ESTEVEZ",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/2128-ba_3-e34238ea032cdd2d4c17703282223770-480-0.webp",
+      "sku": "2128BA"
+    },
+    {
+      "id": "placas-33",
+      "nombre": "CONTACTO DÚPLEX ANTRACITA, N2328AN ZENIT",
+      "precio": 214.48,
+      "moneda": "MXN",
+      "marca": "ESTEVEZ",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2328-an-cb4a4f179f1561a75017703336865743-480-0.webp",
+      "sku": "2328AN"
+    },
+    {
+      "id": "placas-34",
+      "nombre": "CONTACTO DÚPLEX BLANCO ALBINO, 2328BA STATUS",
+      "precio": 108.95,
+      "moneda": "MXN",
+      "marca": "ESTEVEZ",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/2328-ba_3-593a3ee3f382896c0c17703284261686-480-0.webp",
+      "sku": "2328BA"
+    },
+    {
+      "id": "placas-35",
+      "nombre": "INTERRUPTOR 3 VÍAS COLOR BLANCO, JW4003Q, QUINZIÑO GO",
+      "precio": 100.37,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jw4003q-interruptor-3-vias-bco-d7809784e32aa1323a17611862041696-480-0.webp",
+      "sku": "JW4003Q"
+    },
+    {
+      "id": "placas-36",
+      "nombre": "INTERRUPTOR 3 VÍAS COLOR NEGRO, L4003N LIVING LIGHT",
+      "precio": 242.78,
+      "moneda": "MXN",
+      "marca": "BTICINO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/interruptor-escalera-l4003n-d65331b5e3eb69aeea17612325145366-480-0.webp",
+      "sku": "L4003N"
+    },
+    {
+      "id": "placas-37",
+      "nombre": "INTERRUPTOR SENCILLO COLOR BLANCO, JW4001Q QUINZIÑO GO",
+      "precio": 72.11,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jw4001q-interruptor-bco-96ef2ee8740ca6212f17611861742703-480-0.webp",
+      "sku": "JW4001Q"
+    },
+    {
+      "id": "placas-38",
+      "nombre": "MÓDULO CIEGO COLOR BLANCO, JW4950Q, QUINZIÑO GO",
+      "precio": 22.22,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jw4950q-tapon-ciego-bco-5506628a862f60b6a417611861445834-480-0.webp",
+      "sku": "JW4950Q"
+    },
+    {
+      "id": "placas-39",
+      "nombre": "MÓDULO CIEGO COLOR NEGRO, L4950 LIVING LIGHT",
+      "precio": 29.4,
+      "moneda": "MXN",
+      "marca": "BTICINO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/modulo-ciego-negro-l4950n-5f1ad1c6e3446d13cd17612316537464-480-0.webp",
+      "sku": "L4950"
+    },
+    {
+      "id": "placas-40",
+      "nombre": "PLACA 1 MÓDULO COLOR BLANCO, CON CHASIS, JA4803M1JWQ QUINZIÑO GO",
+      "precio": 83.23,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ja4803m1jwq-placa-1-modulo-bco-f8ff46ec0859609b8a17611865346916-480-0.webp",
+      "sku": "JW4803M1JWQ"
+    },
+    {
+      "id": "placas-41",
+      "nombre": "PLACA 2 MÓDULOS COLOR BLANCO, CON CHASIS, JA4803M2JWQ, QUINZIÑO GO",
+      "precio": 83.23,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ja4803m2jwq-2-modulos-bco-af038bf52b8b898fa917611864882055-480-0.webp",
+      "sku": "JA4803M2JWQ"
+    },
+    {
+      "id": "placas-42",
+      "nombre": "PLACA 3 MÓDULOS ACERO PULIDO, LNA4803ACS LIVING LIGHT",
+      "precio": 610.17,
+      "moneda": "MXN",
+      "marca": "BTICINO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/placa-acero-pulido-lna4803acs-11ca0cfb0002c874b017612307349754-480-0.webp",
+      "sku": "LNA4803ACS"
+    },
+    {
+      "id": "placas-43",
+      "nombre": "PLACA 3 MÓDULOS AGUAMARINA, LNA4803KA LIVING LIGHT",
+      "precio": 229.42,
+      "moneda": "MXN",
+      "marca": "BTICINO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/placa-aguamarina-lna4803ka-8401dc68f7fec4a84717612307167739-480-0.webp",
+      "sku": "LNA4803KA"
+    },
+    {
+      "id": "placas-44",
+      "nombre": "PLACA 3 MÓDULOS COLOR BLANCO, CON CHASIS, JA4803JWQ QUINZIÑO GO",
+      "precio": 83.23,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ja4803m3jwq-3-modulos-bco-4f78d312b29740f5e317611864460223-480-0.webp",
+      "sku": "JA4803JWQ"
+    },
+    {
+      "id": "placas-45",
+      "nombre": "PLACA 3 MÓDULOS GRIS HIELO, LNA4803KG LIVING LIGHT",
+      "precio": 224.08,
+      "moneda": "MXN",
+      "marca": "BTICINO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/placa-gris-hielo-lna4803kg-af53de5227f5183e0b17612307795106-480-0.webp",
+      "sku": "LNA4803KG"
+    },
+    {
+      "id": "placas-46",
+      "nombre": "PLACA 3 MÓDULOS NEGRO ANTRACITA, LNA4803AR LIVING LIGHT",
+      "precio": 101.69,
+      "moneda": "MXN",
+      "marca": "BTICINO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/placa-negra-antracita-lna4803ar-5138eef1916e7734c717612307531183-480-0.webp",
+      "sku": "LNA4803AR"
+    },
+    {
+      "id": "placas-47",
+      "nombre": "PLACA 3 MÓDULOS TECH, LNA4803TE LIVING LIGHT",
+      "precio": 252.01,
+      "moneda": "MXN",
+      "marca": "BTICINO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/placa-tech-lna4803te-89f715e3acc1bc969c17612464717117-480-0.webp",
+      "sku": "LNA4803TE"
+    },
+    {
+      "id": "placas-48",
+      "nombre": "PLACA CON CHASIS 3 MÓDULOS BLANCO ALBINO, 2573BA STATUS",
+      "precio": 65.5,
+      "moneda": "MXN",
+      "marca": "ESTEVEZ",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/2573-ba_3-875a62118a2188251017703287567764-480-0.webp",
+      "sku": "2573BA"
+    },
+    {
+      "id": "placas-49",
+      "nombre": "PLACA PARA 1 MÓDULO ORIFICIO 35.5 MM 2131W-BOX ARROW HART",
+      "precio": 23.03,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/2131w_box-402fed7b11be7e8b7317647029770432-480-0.webp",
+      "sku": "2131W-BOX"
+    },
+    {
+      "id": "placas-50",
+      "nombre": "PLACA PARA 1 MÓDULO ORIFICIO 40 MM 93111-BOX ARROW HART",
+      "precio": 88.01,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/93111_c-586c1782ba3ffe583c17647033728519-480-0.webp",
+      "sku": "93111-BOX"
+    },
+    {
+      "id": "placas-51",
+      "nombre": "PLACA PARA RECEPTÁCULO DÚPLEX ACERO INOXIDABLE 93101-BOX1 ARROW HART",
+      "precio": 112.03,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/93101_c-b83636bc59e7751b9917647014974749-480-0.webp",
+      "sku": "93101-BOX1"
+    },
+    {
+      "id": "placas-52",
+      "nombre": "PLACA PARA RECEPTÁCULO DÚPLEX ALUMINIO 95101B ARROW HART",
+      "precio": 50.75,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/95101b-228db681bb4f1a893e17647016405835-480-0.webp",
+      "sku": "95101B"
+    },
+    {
+      "id": "placas-53",
+      "nombre": "PLACA PARA RECEPTÁCULO DÚPLEX BLANCO 2132W-BOX ARROW HART",
+      "precio": 13.92,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/2132w_c-ba131c1d13b49cbd5417646994940898-480-0.webp",
+      "sku": "2132W-BOX"
+    },
+    {
+      "id": "placas-54",
+      "nombre": "PLACA PARA RECEPTÁCULO DÚPLEX BLANCO 5132W ARROW HART",
+      "precio": 24.04,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/5132w_c-478a558f060d65e63f17647001754196-480-0.webp",
+      "sku": "5132W"
+    },
+    {
+      "id": "placas-55",
+      "nombre": "PLACA PARA RECEPTÁCULO DÚPLEX NARANJA WDIGPJ8 ARROW HART",
+      "precio": 54.88,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/wdigpj8-557dab8a38f36db47617647019559075-480-0.webp",
+      "sku": "WDIGPJ8"
+    },
+    {
+      "id": "placas-56",
+      "nombre": "PLACA PARA RECPTÁCULO DÚPLEX ALUMINIO AH23 ARROW HART",
+      "precio": 160.9,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ah23-d94a00c11bdbbfd38817647037677493-480-0.webp",
+      "sku": "AH23"
+    },
+    {
+      "id": "placas-57",
+      "nombre": "PULSADOR COLOR BLANCO, JW4034Q QUINZIÑO GO",
+      "precio": 180.64,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jw4034q-pulsador-bco-95d7e557436308e2bb17611860897819-480-0.webp",
+      "sku": "JW4034Q"
+    },
+    {
+      "id": "placas-58",
+      "nombre": "PULSADOR COLOR NEGRO, L4005N LIVING LIGHT",
+      "precio": 175.11,
+      "moneda": "MXN",
+      "marca": "BTICINO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/pulsador-negro-l4005n-living-light-5b8295dcbfde5d3dbc17612311668697-480-0.webp",
+      "sku": "L4005N"
+    },
+    {
+      "id": "placas-59",
+      "nombre": "RECEPTÁCULO DÚPLEX 15 A 125 V 270W ARROW HART",
+      "precio": 34.36,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/270w_c-01bed3eb5bdbbd4ff717646974896182-480-0.webp",
+      "sku": "270W"
+    },
+    {
+      "id": "placas-60",
+      "nombre": "RECEPTÁCULO DÚPLEX 15 A 125 V M5250M ARROW HART",
+      "precio": 87.04,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/m5250m-99ae1eaae4d7be4f9017646951745605-480-0.webp",
+      "sku": "M5250M"
+    },
+    {
+      "id": "placas-61",
+      "nombre": "RECEPTÁCULO DÚPLEX 20 A 125 V M5350M ARROW HART",
+      "precio": 98.08,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/m5350m-2e9bd45a90e7238d3d17646956048513-480-0.webp",
+      "sku": "M5350M"
+    },
+    {
+      "id": "placas-62",
+      "nombre": "RECEPTÁCULO DÚPLEX 20 A 250 V M5450M ARROW HART",
+      "precio": 98.4,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/m5450m-8ba00838e7733c520717646960966751-480-0.webp",
+      "sku": "M5450M"
+    },
+    {
+      "id": "placas-63",
+      "nombre": "RECEPTÁCULO DÚPLEX TIERRA AISLADA 15 A 250 V AHIG5662RN ARROW HART",
+      "precio": 603.87,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ahig5662rn_c-2a1cf97508c459ffe317646987778200-480-0.webp",
+      "sku": "AHIG5662RN"
+    },
+    {
+      "id": "placas-64",
+      "nombre": "RECEPTÁCULO DÚPLEX TIERRA AISLADA 20 A 125 V AHIG5362RN ARROW HART",
+      "precio": 288.65,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ahig5362rn_c-bb0cd0c0712c68a1d917646984942903-480-0.webp",
+      "sku": "AHIG5362RN"
+    },
+    {
+      "id": "placas-65",
+      "nombre": "RECEPTÁCULO MEDIA VUELTA ULTRAGRIP - CC 20 A AHCL620R EATON ARROW HART",
+      "precio": 337.21,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ahcl620r-930bb70c17c7f287ba17646223559919-480-0.webp",
+      "sku": "AHCL620R"
+    },
+    {
+      "id": "placas-66",
+      "nombre": "RECEPTÁCULO MEDIA VUELTA ULTRAGRIP - CC 20 A AHCL720R EATON ARROW HART",
+      "precio": 437.66,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ahcl720r-1fa99a982873391aa217646329297037-480-0.webp",
+      "sku": "AHCL720R"
+    },
+    {
+      "id": "placas-67",
+      "nombre": "RECEPTÁCULO MEDIA VUELTA ULTRAGRIP - CC 30 A AHCL1630R EATON ARROW HART",
+      "precio": 479.1,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ahcl1630r-bf1cc0b3cf9036843d17646342729391-480-0.webp",
+      "sku": "AHCL1630R"
+    },
+    {
+      "id": "placas-68",
+      "nombre": "RECPTÁCULO MEDIA VUELTA ULTRAGRIP - CC 20 A AHCL520R EATON ARROW HART",
+      "precio": 373.33,
+      "moneda": "MXN",
+      "marca": "ARROW HART",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ahcl520r_c-682091f250c26db0a017646188930415-480-0.webp",
+      "sku": "AHCL520R"
+    },
+    {
+      "id": "placas-69",
+      "nombre": "TAPÓN CIEGO BLANCO ALBINO, 2100BA STATUS",
+      "precio": 27.66,
+      "moneda": "MXN",
+      "marca": "ESTEVEZ",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/2100-ba_3-3b8beafdfb333251c517703264396763-480-0.webp",
+      "sku": "2100BA"
+    },
+    {
+      "id": "placas-70",
+      "nombre": "TOMA CORRIENTE 2 P + T COLOR NEGRO, L4129 LIVING LIGHT",
+      "precio": 152.82,
+      "moneda": "MXN",
+      "marca": "BTICINO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/toma-corriente-l4129-ca61aaa067d04ffa9f17612340457228-480-0.webp",
+      "sku": "L4129"
+    },
+    {
+      "id": "placas-71",
+      "nombre": "TOMA CORRIENTE DÚPLEX 2 P + T COLOR NEGRO, L4188 LIVING LIGHT",
+      "precio": 276.34,
+      "moneda": "MXN",
+      "marca": "BTICINO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/toma-corriente-duplex-l4188-negro-fd3a786266ee8f22f917612343562436-480-0.webp",
+      "sku": "L4188"
+    },
+    {
+      "id": "placas-72",
+      "nombre": "TOMACORRIENTE 2 P + T COLOR BLANCO, JW4129Q QUINZIÑO GO",
+      "precio": 95.38,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jw4129qs-tomacorriente-bco-59eb7f35f8d56f5d6f17611863476577-480-0.webp",
+      "sku": "JW4129Q"
+    },
+    {
+      "id": "placas-73",
+      "nombre": "TOMACORRIENTE DÚPLEX 2 P + T COLOR BLANCO, JW4188QS QUINZIÑO GO",
+      "precio": 110.04,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jw4188qs-tomacorriente-duplex-bco-bc3b887f3da8e9b7c917611863810142-480-0.webp",
+      "sku": "JW4188QS"
+    },
+    {
+      "id": "placas-74",
+      "nombre": "ZUMBADOR COLOR BLANCO, JW4356V127Q, QUINZIÑO GO",
+      "precio": 170.05,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jw4356w-zumbador-bco-8fe89ecbc267ef6ea517611862323733-480-0.webp",
+      "sku": "JW4356V127Q"
+    },
+    {
+      "id": "placas-75",
+      "nombre": "ZUMBADOR COLOR NEGRO, L4356/127 LIVING LIGHT",
+      "precio": 706.12,
+      "moneda": "MXN",
+      "marca": "BTICINO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/zumbador-negro-l4356_127-041e989dfcc3fab03317612319141979-480-0.webp",
+      "sku": "L4356"
     }
   ]
 }

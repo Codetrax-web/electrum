@@ -160,6 +160,346 @@
       "ancho": 9.3,
       "profundidad": 9.3,
       "sku": "60YS390MVN"
+    },
+    {
+      "id": "iluminacion-13",
+      "nombre": "LUMINARIA SOLAR ARBOTANTE LED 6 W 65K, FRANZ 6SOLLED30VCD65B TECNOLITE",
+      "precio": 602.25,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/luminaria-solar-6-w-bco-7f32faa31c17822b6b17188424624766-480-0.webp",
+      "sku": "LUMSA665"
+    },
+    {
+      "id": "iluminacion-14",
+      "nombre": "LUMINARIO EXTERIOR 1.5 W 30 K BLANCO, AVIOR HLED-903/B TECNOLITE",
+      "precio": 355.77,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/avior-bco-0d7109a70810e7486317188378117180-480-0.webp",
+      "sku": "LUME1530B"
+    },
+    {
+      "id": "iluminacion-15",
+      "nombre": "LUMINARIO EXTERIOR 1.5 W 30 K NEGRO, AVIOR HLED-903/N TECNOLITE",
+      "precio": 297.7,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/avior-negro-9409ef6d80115e09f417188383050758-480-0.webp",
+      "sku": "LUME1530N"
+    },
+    {
+      "id": "iluminacion-16",
+      "nombre": "LUMINARIO EXTERIOR 20 W BCO SALERMO FTL-6002/B TECNOLITE",
+      "precio": 406.63,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/salermo-bco-20w-895003c489e5c1e25b17188408561736-480-0.webp",
+      "sku": "LUME20B"
+    },
+    {
+      "id": "iluminacion-17",
+      "nombre": "LUMINARIO EXTERIOR 20 W NEGRO, SALERMO FTL-6002/N TECNOLITE",
+      "precio": 428.65,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/salermo-negro-20w-6fca2d572347bf76e117188407357321-480-0.webp",
+      "sku": "LUME20N"
+    },
+    {
+      "id": "iluminacion-18",
+      "nombre": "LUMINARIO EXTERIOR 26 W BCO, SAN REMO FTL-7055/B TECNOLITE",
+      "precio": 385.44,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/san-remo-bco-26w-a76500e0b320ff25f617188398005046-480-0.webp",
+      "sku": "LUME26B"
+    },
+    {
+      "id": "iluminacion-19",
+      "nombre": "LUMINARIO EXTERIOR 26 W NEGRO, SAN REMO FTL-7055/N TECNOLITE",
+      "precio": 385.44,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/san-remo-negro-26w-35e29334d5c43d067c17188388301029-480-0.webp",
+      "sku": "LUME26N"
+    },
+    {
+      "id": "iluminacion-20",
+      "nombre": "LUMINARIO P/EMPOTRAR (INSERT ROUND) LED 12 W, 86445 LEDVANCE",
+      "precio": 169.29,
+      "moneda": "MXN",
+      "marca": "LEDVANCE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/86446_insert_round-12-w-806a0edf5fb3a2fc7e17280812881922-480-0.webp",
+      "peso": 0.22,
+      "alto": 17.7,
+      "ancho": 17.7,
+      "profundidad": 4.7,
+      "sku": "LLED1230"
+    },
+    {
+      "id": "iluminacion-21",
+      "nombre": "LUMINARIO P/EMPOTRAR (INSERT ROUND) LED 18 W, 86451 LEDVANCE",
+      "precio": 279.39,
+      "moneda": "MXN",
+      "marca": "LEDVANCE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/86451_insert_round-b0f8f5c6143dfee3f917280820286165-480-0.webp",
+      "peso": 0.22,
+      "alto": 17.7,
+      "ancho": 17.7,
+      "profundidad": 4.7,
+      "sku": "LLED1830"
+    },
+    {
+      "id": "iluminacion-22",
+      "nombre": "LUMINARIO P/EMPOTRAR (INSERT ROUND) LED 24 W, 86458 LEDVANCE",
+      "precio": 381.66,
+      "moneda": "MXN",
+      "marca": "LEDVANCE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/86458_insert_round-32b369705e3e0bc39d17280828029329-480-0.webp",
+      "peso": 0.22,
+      "alto": 17.7,
+      "ancho": 17.7,
+      "profundidad": 4.7,
+      "sku": "LLEDR2440"
+    },
+    {
+      "id": "iluminacion-23",
+      "nombre": "LUMINARIO P/EMPOTRAR EN TECHO DIRIGIBLE 5.5W SATIN NAOS II, TECNOLITE",
+      "precio": 94.02,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/5ydled154mv30s-satin-naos-ii-580ca8f6dc88c1f95517188338808765-480-0.webp",
+      "sku": "LUME5530"
+    },
+    {
+      "id": "iluminacion-24",
+      "nombre": "LUMINARIO P/EMPOTRAR EN TECHO DIRIGIBLE 7W REGULUS, TECNOLITE",
+      "precio": 69.78,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/regulus-7ydled155mv30b-783c37d7e0fc6806a617188222590734-480-0.webp",
+      "peso": 0.25,
+      "alto": 4.5,
+      "ancho": 9.0,
+      "profundidad": 9.0,
+      "sku": "LUME0730"
+    },
+    {
+      "id": "iluminacion-25",
+      "nombre": "LUMINARIO P/SOBREPONER (LIVIN) LED 16 W, 83194 LEDVANCE",
+      "precio": 499.14,
+      "moneda": "MXN",
+      "marca": "LEDVANCE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/83194_livin-16-w-0fc3c4b3924c2ab0e617280833374213-480-0.webp",
+      "peso": 0.55,
+      "alto": 60.5,
+      "ancho": 13.9,
+      "profundidad": 4.9,
+      "sku": "LLEDL1650"
+    },
+    {
+      "id": "iluminacion-26",
+      "nombre": "LUMINARIO P/SOBREPONER (LIVIN) LED 32 W, 83195 LEDVANCE",
+      "precio": 799.12,
+      "moneda": "MXN",
+      "marca": "LEDVANCE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/83194_livin-16-w-0fc3c4b3924c2ab0e617280833374213-1024-1024-282f0a59c2f0c608f117611028889152-480-0.webp",
+      "peso": 0.55,
+      "alto": 60.5,
+      "ancho": 13.9,
+      "profundidad": 4.9,
+      "sku": "LEDV83195"
+    },
+    {
+      "id": "iluminacion-27",
+      "nombre": "LUMINARIO P/SOBREPONER EN TECHO 12 W, ALGEDI II TECNOLITE",
+      "precio": 110.32,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/algeldi-ii-3a4ac6b8edce0c476f17188248265536-480-0.webp",
+      "sku": "LUME1230"
+    },
+    {
+      "id": "iluminacion-28",
+      "nombre": "LUMINARIO P/SOBREPONER EN TECHO 18 W, ANKAA III TECNOLITE",
+      "precio": 132.5,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ankaa-iii-18ptlledr65mvb-dd15d441e0b58a658417188249805659-480-0.webp",
+      "sku": "LUME1865"
+    },
+    {
+      "id": "iluminacion-29",
+      "nombre": "LUMINARIO P/SOBREPONER EN TECHO 6 W, ANKAA I TECNOLITE",
+      "precio": 72.82,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ankaa-i_6ptlledr30mvb-b3897e1032a34004c717188244908801-480-0.webp",
+      "sku": "LUME0630"
+    },
+    {
+      "id": "iluminacion-30",
+      "nombre": "LUMINARIO PARA SOBREPONER (SLIM PLAFON) LED 24 W, 86496 LEDVANCE",
+      "precio": 328.54,
+      "moneda": "MXN",
+      "marca": "LEDVANCE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/86502_ledvance_slim_plafon_be149746-fa34-49f3-b067-3dbcb01e59b0_1200x-32246dd82c6ea93f2717611064089162-480-0.webp",
+      "peso": 0.61,
+      "alto": 22.5,
+      "ancho": 22.5,
+      "profundidad": 11.0,
+      "sku": "LLEDD3540"
+    },
+    {
+      "id": "iluminacion-31",
+      "nombre": "LUMINARIO PARA SOBREPONER O EMPOTRAR (SLIM PLAFON) LED 15 W 86490 LEDVANCE",
+      "precio": 329.11,
+      "moneda": "MXN",
+      "marca": "LEDVANCE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/86490_ledvance_slim_plafon-caab013154be85be0217273902612689-480-0.webp",
+      "sku": "LLED1530"
+    },
+    {
+      "id": "iluminacion-32",
+      "nombre": "LUMINARIO PARA SOBREPONER O EMPOTRAR (SLIM PLAFON) LED 24 W, 86496 LEDVANCE",
+      "precio": 328.54,
+      "moneda": "MXN",
+      "marca": "LEDVANCE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/86496_ledvance_slim_plafon-e6990416334bcfa30e17273911381128-480-0.webp",
+      "sku": "LLED2465"
+    },
+    {
+      "id": "iluminacion-33",
+      "nombre": "LUMINARIO SOBREPONER A MURO 2 X 11 W, DUAL 86598 LEDVANCE",
+      "precio": 481.17,
+      "moneda": "MXN",
+      "marca": "LEDVANCE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/86598_wall_light_aplique-0d944d78a853e3cb1117273844246739-480-0.webp",
+      "sku": "LDCB0211"
+    },
+    {
+      "id": "iluminacion-34",
+      "nombre": "LUMINARIO TIPO REFLECTOR 10 W, 65 K, ZIBAL I TECNOLITE",
+      "precio": 110.05,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/zibal-i-10w-2b5fc2b10e0365b6b117188365945595-480-0.webp",
+      "sku": "REFL1065"
+    },
+    {
+      "id": "iluminacion-35",
+      "nombre": "LUMINARIO TIPO REFLECTOR 20 W 65 K, ZIBAL II TECNOLITE",
+      "precio": 144.6,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/zibal-i-10w-09ca705a38ca44d32b17188378853847-480-0.webp",
+      "sku": "REFL2065"
+    },
+    {
+      "id": "iluminacion-36",
+      "nombre": "LUMINARIO TIPO REFLECTOR 30 W 65 K, ZIBAL III TECNOLITE",
+      "precio": 175.14,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/zibal-i-10w-9f8efeee57ce10d42217188379050477-480-0.webp",
+      "sku": "REFL3065"
+    },
+    {
+      "id": "iluminacion-37",
+      "nombre": "LÁMPARA LED 30 W IP 65, INTERCRUS 30ESLED520MV65B TECNOLITE",
+      "precio": 642.89,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tl-30esled520mv65b_yj56jv1bzpbclmwe-3059895a20f3b2f89c17611566222895-480-0.webp",
+      "peso": 0.32,
+      "alto": 60.0,
+      "ancho": 2.8,
+      "profundidad": 5.3,
+      "sku": "30ESLED520MV65B"
+    },
+    {
+      "id": "iluminacion-38",
+      "nombre": "LÁMPARA LED 32 W 4000 K, OPORTO II TECNOLITE",
+      "precio": 547.36,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/36estled236mv65g-a572d1fcbab5ee8eec17611553986551-480-0.webp",
+      "peso": 1.2,
+      "alto": 122.0,
+      "ancho": 6.4,
+      "profundidad": 7.4,
+      "sku": "32ESTLED40"
+    },
+    {
+      "id": "iluminacion-39",
+      "nombre": "LÁMPARA LED 36 W 4000 K, OPORTO IV TECNOLITE",
+      "precio": 328.22,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/36estled236mv65g-4d74113b3e2611971917611559653961-480-0.webp",
+      "peso": 13.5,
+      "alto": 120.0,
+      "ancho": 6.5,
+      "profundidad": 8.2,
+      "sku": "36ESTLED40"
+    },
+    {
+      "id": "iluminacion-40",
+      "nombre": "LÁMPARA LED P/ALUMBRADO VIAL 60 W IP 65, INDUS II 60ESLED730MV65S TECNOLITE",
+      "precio": 986.57,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tl-120esled730mv65s_ql1vkerblyhwuoy7-a3bd363921897f534217611572905228-480-0.webp",
+      "peso": 1.85,
+      "alto": 150.0,
+      "ancho": 8.2,
+      "profundidad": 6.5,
+      "sku": "60ESLED730"
+    },
+    {
+      "id": "iluminacion-41",
+      "nombre": "LÁMPARA SPOT RIEL BREME TECNOLITE",
+      "precio": 315.17,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/90ys399mvn-nvo-pt02-76882376321bedec2c17726711454912-480-0.webp",
+      "peso": 0.5,
+      "alto": 18.8,
+      "ancho": 13.4,
+      "profundidad": 13.4,
+      "sku": "90YS399MVN"
+    },
+    {
+      "id": "iluminacion-42",
+      "nombre": "REFLECTOR DE ALTO FLUJO LUMINOSO (FLOODLIGHT) LED 30 W, 91458 LEDVANCE",
+      "precio": 355.3,
+      "moneda": "MXN",
+      "marca": "LEDVANCE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/80638_flood_lh-d94dfdffb89857df4817273881947446-480-0.webp",
+      "sku": "LPROY3030"
+    },
+    {
+      "id": "iluminacion-43",
+      "nombre": "REFLECTOR DE ALTO FLUJO LUMINOSO (FLOODLIGHT) LED 50 W, 80639 LEDVANCE",
+      "precio": 489.11,
+      "moneda": "MXN",
+      "marca": "LEDVANCE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/80637_flood_lh-be213031ea9905f92317273888291651-480-0.webp",
+      "sku": "LPROY3050"
+    },
+    {
+      "id": "iluminacion-44",
+      "nombre": "RIEL PARA LÁMPARA SPOT 3 HILOS/1 FASE YS-200/N TECNOLITE",
+      "precio": 551.93,
+      "moneda": "MXN",
+      "marca": "TECNOLITE",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ys-200-n-pt01-2ccd6649bca32f19f417726704806349-480-0.webp",
+      "peso": 0.5,
+      "alto": 199.2,
+      "ancho": 3.6,
+      "profundidad": 1.6,
+      "sku": "60ESLED730"
     }
   ]
 }

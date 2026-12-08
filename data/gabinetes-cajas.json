@@ -160,6 +160,499 @@
       "ancho": 32.0,
       "profundidad": 42.0,
       "sku": "MS2007J"
+    },
+    {
+      "id": "gabinetes-cajas-13",
+      "nombre": "BOTE INTEGRAL 10 cm C/TAPA, POLIFLEX",
+      "precio": 61.07,
+      "moneda": "MXN",
+      "marca": "POLIFLEX",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/bote-integral-a9cc10777932a79aba17129458188313-480-0.webp",
+      "peso": 0.12,
+      "alto": 10.0,
+      "ancho": 19.0,
+      "profundidad": 19.0,
+      "sku": "BINP10"
+    },
+    {
+      "id": "gabinetes-cajas-14",
+      "nombre": "BOTE INTEGRAL 8 cm C/TAPA, POLIFLEX",
+      "precio": 58.06,
+      "moneda": "MXN",
+      "marca": "POLIFLEX",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/bote-integral-4bed04beb6538f9c0717129455966027-480-0.webp",
+      "peso": 0.12,
+      "alto": 8.5,
+      "ancho": 19.5,
+      "profundidad": 18.9,
+      "sku": "BINP08"
+    },
+    {
+      "id": "gabinetes-cajas-15",
+      "nombre": "CAJA CHALUPA GALV. 13 mm (1/2\"), TAMSA",
+      "precio": 7.06,
+      "moneda": "MXN",
+      "marca": "TAMSA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/chalupa-tamsa-96fe891fbacff712ee17683294298886-480-0.webp",
+      "sku": "CCHT13"
+    },
+    {
+      "id": "gabinetes-cajas-16",
+      "nombre": "CAJA CHALUPA GALV. 19 mm (3/4\"), TAMSA",
+      "precio": 8.41,
+      "moneda": "MXN",
+      "marca": "TAMSA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/chalupa-tamsa-c5cc8393df11bc5eab17683294528277-480-0.webp",
+      "sku": "CCHT19"
+    },
+    {
+      "id": "gabinetes-cajas-17",
+      "nombre": "CAJA CUADRADA GALV. 13 mm (1/2\"), TAMSA",
+      "precio": 7.06,
+      "moneda": "MXN",
+      "marca": "TAMSA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/caja-13-mm-tamsa-746df8640aec9d84e317683291661066-480-0.webp",
+      "sku": "CCT13"
+    },
+    {
+      "id": "gabinetes-cajas-18",
+      "nombre": "CAJA CUADRADA GALV. 19 mm (3/4\"), TAMSA",
+      "precio": 13.86,
+      "moneda": "MXN",
+      "marca": "TAMSA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/caja-19-mm-tamsa-74c09b9d5a5dc2db4a17683291944262-480-0.webp",
+      "sku": "CCT19"
+    },
+    {
+      "id": "gabinetes-cajas-19",
+      "nombre": "CAJA CUADRADA GALV. 25 mm (1\"), TAMSA",
+      "precio": 30.04,
+      "moneda": "MXN",
+      "marca": "TAMSA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/caja-25-mm-tamsa-164bd8e52bae52527917683291213527-480-0.webp",
+      "sku": "CCT25"
+    },
+    {
+      "id": "gabinetes-cajas-20",
+      "nombre": "CAJA CUADRADA GALV. 32 mm (1 1/4\"), TAMSA",
+      "precio": 30.04,
+      "moneda": "MXN",
+      "marca": "TAMSA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/caja-32-mm-tamsa-afc3a06d6022c2d7bb17683292324377-480-0.webp",
+      "sku": "CCT32"
+    },
+    {
+      "id": "gabinetes-cajas-21",
+      "nombre": "CAJA CUADRADA GALV. 38 mm (1 1/2\"), TAMSA",
+      "precio": 116.95,
+      "moneda": "MXN",
+      "marca": "TAMSA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/caja-38-mm-tamsa-c6196bcfbde378690a17683292563773-480-0.webp",
+      "sku": "CCT38"
+    },
+    {
+      "id": "gabinetes-cajas-22",
+      "nombre": "CAJA CUADRADA GALV. 51 mm (2\"), TAMSA",
+      "precio": 134.65,
+      "moneda": "MXN",
+      "marca": "TAMSA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/caja-51-mm-tamsa-dc8fa63461b918ff2b17683291381880-480-0.webp",
+      "sku": "CCT51"
+    },
+    {
+      "id": "gabinetes-cajas-23",
+      "nombre": "CAJA NEGRA 3/4\" C/TAPA, POLIFLEX",
+      "precio": 59.28,
+      "moneda": "MXN",
+      "marca": "POLIFLEX",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cala-19-mm-con-tapa-28f447f7e98d333e0117129459253572-480-0.webp",
+      "sku": "CATAP19"
+    },
+    {
+      "id": "gabinetes-cajas-24",
+      "nombre": "CHALUPA NEGRA POLIFLEX",
+      "precio": 29.52,
+      "moneda": "MXN",
+      "marca": "POLIFLEX",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/chalupa-negra-c7886d37a9aa9401cd17374686966258-480-0.webp",
+      "peso": 0.06,
+      "alto": 11.2,
+      "ancho": 7.8,
+      "profundidad": 5.5,
+      "sku": "CHANEG"
+    },
+    {
+      "id": "gabinetes-cajas-25",
+      "nombre": "CHALUPA VERDE POLIFLEX",
+      "precio": 18.37,
+      "moneda": "MXN",
+      "marca": "POLIFLEX",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/chalupa-verde-poliflex-d5e71da728b3e04d9617374675605565-480-0.webp",
+      "peso": 0.06,
+      "alto": 10.0,
+      "ancho": 5.9,
+      "profundidad": 4.8,
+      "sku": "CHAVER"
+    },
+    {
+      "id": "gabinetes-cajas-26",
+      "nombre": "CONDULET C 13 mm (1/2\") SERIE 7, C17 CROUSE HINDS",
+      "precio": 408.74,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-c-serie-7-9147915c490f5e71da17132035089708-480-0.webp",
+      "sku": "C17CRH"
+    },
+    {
+      "id": "gabinetes-cajas-27",
+      "nombre": "CONDULET C 19 mm (3/4\") SERIE 7, C27 CROUSE HINDS",
+      "precio": 553.99,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-c-serie-7-1e83e3c7054dac5b7517132038161302-1024-1024.jpg",
+      "sku": "C27CRH"
+    },
+    {
+      "id": "gabinetes-cajas-28",
+      "nombre": "CONDULET C 25 mm (1\") SERIE 7, C37 CROUSE HINDS",
+      "precio": 715.33,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-c-serie-7-8ebcd036477c6281dd17132038728366-1024-1024.jpg",
+      "sku": "C37CRH"
+    },
+    {
+      "id": "gabinetes-cajas-29",
+      "nombre": "CONDULET C 32 mm (1 1/4\") SERIE 7, C47 CROUSE HINDS",
+      "precio": 958.26,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-c-serie-7-90adcd9288a507586a17132039691886-1024-1024.jpg",
+      "sku": "C47CRH"
+    },
+    {
+      "id": "gabinetes-cajas-30",
+      "nombre": "CONDULET LB 13 mm (1/2\") SERIE 7, LB17 CROUSE HINDS",
+      "precio": 399.01,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-lb-serie-7-20378cdf9d5a1e7a4417131976055322-480-0.webp",
+      "sku": "LB17CRH"
+    },
+    {
+      "id": "gabinetes-cajas-31",
+      "nombre": "CONDULET LB 19 mm (3/4\") SERIE 7, LB27 CROUSE HINDS",
+      "precio": 445.76,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-lb-serie-7-0222a32ee6f2ce7ad117131980219586-480-0.webp",
+      "sku": "LB27CRH"
+    },
+    {
+      "id": "gabinetes-cajas-32",
+      "nombre": "CONDULET LB 25 mm (1\") SERIE 7, LB37 CROUSE HINDS",
+      "precio": 702.44,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-lb-serie-7-ca60a8a4e4f70c315217131981048550-480-0.webp",
+      "sku": "LB37CRH"
+    },
+    {
+      "id": "gabinetes-cajas-33",
+      "nombre": "CONDULET LB 32 mm (1 1/4\") SERIE 7, LB47 CROUSE HINDS",
+      "precio": 927.73,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-lb-serie-7-e3f7b8f8d3855132e617131981963365-1024-1024.jpg",
+      "sku": "LB47CRH"
+    },
+    {
+      "id": "gabinetes-cajas-34",
+      "nombre": "CONDULET LR 13 mm (1/2\") SERIE 7, LR17 CROUSE HINDS",
+      "precio": 408.74,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet_lr27_serie_7-316cf834bd7185335e17376503390001-480-0.webp",
+      "sku": "LR17CRH"
+    },
+    {
+      "id": "gabinetes-cajas-35",
+      "nombre": "CONDULET LR 19 mm (3/4\") SERIE 7, LR27 CROUSE HINDS",
+      "precio": 457.31,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet_lr27_serie_7-568040559ed68d885a17376503648928-480-0.webp",
+      "sku": "LR27CRH"
+    },
+    {
+      "id": "gabinetes-cajas-36",
+      "nombre": "CONDULET LR 25 mm (1\") SERIE 7, LR37 CROUSE HINDS",
+      "precio": 715.33,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet_lr27_serie_7-09410fea3013a8b6e317376503022651-480-0.webp",
+      "sku": "LR37CRH"
+    },
+    {
+      "id": "gabinetes-cajas-37",
+      "nombre": "CONDULET LR 32 mm (1 1/4\") SERIE 7, LR47 CROUSE HINDS",
+      "precio": 958.26,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet_lr27_serie_7-69a5c2d755eb8d65c817376503875625-480-0.webp",
+      "sku": "LR47CRH"
+    },
+    {
+      "id": "gabinetes-cajas-38",
+      "nombre": "CONDULET OLB100, ANCLO",
+      "precio": 155.38,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-olb-anclo-75b648c694aaa7388317132115724064-480-0.webp",
+      "sku": "OLB100"
+    },
+    {
+      "id": "gabinetes-cajas-39",
+      "nombre": "CONDULET OLB12, ANCLO",
+      "precio": 82.61,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-olb-anclo-266cae0b6d097b7b7617132113560126-480-0.webp",
+      "sku": "OLB12"
+    },
+    {
+      "id": "gabinetes-cajas-40",
+      "nombre": "CONDULET OLB34, ANCLO",
+      "precio": 105.23,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-olb-anclo-fd3c1c087d60d5c6de17132117208589-480-0.webp",
+      "sku": "OLB34"
+    },
+    {
+      "id": "gabinetes-cajas-41",
+      "nombre": "CONDULET OLR100, ANCLO",
+      "precio": 155.38,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-olr12-anclo-8ce63b45bd676a9e8c17376473403429-480-0.webp",
+      "sku": "OLR100"
+    },
+    {
+      "id": "gabinetes-cajas-42",
+      "nombre": "CONDULET OLR12, ANCLO",
+      "precio": 82.61,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-olr12-anclo-85c56282e8990c260717376472535282-480-0.webp",
+      "sku": "OLR12"
+    },
+    {
+      "id": "gabinetes-cajas-43",
+      "nombre": "CONDULET OLR34, ANCLO",
+      "precio": 105.23,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-olr12-anclo-f05103feda33011c2817376473207754-480-0.webp",
+      "sku": "OLR34"
+    },
+    {
+      "id": "gabinetes-cajas-44",
+      "nombre": "CONDULET OTE100, ANCLO",
+      "precio": 166.2,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-ote-100_anclo-00fb160aa7ddf9cff817376480234855-480-0.webp",
+      "sku": "OTE100"
+    },
+    {
+      "id": "gabinetes-cajas-45",
+      "nombre": "CONDULET OTE12, ANCLO",
+      "precio": 93.43,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-ote-100_anclo-c82e81f706f92514ef17376480727101-480-0.webp",
+      "sku": "OTE12"
+    },
+    {
+      "id": "gabinetes-cajas-46",
+      "nombre": "CONDULET OTE34, ANCLO",
+      "precio": 125.87,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-ote-100_anclo-1b29d1e207b4f9589717376480500875-480-0.webp",
+      "sku": "OTE34"
+    },
+    {
+      "id": "gabinetes-cajas-47",
+      "nombre": "CONDULET RECTANGULAR FI 13 mm (1/2\"), ANCLO",
+      "precio": 50.59,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-fi12_anclo-f028b3f661854fc66d17376450166921-480-0.webp",
+      "sku": "FI12"
+    },
+    {
+      "id": "gabinetes-cajas-48",
+      "nombre": "CONDULET RECTANGULAR FS 13 mm (1/2\"), ANCLO",
+      "precio": 126.16,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-fs100_anclo-065c8b85d62200850617376450461955-480-0.webp",
+      "sku": "FS12"
+    },
+    {
+      "id": "gabinetes-cajas-49",
+      "nombre": "CONDULET RECTANGULAR FS 13 mm (1/2\"), FS1 CROUSE HINDS",
+      "precio": 318.6,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-fsc1-sa-crouse-hinds-e7a8f100fba84adc5c17376489408847-480-0.webp",
+      "sku": "FS1"
+    },
+    {
+      "id": "gabinetes-cajas-50",
+      "nombre": "CONDULET RECTANGULAR FS 19 mm (3/4\"), ANCLO",
+      "precio": 128.24,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-fs100_anclo-d95532e4054bfc5e9517376450676940-480-0.webp",
+      "sku": "FS34"
+    },
+    {
+      "id": "gabinetes-cajas-51",
+      "nombre": "CONDULET RECTANGULAR FS 19 mm (3/4\"), FS2 CROUSE HINDS",
+      "precio": 335.84,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-fsc1-sa-crouse-hinds-9c0aa93e5409a628b917376489648960-480-0.webp",
+      "sku": "FS2"
+    },
+    {
+      "id": "gabinetes-cajas-52",
+      "nombre": "CONDULET RECTANGULAR FS 25 mm (1\"), ANCLO",
+      "precio": 147.8,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-fs100_anclo-fd80508a0369164cfe17376449590648-480-0.webp",
+      "sku": "FS100"
+    },
+    {
+      "id": "gabinetes-cajas-53",
+      "nombre": "CONDULET T 13 mm (1/2\") SERIE 7, T17 CROUSE HINDS",
+      "precio": 435.71,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-t-serie-7-59cf10631adee843d117132018778414-480-0.webp",
+      "sku": "T17CRH"
+    },
+    {
+      "id": "gabinetes-cajas-54",
+      "nombre": "CONDULET T 19 mm (3/4\") SERIE 7, T27 CROUSE HINDS",
+      "precio": 507.96,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-t-serie-7-2a15c13a4dca904d4d17132022280902-1024-1024.jpg",
+      "sku": "T27CRH"
+    },
+    {
+      "id": "gabinetes-cajas-55",
+      "nombre": "CONDULET T 25 mm (1\") SERIE 7, T37 CROUSE HINDS",
+      "precio": 785.84,
+      "moneda": "MXN",
+      "marca": "CROUSE HINDS",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/condulet-t-serie-7-05f6adcaef72e8945a17132023561862-1024-1024.jpg",
+      "sku": "T37CRH"
+    },
+    {
+      "id": "gabinetes-cajas-56",
+      "nombre": "SOBRE TAPA CUADRADA GALV. 19 mm (3/4\"), TAMSA",
+      "precio": 8.71,
+      "moneda": "MXN",
+      "marca": "TAMSA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/sobre-tapa-19-mm-tamsa-8f64f52af1a936049017683277447183-480-0.webp",
+      "sku": "STT19"
+    },
+    {
+      "id": "gabinetes-cajas-57",
+      "nombre": "SOBRE TAPA CUADRADA GALV. 25 mm (1\"), TAMSA",
+      "precio": 9.65,
+      "moneda": "MXN",
+      "marca": "TAMSA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/sobre-tapa-25-mm-tamsa-70f1c0375196a22cb617683277267815-480-0.webp",
+      "sku": "STT25"
+    },
+    {
+      "id": "gabinetes-cajas-58",
+      "nombre": "TAPA CIEGA DS100, ANCLO",
+      "precio": 34.02,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ds10-dba9006f5cd3e348cd17291809628850-480-0.webp",
+      "sku": "DS10"
+    },
+    {
+      "id": "gabinetes-cajas-59",
+      "nombre": "TAPA CONTACTO DÚPLEX DS23, ANCLO",
+      "precio": 34.02,
+      "moneda": "MXN",
+      "marca": "ANCLO",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tapa-duplex-ds23-anclo-40b0c3e9a86e37188017131403787865-480-0.webp",
+      "sku": "DS23"
+    },
+    {
+      "id": "gabinetes-cajas-60",
+      "nombre": "TAPA CUADRADA GALV. 13 mm (1/2\"), TAMSA",
+      "precio": 3.92,
+      "moneda": "MXN",
+      "marca": "TAMSA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tapa-13-mm-tamsa-e8220b8762945602d617683277657169-480-0.webp",
+      "sku": "TCT13"
+    },
+    {
+      "id": "gabinetes-cajas-61",
+      "nombre": "TAPA CUADRADA GALV. 19 mm (3/4\"), TAMSA",
+      "precio": 6.41,
+      "moneda": "MXN",
+      "marca": "TAMSA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tapa-19-mm-tamsa-6db7487581f6d43ca017683277906911-480-0.webp",
+      "sku": "TCT19"
+    },
+    {
+      "id": "gabinetes-cajas-62",
+      "nombre": "TAPA CUADRADA GALV. 25 mm (1\"), TAMSA",
+      "precio": 8.71,
+      "moneda": "MXN",
+      "marca": "TAMSA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tapa-25-32-mm-tamsa-efb8b3be741fb95e5017683278131118-480-0.webp",
+      "sku": "TCT25"
+    },
+    {
+      "id": "gabinetes-cajas-63",
+      "nombre": "TAPA CUADRADA GALV. 32 mm (1 1/4\"), TAMSA",
+      "precio": 8.08,
+      "moneda": "MXN",
+      "marca": "TAMSA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tapa-25-32-mm-tamsa-23fac5c1feca43509117780870887550-480-0.webp",
+      "sku": "TCT32"
+    },
+    {
+      "id": "gabinetes-cajas-64",
+      "nombre": "TAPA CUADRADA GALV. 38 mm (1 1/2\"), TAMSA",
+      "precio": 21.47,
+      "moneda": "MXN",
+      "marca": "TAMSA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tapa-38-mm-tamsa-d16ffaf1aaba36fc9317683278372144-480-0.webp",
+      "sku": "TCT38"
+    },
+    {
+      "id": "gabinetes-cajas-65",
+      "nombre": "TAPA CUADRADA GALV. 51 mm (2\"), TAMSA",
+      "precio": 21.58,
+      "moneda": "MXN",
+      "marca": "TAMSA",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tapa-51-mm-tamsa-0c64c115f73f93a49c17683278639609-480-0.webp",
+      "sku": "TCT51"
     }
   ]
 }
