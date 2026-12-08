@@ -16,18 +16,20 @@
     {
       "id": "gabinetes-cajas-01",
       "nombre": "CAJA REGISTRO TP RECTANGULAR 3/4\" TP7018 CROUSE HINDS",
-      "precio": 187.27,
+      "precio": 151.8,
       "moneda": "MXN",
       "marca": "CROUSE HINDS",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tp7010-32f749d67e6f6947d617794017104205-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tp7010-32f749d67e6f6947d617794017104205-480-0.webp",
+      "sku": "TP7018"
     },
     {
       "id": "gabinetes-cajas-02",
       "nombre": "CAJA REGISTRO TP RECTANGULAR 1/2\" TP7010 CROUSE HINDS",
-      "precio": 110.32,
+      "precio": 89.43,
       "moneda": "MXN",
       "marca": "CROUSE HINDS",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tp7010-52a3c0adfa77aa377b17794013514490-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tp7010-52a3c0adfa77aa377b17794013514490-480-0.webp",
+      "sku": "TP7010"
     },
     {
       "id": "gabinetes-cajas-03",
@@ -35,7 +37,12 @@
       "precio": 12161.9,
       "moneda": "MXN",
       "marca": "EATON",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/1006745ch-13-terminales-e962a52e5c958f7ec017765392354517-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/1006745ch-13-terminales-e962a52e5c958f7ec017765392354517-480-0.webp",
+      "peso": 9.6,
+      "alto": 51.3,
+      "ancho": 31.0,
+      "profundidad": 10.8,
+      "sku": "1006745CH"
     },
     {
       "id": "gabinetes-cajas-04",
@@ -43,7 +50,12 @@
       "precio": 3434.9,
       "moneda": "MXN",
       "marca": "EATON",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/chm3200-7-mordazas-trifasico-faab7049bb2936bc2a17765387116815-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/chm3200-7-mordazas-trifasico-faab7049bb2936bc2a17765387116815-480-0.webp",
+      "peso": 5.2,
+      "alto": 35.9,
+      "ancho": 29.1,
+      "profundidad": 11.9,
+      "sku": "CHM3200"
     },
     {
       "id": "gabinetes-cajas-05",
@@ -51,7 +63,12 @@
       "precio": 1851.9,
       "moneda": "MXN",
       "marca": "EATON",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/chm21005m-85f4ee708a65e7120d17765372596996-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/chm21005m-85f4ee708a65e7120d17765372596996-480-0.webp",
+      "peso": 2.15,
+      "alto": 21.3,
+      "ancho": 20.0,
+      "profundidad": 8.7,
+      "sku": "CHM2100B5M"
     },
     {
       "id": "gabinetes-cajas-06",
@@ -59,7 +76,12 @@
       "precio": 1572.9,
       "moneda": "MXN",
       "marca": "EATON",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/chm2100b-609c58973ec7f5363c17765365727894-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/chm2100b-609c58973ec7f5363c17765365727894-480-0.webp",
+      "peso": 2.1,
+      "alto": 21.3,
+      "ancho": 20.0,
+      "profundidad": 8.7,
+      "sku": "CHM2100B"
     },
     {
       "id": "gabinetes-cajas-07",
@@ -67,7 +89,12 @@
       "precio": 5649.03,
       "moneda": "MXN",
       "marca": "ANCLO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/gabinetes-anclo-e2aad3cc5e5f2d09a517626512619308-480-0.jpg"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/gabinetes-anclo-e2aad3cc5e5f2d09a517626512619308-480-0.jpg",
+      "peso": 8.6,
+      "alto": 40.0,
+      "ancho": 40.0,
+      "profundidad": 20.0,
+      "sku": "G4A606025"
     },
     {
       "id": "gabinetes-cajas-08",
@@ -75,7 +102,12 @@
       "precio": 2561.48,
       "moneda": "MXN",
       "marca": "ANCLO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/gabinetes-anclo-8869ba487f0c46286e17626509158503-480-0.jpg"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/gabinetes-anclo-8869ba487f0c46286e17626509158503-480-0.jpg",
+      "peso": 8.6,
+      "alto": 40.0,
+      "ancho": 40.0,
+      "profundidad": 20.0,
+      "sku": "G4A504020"
     },
     {
       "id": "gabinetes-cajas-09",
@@ -83,7 +115,12 @@
       "precio": 38558.9,
       "moneda": "MXN",
       "marca": "SCHNEIDER ELECTRIC",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/nsycrn54200-6ae2bdee9e6480c3b917626494265120-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/nsycrn54200-6ae2bdee9e6480c3b917626494265120-480-0.webp",
+      "peso": 8.38,
+      "alto": 60.0,
+      "ancho": 50.0,
+      "profundidad": 20.0,
+      "sku": "CRN605020"
     },
     {
       "id": "gabinetes-cajas-10",
@@ -91,7 +128,12 @@
       "precio": 2296.9,
       "moneda": "MXN",
       "marca": "SCHNEIDER ELECTRIC",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/nsycrn54200-c499a99f5f0f6a15b217626491404183-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/nsycrn54200-c499a99f5f0f6a15b217626491404183-480-0.webp",
+      "peso": 8.38,
+      "alto": 50.0,
+      "ancho": 40.0,
+      "profundidad": 20.0,
+      "sku": "CRN504020"
     },
     {
       "id": "gabinetes-cajas-11",
@@ -99,7 +141,12 @@
       "precio": 14710.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/base-ms02013j-c44c5bd9c037e52ecc17387153645301-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/base-ms02013j-c44c5bd9c037e52ecc17387153645301-480-0.webp",
+      "peso": 6.8,
+      "alto": 47.8,
+      "ancho": 31.0,
+      "profundidad": 11.0,
+      "sku": "MS02013J"
     },
     {
       "id": "gabinetes-cajas-12",
@@ -107,7 +154,12 @@
       "precio": 3229.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/base-ms2007j-59402d8af1069d94b617387149250245-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/base-ms2007j-59402d8af1069d94b617387149250245-480-0.webp",
+      "peso": 7.0,
+      "alto": 42.0,
+      "ancho": 32.0,
+      "profundidad": 42.0,
+      "sku": "MS2007J"
     }
   ]
 }

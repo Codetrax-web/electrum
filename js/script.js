@@ -75,7 +75,7 @@
       ? '<img src="'+esc(p.imagen)+'" alt="'+esc(p.nombre)+'" loading="lazy" onerror="imgFallback(this,\''+esc(p.cat)+'\')">'
       : art(fallbackKind[p.cat] || "box");
     var badge = p.marca ? '<span class="brand-badge">'+esc(p.marca)+'</span>' : '';
-    var specs = [p.marca||"", "SKU "+p.id].filter(Boolean).join(" · ");
+    var specs = [p.marca||"", "SKU "+(p.sku||p.id)].filter(Boolean).join(" · ");
     return '<article class="card"><div class="art" data-detail="'+esc(p.id)+'">' + badge + img +
       '</div><div class="body"><h3 data-detail="'+esc(p.id)+'">'+esc(p.nombre)+'</h3>' +
       '<div class="card-specs">'+esc(specs)+'</div>' +
@@ -491,6 +491,15 @@
     text += "\nTe mando mi comprobante.";
     document.getElementById("coWaConfirm").href = "https://wa.me/525572041452?text=" + encodeURIComponent(text);
   }
+  function packageDims(){
+    var w = 0, l = 0, wd = 0, h = 0, anyW = false, anyD = false;
+    Object.keys(cart).forEach(function(k){
+      var p = productsById[k], q = cart[k];
+      if(p.peso){ w += p.peso * q; anyW = true; }
+      if(p.alto && p.ancho && p.profundidad){ l = Math.max(l, p.profundidad); wd = Math.max(wd, p.ancho); h = Math.max(h, p.alto); anyD = true; }
+    });
+    return { weightKg: anyW ? +w.toFixed(2) : 5, lengthCm: anyD ? l : 40, widthCm: anyD ? wd : 30, heightCm: anyD ? h : 30 };
+  }
   function quoteShipping(){
     if(!coOrder) return;
     var destCp = coVal("coCp");
@@ -507,10 +516,11 @@
     var carrier = coOrder.ship === "Tres Guerras" ? "tresguerras" : coOrder.ship === "Paquetexpress" ? "paquetexpress" : "estafeta";
     coShipping = { state: "calc", cost: 0, label: "Envío (" + coOrder.ship + ")" };
     applyShipping();
+    var dims = packageDims();
     fetch(SUPABASE_URL + "/functions/v1/quote-shipping", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ carrier: carrier, originCp: ORIGIN_CP, destCp: destCp, weightKg: 5, lengthCm: 40, widthCm: 30, heightCm: 30, pieces: cartCount() })
+      body: JSON.stringify({ carrier: carrier, originCp: ORIGIN_CP, destCp: destCp, weightKg: dims.weightKg, lengthCm: dims.lengthCm, widthCm: dims.widthCm, heightCm: dims.heightCm, pieces: cartCount() })
     }).then(function(r){ return r.json(); }).then(function(d){
       if(d.cost) coShipping = { state: "ok", cost: Number(d.cost), label: "Envío (" + coOrder.ship + ")" };
       else coShipping = { state: "na", cost: 0, label: "Envío (" + coOrder.ship + ")" };
@@ -669,7 +679,7 @@
         '<div class="m-gallery">' + thumb + '<div class="m-main">' + img + '</div></div>' +
         '<div class="m-info">' +
           '<h3>'+esc(p.nombre)+'</h3>' +
-          '<div class="card-specs">SKU '+esc(p.id)+' · '+esc(p.marca||"Electrum")+'</div>' +
+          '<div class="card-specs">SKU '+esc(p.sku||p.id)+' · '+esc(p.marca||"Electrum")+'</div>' +
           '<div class="price">'+money(p.price)+' <small>MXN</small></div>' +
           '<div class="m-iva">Precio con IVA'+(p.unidad ? ' · Precio '+esc(p.unidad) : '')+'</div>' +
           '<h4 class="m-spec-title">Especificaciones Técnicas</h4>' +

@@ -19,7 +19,11 @@
       "moneda": "MXN",
       "marca": "JWJ",
       "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jlep-3w1-768x768-e778ed48cb3f9dc0d517729178507720-480-0.webp",
-      "novedad": true
+      "novedad": true,
+      "peso": 0.25,
+      "alto": 10.0,
+      "ancho": 10.0,
+      "profundidad": 10.0
     },
     {
       "id": "iluminacion-02",
@@ -28,7 +32,11 @@
       "moneda": "MXN",
       "marca": "JWJ",
       "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jlle-12-1-01b3ca1a921162279117729173970206-480-0.webp",
-      "novedad": true
+      "novedad": true,
+      "peso": 0.25,
+      "alto": 12.0,
+      "ancho": 10.0,
+      "profundidad": 10.0
     },
     {
       "id": "iluminacion-03",
@@ -36,7 +44,11 @@
       "precio": 146.07,
       "moneda": "MXN",
       "marca": "JWJ",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jpaa-0301-f7c8ab11733e7840d917729151077739-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jpaa-0301-f7c8ab11733e7840d917729151077739-480-0.webp",
+      "peso": 0.25,
+      "alto": 8.5,
+      "ancho": 8.5,
+      "profundidad": 4.5
     },
     {
       "id": "iluminacion-04",
@@ -45,7 +57,11 @@
       "moneda": "MXN",
       "marca": "JWJ",
       "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jlsr-240416da6afb9c02ba17729126181272-480-0.webp",
-      "destacado": true
+      "destacado": true,
+      "peso": 0.25,
+      "alto": 3.5,
+      "ancho": 17.0,
+      "profundidad": 17.0
     },
     {
       "id": "iluminacion-05",
@@ -53,7 +69,11 @@
       "precio": 161.51,
       "moneda": "MXN",
       "marca": "JWJ",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jlsr-3567e177a24be4cc3417729125504309-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jlsr-3567e177a24be4cc3417729125504309-480-0.webp",
+      "peso": 0.25,
+      "alto": 3.5,
+      "ancho": 17.0,
+      "profundidad": 17.0
     },
     {
       "id": "iluminacion-06",
@@ -62,7 +82,11 @@
       "moneda": "MXN",
       "marca": "JWJ",
       "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jlb-18-3-481a0567389d030d1217729077800454-480-0.webp",
-      "destacado": true
+      "destacado": true,
+      "peso": 0.25,
+      "alto": 4.0,
+      "ancho": 14.0,
+      "profundidad": 14.0
     },
     {
       "id": "iluminacion-07",
@@ -70,7 +94,11 @@
       "precio": 90.0,
       "moneda": "MXN",
       "marca": "JWJ",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jlb-18-3-38e01319c155f79c1017729074896890-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jlb-18-3-38e01319c155f79c1017729074896890-480-0.webp",
+      "peso": 0.25,
+      "alto": 4.0,
+      "ancho": 9.0,
+      "profundidad": 9.0
     },
     {
       "id": "iluminacion-08",
@@ -78,7 +106,11 @@
       "precio": 123.52,
       "moneda": "MXN",
       "marca": "JWJ",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jlpr-67ac9daa41470c18e317729066040585-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jlpr-67ac9daa41470c18e317729066040585-480-0.webp",
+      "peso": 0.25,
+      "alto": 12.0,
+      "ancho": 12.0,
+      "profundidad": 2.5
     },
     {
       "id": "iluminacion-09",
@@ -86,7 +118,11 @@
       "precio": 92.63,
       "moneda": "MXN",
       "marca": "JWJ",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jlpr-300ce17dd7890ea45e17729063835938-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jlpr-300ce17dd7890ea45e17729063835938-480-0.webp",
+      "peso": 0.25,
+      "alto": 12.0,
+      "ancho": 12.0,
+      "profundidad": 2.5
     },
     {
       "id": "iluminacion-10",
@@ -94,7 +130,11 @@
       "precio": 274.33,
       "moneda": "MXN",
       "marca": "JWJ",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jlt-48-07a3e370593be69f9917729046037447-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jlt-48-07a3e370593be69f9917729046037447-480-0.webp",
+      "peso": 0.45,
+      "alto": 19.5,
+      "ancho": 13.8,
+      "profundidad": 13.8
     },
     {
       "id": "iluminacion-11",
@@ -102,7 +142,11 @@
       "precio": 186.44,
       "moneda": "MXN",
       "marca": "JWJ",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jlt-48-b81eb90eef018716cf17729037365820-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jlt-48-b81eb90eef018716cf17729037365820-480-0.webp",
+      "peso": 0.32,
+      "alto": 17.5,
+      "ancho": 11.7,
+      "profundidad": 11.4
     },
     {
       "id": "iluminacion-12",
@@ -110,7 +154,12 @@
       "precio": 629.28,
       "moneda": "MXN",
       "marca": "TECNOLITE",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/60ys390mvb-pt02-1ca3c67ceb19772a3317726716294825-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/60ys390mvb-pt02-1ca3c67ceb19772a3317726716294825-480-0.webp",
+      "peso": 0.5,
+      "alto": 22.5,
+      "ancho": 9.3,
+      "profundidad": 9.3,
+      "sku": "60YS390MVN"
     }
   ]
 }

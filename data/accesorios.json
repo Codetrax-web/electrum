@@ -22,7 +22,12 @@
       "precio": 45.9,
       "moneda": "MXN",
       "marca": "NITTO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cinta-nitto-negro-8095bf2f9ed70b3d8517134696667567-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cinta-nitto-negro-8095bf2f9ed70b3d8517134696667567-480-0.webp",
+      "peso": 0.1,
+      "alto": 10.0,
+      "ancho": 10.0,
+      "profundidad": 2.0,
+      "sku": "CINTN1918"
     },
     {
       "id": "accesorios-02",
@@ -30,7 +35,12 @@
       "precio": 2333.51,
       "moneda": "MXN",
       "marca": "FLUKE",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/fluke-lvd2-89d93c254f2790c67e17828388712450-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/fluke-lvd2-89d93c254f2790c67e17828388712450-480-0.webp",
+      "peso": 0.46,
+      "alto": 18.3,
+      "ancho": 9.1,
+      "profundidad": 4.95,
+      "sku": "LVD2"
     },
     {
       "id": "accesorios-03",
@@ -38,7 +48,12 @@
       "precio": 11254.98,
       "moneda": "MXN",
       "marca": "FLUKE",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/17b-plus_fluke-58eef9bbd9c673212f17828344734853-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/17b-plus_fluke-58eef9bbd9c673212f17828344734853-480-0.webp",
+      "peso": 0.46,
+      "alto": 18.3,
+      "ancho": 9.1,
+      "profundidad": 4.95,
+      "sku": "17BPLUS"
     },
     {
       "id": "accesorios-04",
@@ -46,7 +61,12 @@
       "precio": 11254.98,
       "moneda": "MXN",
       "marca": "FLUKE",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/fluke-117-7469af6d772efed69717827789819689-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/fluke-117-7469af6d772efed69717827789819689-480-0.webp",
+      "peso": 0.55,
+      "alto": 16.7,
+      "ancho": 8.4,
+      "profundidad": 4.6,
+      "sku": "117"
     },
     {
       "id": "accesorios-05",
@@ -54,7 +74,12 @@
       "precio": 5697.42,
       "moneda": "MXN",
       "marca": "FLUKE",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/fluke-107_i-a8353c4f467abf4fd317827770351354-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/fluke-107_i-a8353c4f467abf4fd317827770351354-480-0.webp",
+      "peso": 0.2,
+      "alto": 14.2,
+      "ancho": 6.9,
+      "profundidad": 2.8,
+      "sku": "107"
     },
     {
       "id": "accesorios-06",
@@ -62,7 +87,12 @@
       "precio": 126.68,
       "moneda": "MXN",
       "marca": "TL APPS",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/sm-16f-s_tl-apps-1e9dc00cf3ff4cfb5617827589894029-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/sm-16f-s_tl-apps-1e9dc00cf3ff4cfb5617827589894029-480-0.webp",
+      "peso": 0.05,
+      "alto": 8.02,
+      "ancho": 6.82,
+      "profundidad": 5.55,
+      "sku": "SM16FS"
     },
     {
       "id": "accesorios-07",
@@ -86,7 +116,12 @@
       "precio": 318.08,
       "moneda": "MXN",
       "marca": "TECNOLITE",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/sm03wvcdbtcw-pt02-75f8f25a298222b84317827546625526-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/sm03wvcdbtcw-pt02-75f8f25a298222b84317827546625526-480-0.webp",
+      "peso": 0.05,
+      "alto": 6.1,
+      "ancho": 5.9,
+      "profundidad": 5.9,
+      "sku": "SM03WVCDBTCW"
     },
     {
       "id": "accesorios-10",
@@ -94,7 +129,12 @@
       "precio": 29.9,
       "moneda": "MXN",
       "marca": "TORK",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/mensula-para-fotocelda-349fe0a3dd2d8c7e7c17821747086999-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/mensula-para-fotocelda-349fe0a3dd2d8c7e7c17821747086999-480-0.webp",
+      "peso": 0.03,
+      "alto": 7.6,
+      "ancho": 5.0,
+      "profundidad": 5.0,
+      "sku": "9900"
     },
     {
       "id": "accesorios-11",
@@ -102,7 +142,12 @@
       "precio": 54.9,
       "moneda": "MXN",
       "marca": "TORK",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/2224-1-dec1c2f297a358a78917821737396929-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/2224-1-dec1c2f297a358a78917821737396929-480-0.webp",
+      "peso": 0.03,
+      "alto": 7.6,
+      "ancho": 5.0,
+      "profundidad": 5.0,
+      "sku": "20241"
     },
     {
       "id": "accesorios-12",
@@ -110,7 +155,12 @@
       "precio": 116.9,
       "moneda": "MXN",
       "marca": "TORK",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/2024_tork-e15e500b76967c969217821726383232-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/2024_tork-e15e500b76967c969217821726383232-480-0.webp",
+      "peso": 0.03,
+      "alto": 7.6,
+      "ancho": 5.0,
+      "profundidad": 5.0,
+      "sku": "2024"
     },
     {
       "id": "accesorios-13",
@@ -119,7 +169,12 @@
       "moneda": "MXN",
       "marca": "TEMFLEX",
       "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/1600-negro-ad8670e8de67b32a1717697963336497-480-0.webp",
-      "destacado": true
+      "destacado": true,
+      "peso": 0.1,
+      "alto": 6.5,
+      "ancho": 6.5,
+      "profundidad": 2.0,
+      "sku": "CNTEMF1600"
     }
   ]
 }

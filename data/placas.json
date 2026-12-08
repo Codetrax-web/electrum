@@ -19,7 +19,8 @@
       "precio": 176.48,
       "moneda": "MXN",
       "marca": "LIVING LIGHT",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/interruptor-sencillo-negro-l4001n_ii-8ffc37887b6b74a9a517612335886475-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/interruptor-sencillo-negro-l4001n_ii-8ffc37887b6b74a9a517612335886475-480-0.webp",
+      "sku": "L4001N"
     },
     {
       "id": "placas-02",
@@ -27,7 +28,12 @@
       "precio": 291.89,
       "moneda": "MXN",
       "marca": "HUBBELL",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/hbl4720c_2-3a92d55512eee5748d17817508406951-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/hbl4720c_2-3a92d55512eee5748d17817508406951-480-0.webp",
+      "peso": 0.7,
+      "alto": 5.0,
+      "ancho": 3.9,
+      "profundidad": 3.9,
+      "sku": "HBL4720C"
     },
     {
       "id": "placas-03",
@@ -35,7 +41,12 @@
       "precio": 490.63,
       "moneda": "MXN",
       "marca": "HUBBELL",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/hbl2320_5-395677f54ee1b1d9b617817486510120-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/hbl2320_5-395677f54ee1b1d9b617817486510120-480-0.webp",
+      "peso": 0.11,
+      "alto": 8.3,
+      "ancho": 4.3,
+      "profundidad": 3.1,
+      "sku": "HBL2320"
     },
     {
       "id": "placas-04",
@@ -43,7 +54,12 @@
       "precio": 736.6,
       "moneda": "MXN",
       "marca": "HUBBELL",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/hbl2323_6-2b4dfcee998a194bcb17817481616340-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/hbl2323_6-2b4dfcee998a194bcb17817481616340-480-0.webp",
+      "peso": 0.14,
+      "alto": 9.8,
+      "ancho": 5.74,
+      "profundidad": 5.74,
+      "sku": "HBL2323"
     },
     {
       "id": "placas-05",
@@ -51,7 +67,12 @@
       "precio": 321.24,
       "moneda": "MXN",
       "marca": "HUBBELL",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/hbl4570c_7-750ea926097e1caefb17817470639899-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/hbl4570c_7-750ea926097e1caefb17817470639899-480-0.webp",
+      "peso": 0.07,
+      "alto": 5.0,
+      "ancho": 3.89,
+      "profundidad": 3.89,
+      "sku": "HBL4570C"
     },
     {
       "id": "placas-06",
@@ -59,7 +80,8 @@
       "precio": 1695.84,
       "moneda": "MXN",
       "marca": "ZENIT",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2473-ox-bb0d1ef0000d75a4c417703391670014-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2473-ox-bb0d1ef0000d75a4c417703391670014-480-0.webp",
+      "sku": "N2473OX"
     },
     {
       "id": "placas-07",
@@ -67,7 +89,8 @@
       "precio": 1117.6,
       "moneda": "MXN",
       "marca": "ZENIT",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2473-cb-1-4c61720e00e077e8b017703390763983-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2473-cb-1-4c61720e00e077e8b017703390763983-480-0.webp",
+      "sku": "N2473CB"
     },
     {
       "id": "placas-08",
@@ -75,7 +98,8 @@
       "precio": 1469.56,
       "moneda": "MXN",
       "marca": "ZENIT",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2473-pz-1-6f024968637f58a39017703388983767-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2473-pz-1-6f024968637f58a39017703388983767-480-0.webp",
+      "sku": "N2473PZ"
     },
     {
       "id": "placas-09",
@@ -83,7 +107,8 @@
       "precio": 1028.32,
       "moneda": "MXN",
       "marca": "ZENIT",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2330-an-an-1-d9cdafaa8be67ab98717703352392278-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2330-an-an-1-d9cdafaa8be67ab98717703352392278-480-0.webp",
+      "sku": "2330AN-AN"
     },
     {
       "id": "placas-10",
@@ -91,7 +116,8 @@
       "precio": 582.56,
       "moneda": "MXN",
       "marca": "ZENIT",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2329-an-an-1-a596a8b4588180c42f17703348717244-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2329-an-an-1-a596a8b4588180c42f17703348717244-480-0.webp",
+      "sku": "2329AN-AN"
     },
     {
       "id": "placas-11",
@@ -100,7 +126,8 @@
       "moneda": "MXN",
       "marca": "ZENIT",
       "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2100-an-66fd93637ce6f3052217703344625279-480-0.webp",
-      "destacado": true
+      "destacado": true,
+      "sku": "2100AN"
     },
     {
       "id": "placas-12",
@@ -109,7 +136,8 @@
       "moneda": "MXN",
       "marca": "ZENIT",
       "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/n2101-an-14696385d8570de6e317703340464391-480-0.webp",
-      "destacado": true
+      "destacado": true,
+      "sku": "2102AN"
     }
   ]
 }

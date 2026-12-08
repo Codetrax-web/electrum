@@ -20,7 +20,12 @@
       "precio": 19600.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qo327m100_1-5e8a80287badd881c617483073059913-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qo327m100_1-5e8a80287badd881c617483073059913-480-0.webp",
+      "peso": 8.18,
+      "alto": 78.74,
+      "ancho": 36.83,
+      "profundidad": 10.67,
+      "sku": "QO327M100"
     },
     {
       "id": "centros-carga-02",
@@ -28,7 +33,12 @@
       "precio": 14282.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qo330l200grb_1-882306389295550a8a17483055343100-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qo330l200grb_1-882306389295550a8a17483055343100-480-0.webp",
+      "peso": 14.74,
+      "alto": 80.52,
+      "ancho": 39.37,
+      "profundidad": 12.7,
+      "sku": "QO330L200GRB"
     },
     {
       "id": "centros-carga-03",
@@ -36,7 +46,12 @@
       "precio": 9556.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qo320l125grb_1-f32dcd8f9e81f4254717483052454076-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qo320l125grb_1-f32dcd8f9e81f4254717483052454076-480-0.webp",
+      "peso": 11.23,
+      "alto": 60.96,
+      "ancho": 39.37,
+      "profundidad": 12.7,
+      "sku": "QO320L125GRB"
     },
     {
       "id": "centros-carga-04",
@@ -44,7 +59,12 @@
       "precio": 7354.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qo312l125grb_1-7144bd412912c992c017483050797954-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qo312l125grb_1-7144bd412912c992c017483050797954-480-0.webp",
+      "peso": 9.93,
+      "alto": 52.58,
+      "ancho": 39.37,
+      "profundidad": 12.7,
+      "sku": "QO312L125GRB"
     },
     {
       "id": "centros-carga-05",
@@ -52,7 +72,12 @@
       "precio": 1607.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qoc16of-b5eba43f7bfeb63e8517482277842623-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qoc16of-b5eba43f7bfeb63e8517482277842623-480-0.webp",
+      "peso": 6.08,
+      "alto": 78.89,
+      "ancho": 39.22,
+      "profundidad": 1.78,
+      "sku": "QOC30UF"
     },
     {
       "id": "centros-carga-06",
@@ -60,7 +85,12 @@
       "precio": 12362.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qo330l200g_1-596cbfdb564b75bd1117482283531281-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qo330l200g_1-596cbfdb564b75bd1117482283531281-480-0.webp",
+      "peso": 7.92,
+      "alto": 78.74,
+      "ancho": 37.08,
+      "profundidad": 10.67,
+      "sku": "QO330L200G"
     },
     {
       "id": "centros-carga-07",
@@ -68,7 +98,12 @@
       "precio": 1173.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qoc16of-05ade6519be2320edd17482278633272-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qoc16of-05ade6519be2320edd17482278633272-480-0.webp",
+      "peso": 3.56,
+      "alto": 57.4,
+      "ancho": 40.39,
+      "profundidad": 4.32,
+      "sku": "QOC24US"
     },
     {
       "id": "centros-carga-08",
@@ -76,7 +111,12 @@
       "precio": 8273.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qo320l125g_1-ddebf776e560ce84f217482281699125-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qo320l125g_1-ddebf776e560ce84f217482281699125-480-0.webp",
+      "peso": 5.87,
+      "alto": 55.88,
+      "ancho": 36.83,
+      "profundidad": 10.92,
+      "sku": "QO320L125G"
     },
     {
       "id": "centros-carga-09",
@@ -84,7 +124,12 @@
       "precio": 1021.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qoc16of-204f11076f714d566017482266855203-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qoc16of-204f11076f714d566017482266855203-480-0.webp",
+      "peso": 3.18,
+      "alto": 49.78,
+      "ancho": 39.88,
+      "profundidad": 3.81,
+      "sku": "QOC16UF"
     },
     {
       "id": "centros-carga-10",
@@ -92,7 +137,12 @@
       "precio": 5248.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qo312l125g-6f1c78fb7b0bf5e5fd17482269827887-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qo312l125g-6f1c78fb7b0bf5e5fd17482269827887-480-0.webp",
+      "peso": 5.01,
+      "alto": 50.55,
+      "ancho": 41.91,
+      "profundidad": 16.0,
+      "sku": "QO312L125G"
     },
     {
       "id": "centros-carga-11",
@@ -100,7 +150,8 @@
       "precio": 556.23,
       "moneda": "MXN",
       "marca": "BTICINO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/btn260-edc0b2224824ecd2e017418891364361-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/btn260-edc0b2224824ecd2e017418891364361-480-0.webp",
+      "sku": "BTN260"
     },
     {
       "id": "centros-carga-12",
@@ -108,7 +159,8 @@
       "precio": 556.23,
       "moneda": "MXN",
       "marca": "BTICINO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/btn250-4849aa0b80164598bf17418890831656-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/btn250-4849aa0b80164598bf17418890831656-480-0.webp",
+      "sku": "BTN250"
     }
   ]
 }
