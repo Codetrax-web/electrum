@@ -81,8 +81,7 @@
       '<div class="card-specs">'+esc(specs)+'</div>' +
       '<div class="card-tags"><span class="tag">'+esc(p.tension||"Baja Tensión")+'</span></div>' +
       '<div class="price">'+money(p.price)+' <small>MXN</small></div>' +
-      '<div class="card-actions"><button type="button" class="btn btn-cotizar" data-add="'+esc(p.id)+'">Cotizar</button>' +
-      '<button type="button" class="btn btn-ficha" data-ficha="Catalogos/'+esc(p.id)+'.pdf">↓ Ficha técnica</button></div></div></article>';
+      '</div></article>';
   }
   function renderGrid(el, list){
     el.innerHTML = list.map(function(p){ return cardHTML(p); }).join("");
@@ -418,7 +417,7 @@
     document.getElementById("cartBar").classList.toggle("on", n>0);
     document.body.classList.toggle("cart-on", n>0);
     var box = document.getElementById("cartItems");
-    if(!n){ box.innerHTML = '<p style="color:var(--muted);font-size:14px">Tu cotización está vacía. Agrega productos con el botón “Cotizar” o “Agregar al carrito”.</p>'; }
+    if(!n){ box.innerHTML = '<p style="color:var(--muted);font-size:14px">Tu carrito está vacío. Abre un producto y agrégalo con el botón “Agregar al carrito”.</p>'; }
     else{
       box.innerHTML = Object.keys(cart).map(function(k){
         var p = productsById[k];
