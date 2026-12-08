@@ -478,22 +478,53 @@
     document.getElementById("checkoutModal").classList.add("on");
     document.body.style.overflow = "hidden";
   }
+  function coVal(id){ return document.getElementById(id).value.trim(); }
+  function coShip(){ var s = document.querySelector('input[name="coShip"]:checked'); return s ? s.value : ""; }
+  document.getElementById("coNoNum").addEventListener("change", function(){
+    var ext = document.getElementById("coExt");
+    ext.disabled = this.checked; if(this.checked) ext.value = "";
+  });
+  document.getElementById("coBill").addEventListener("change", function(){
+    document.getElementById("coBillFields").hidden = !this.checked;
+  });
+  document.getElementById("coSameBill").addEventListener("change", function(){
+    document.getElementById("coBillAddr").hidden = this.checked;
+  });
   document.getElementById("coToPay").addEventListener("click", function(){
-    var name = document.getElementById("coName").value.trim();
-    var email = document.getElementById("coEmail").value.trim();
-    var cp = document.getElementById("coCp").value.trim();
     var err = document.getElementById("coError");
     var msg = "";
-    if(!name) msg = "Escribe tu nombre.";
-    else if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) msg = "Escribe un correo válido.";
-    else if(!/^\d{5}$/.test(cp)) msg = "Escribe tu código postal (5 dígitos).";
+    var phone = coVal("coPhone").replace(/[^0-9]/g, "");
+    var bill = document.getElementById("coBill").checked;
+    var sameBill = document.getElementById("coSameBill").checked;
+    if(!coVal("coName")) msg = "Escribe tu nombre.";
+    else if(!coVal("coLastName")) msg = "Escribe tus apellidos.";
+    else if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(coVal("coEmail"))) msg = "Escribe un correo válido.";
+    else if(phone.length !== 10) msg = "Escribe tu teléfono (10 dígitos).";
+    else if(!coVal("coStreet")) msg = "Escribe tu calle.";
+    else if(!document.getElementById("coNoNum").checked && !coVal("coExt")) msg = "Escribe tu número exterior o marca Sin número.";
+    else if(!/^\d{5}$/.test(coVal("coCp"))) msg = "Escribe tu código postal (5 dígitos).";
+    else if(!coShip()) msg = "Elige la paquetería.";
+    else if(bill && !/^[A-ZÑ&]{3,4}\d{6}[A-Z0-9]{3}$/i.test(coVal("coRfc"))) msg = "Escribe un RFC válido.";
+    else if(bill && !coVal("coRazon")) msg = "Escribe la razón social.";
+    else if(bill && !sameBill && !coVal("coBillStreet")) msg = "Escribe la calle de facturación.";
+    else if(bill && !sameBill && !coVal("coBillExt")) msg = "Escribe el número exterior de facturación.";
+    else if(bill && !sameBill && !/^\d{5}$/.test(coVal("coBillCp"))) msg = "Escribe el código postal de facturación (5 dígitos).";
     if(msg){ err.textContent = msg; err.hidden = false; return; }
     var t = cartTotal();
     document.getElementById("coPayTotal").textContent = money(t) + " MXN";
     document.getElementById("coMpTotal").textContent = money(t) + " MXN";
     document.getElementById("coPaypal").href = PAYPAL_ME + "/" + t.toFixed(2) + "/MXN";
+    var addr = coVal("coStreet") + " " + (document.getElementById("coNoNum").checked ? "s/n" : coVal("coExt"));
+    if(coVal("coInt")) addr += ", int. " + coVal("coInt");
+    addr += ", C.P. " + coVal("coCp");
+    if(coVal("coRef")) addr += ". Ref: " + coVal("coRef");
     var lines = Object.keys(cart).map(function(k){ return "• " + productsById[k].nombre + " x" + cart[k] + " — " + money(productsById[k].price*cart[k]); });
-    var text = "Hola, acabo de pagar mi pedido en Electrum CDMX:\n" + lines.join("\n") + "\nTotal: " + money(t) + " MXN\nNombre: " + name + "\nCorreo: " + email + "\nC.P.: " + cp + "\nTe mando mi comprobante.";
+    var text = "Hola, acabo de pagar mi pedido en Electrum CDMX:\n" + lines.join("\n") + "\nTotal: " + money(t) + " MXN\nDestinatario: " + coVal("coName") + " " + coVal("coLastName") + "\nCorreo: " + coVal("coEmail") + "\nTeléfono: " + phone + "\nDirección: " + addr + "\nPaquetería: " + coShip();
+    if(bill){
+      text += "\nFacturación: " + coVal("coRfc").toUpperCase() + " — " + coVal("coRazon") + " — " + document.getElementById("coRegimen").selectedOptions[0].text + " — " + document.getElementById("coUso").selectedOptions[0].text;
+      if(!sameBill) text += "\nDirección de facturación: " + coVal("coBillStreet") + " " + coVal("coBillExt") + ", C.P. " + coVal("coBillCp");
+    }
+    text += "\nTe mando mi comprobante.";
     document.getElementById("coWaConfirm").href = "https://wa.me/525572041452?text=" + encodeURIComponent(text);
     document.getElementById("coMpNote").hidden = !!SUPABASE_URL;
     showCoStep(3);
@@ -512,7 +543,7 @@
     fetch(SUPABASE_URL + "/functions/v1/create-mp-preference", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ items: mpCartItems(), payer: { name: document.getElementById("coName").value.trim(), email: document.getElementById("coEmail").value.trim() } })
+      body: JSON.stringify({ items: mpCartItems(), payer: { name: (document.getElementById("coName").value.trim() + " " + document.getElementById("coLastName").value.trim()).trim(), email: document.getElementById("coEmail").value.trim() } })
     }).then(function(r){ return r.json(); }).then(function(d){
       if(d.init_point) window.open(d.init_point, "_blank");
       else window.open(MP_LINK, "_blank");
