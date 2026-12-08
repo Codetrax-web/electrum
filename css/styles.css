@@ -430,7 +430,6 @@
   .co-continue{width:100%;min-height:48px;border-radius:12px;font-size:15px;letter-spacing:.04em}
   .co-text{font-size:14px;line-height:1.6;margin:0 0 14px}
   .co-pay{display:grid;gap:10px;margin-bottom:14px}
-  .co-pay-pp{border-color:#ffc439;background:#ffc439;color:#111;font-weight:700}
   .btn-mp{background:#009EE3;color:#fff;border-color:#009EE3}
   .btn-mp:hover{background:#0088c2}
   .co-note{font-size:13.5px;color:var(--muted);line-height:1.55;margin:0 0 10px}
