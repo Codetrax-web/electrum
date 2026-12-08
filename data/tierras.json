@@ -167,6 +167,624 @@
       "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tgbusg10-f7432ae83e40b2554f17695239424371-480-0.webp",
       "destacado": true,
       "sku": "TGBUSG10"
+    },
+    {
+      "id": "tierras-14",
+      "nombre": "CARGA P/SOLDADURA EXOTÉRMICA #115 , CADWELD",
+      "precio": 575.12,
+      "moneda": "MXN",
+      "marca": "CADWELD",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/carga115-10f7aacf54d187fe3117134915419843-480-0.webp",
+      "peso": 0.3,
+      "alto": 8.0,
+      "ancho": 4.5,
+      "profundidad": 4.5,
+      "sku": "C115"
+    },
+    {
+      "id": "tierras-15",
+      "nombre": "CARGA P/SOLDADURA EXOTÉRMICA #150 , CADWELD",
+      "precio": 777.93,
+      "moneda": "MXN",
+      "marca": "CADWELD",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/carga115-e168fe499448b0e84617247831794975-480-0.webp",
+      "peso": 0.3,
+      "alto": 8.0,
+      "ancho": 4.5,
+      "profundidad": 4.5,
+      "sku": "C150"
+    },
+    {
+      "id": "tierras-16",
+      "nombre": "CARGA P/SOLDADURA EXOTÉRMICA #200 , CADWELD",
+      "precio": 886.89,
+      "moneda": "MXN",
+      "marca": "CADWELD",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/carga200-7acbc433767fd1129e17134916174950-480-0.webp",
+      "peso": 0.3,
+      "alto": 8.0,
+      "ancho": 4.5,
+      "profundidad": 4.5,
+      "sku": "C200"
+    },
+    {
+      "id": "tierras-17",
+      "nombre": "CARGA P/SOLDADURA EXOTÉRMICA #90 , CADWELD",
+      "precio": 460.42,
+      "moneda": "MXN",
+      "marca": "CADWELD",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/carga90-6a3a7bf11da733efdb17134913919749-480-0.webp",
+      "peso": 0.3,
+      "alto": 8.0,
+      "ancho": 4.5,
+      "profundidad": 4.5,
+      "sku": "C90"
+    },
+    {
+      "id": "tierras-18",
+      "nombre": "CONECTOR A 90° A VARILLA 5/8\" A 3/4\" O TUBO 3/8\", CABLE CAL 4 - 2/0 GAR6426 BURNDY",
+      "precio": 574.3,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/260820-gar6426_3-8f93a5e169f85a3f5a17755995498264-480-0.webp",
+      "peso": 0.23,
+      "alto": 6.35,
+      "ancho": 3.96,
+      "profundidad": 5.23,
+      "sku": "GAR6426"
+    },
+    {
+      "id": "tierras-19",
+      "nombre": "CONECTOR A 90° A VARILLA 5/8\" A 3/4\" O TUBO 3/8\", CAL 2/0 - 250 Kcm, GAR6429 BURNDY",
+      "precio": 684.35,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/gar6426-402c23103f184fc6fc17248656087017-480-0.webp",
+      "peso": 0.32,
+      "alto": 7.3,
+      "ancho": 4.6,
+      "profundidad": 5.2,
+      "sku": "GAR6429"
+    },
+    {
+      "id": "tierras-20",
+      "nombre": "CONECTOR CABLE A VARILLA CAL 10 - 1/0, GRC58 BURNDY",
+      "precio": 146.02,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/grc58_2-24bef16a0cbc6f7f7b17755903131306-480-0.webp",
+      "peso": 0.1,
+      "alto": 3.55,
+      "ancho": 2.43,
+      "profundidad": 2.0,
+      "sku": "GRC58"
+    },
+    {
+      "id": "tierras-21",
+      "nombre": "CONECTOR COBRE CAL 14 - 2/0, KS26 BURNDY",
+      "precio": 273.26,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/101328-ks26_2-cb691693ecd5ee85f817755915198679-480-0.webp",
+      "peso": 0.12,
+      "alto": 4.4,
+      "ancho": 2.7,
+      "profundidad": 2.7,
+      "sku": "KS26"
+    },
+    {
+      "id": "tierras-22",
+      "nombre": "CONECTOR COBRE CAL 4 - 1/0, KS25 BURNDY",
+      "precio": 209.81,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/101310-ks25_2-84efa8756ee71bc01d17755913560304-480-0.webp",
+      "peso": 0.09,
+      "alto": 3.9,
+      "ancho": 2.4,
+      "profundidad": 2.4,
+      "sku": "KS25"
+    },
+    {
+      "id": "tierras-23",
+      "nombre": "CONECTOR COBRE CAL 6 - 2, KS22 BURNDY",
+      "precio": 139.73,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/101250-bur-ks22_2-270e291609efe671d117755881424624-480-0.webp",
+      "peso": 0.02,
+      "alto": 2.7,
+      "ancho": 1.7,
+      "profundidad": 1.7,
+      "sku": "KS22"
+    },
+    {
+      "id": "tierras-24",
+      "nombre": "CONECTOR COBRE CAL 6 - 2, KS23 BURNDY",
+      "precio": 147.0,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ks23_6-f9e9ad1e8f061255f117755865595950-480-0.webp",
+      "peso": 0.05,
+      "alto": 3.0,
+      "ancho": 1.9,
+      "profundidad": 1.9,
+      "sku": "KS23"
+    },
+    {
+      "id": "tierras-25",
+      "nombre": "CONECTOR COBRE CAL 8 - 4, KS20 BURNDY",
+      "precio": 111.29,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ks20-65abbcb4d21b38921417134946829978-480-0.webp",
+      "peso": 0.02,
+      "alto": 2.2,
+      "ancho": 1.4,
+      "profundidad": 1.4,
+      "sku": "KS20"
+    },
+    {
+      "id": "tierras-26",
+      "nombre": "CONECTOR DE TRENZA FLEXIBLE PARA COMPENSAR LA DESALINEACIÓN 225 A LONGITUD 12\" BD12 BURNDY",
+      "precio": 693.73,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/bd18-c3f75534774ebea73517368100636135-480-0.webp",
+      "peso": 0.02,
+      "alto": 30.5,
+      "ancho": 3.8,
+      "profundidad": 2.5,
+      "sku": "BD12"
+    },
+    {
+      "id": "tierras-27",
+      "nombre": "CONECTOR DE TRENZA FLEXIBLE PARA COMPENSAR LA DESALINEACIÓN 225 A LONGITUD 18\" BD18 BURNDY",
+      "precio": 706.37,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/bd18-04a29eb3fd9a01e01117368101476372-1024-1024.jpg",
+      "peso": 0.03,
+      "alto": 4.57,
+      "ancho": 3.8,
+      "profundidad": 2.8,
+      "sku": "BD18"
+    },
+    {
+      "id": "tierras-28",
+      "nombre": "CONECTOR DERIVADOR ESTRIBO 3/0 - 500 AWG, 3/0 - 477 ACSR, YCB361RX, BURNDY",
+      "precio": 974.45,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/conector-estribo-ycb28rx-f4b2c9ebed506fb7c517248782819354-480-0.webp",
+      "sku": "YCB361RX"
+    },
+    {
+      "id": "tierras-29",
+      "nombre": "CONECTOR DERIVADOR ESTRIBO 4 - 266 AWG, 4 - 4/0 ACSR, YCB28RX, BURNDY",
+      "precio": 583.04,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/conector-estribo-ycb28rx-64599e9c6cedc4b41417248781908298-480-0.webp",
+      "sku": "YCB28RX"
+    },
+    {
+      "id": "tierras-30",
+      "nombre": "EMPALME CU DE CAÑÓN CORTO CAL 1/0 AWG, YS25L, BURNDY",
+      "precio": 142.26,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ys25l-fefda79755a875782a17248894628548-480-0.webp",
+      "sku": "YS25L"
+    },
+    {
+      "id": "tierras-31",
+      "nombre": "EMPALME CU DE CAÑÓN CORTO CAL 2 AWG, YS2CL, BURNDY",
+      "precio": 130.64,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ys2cl_4-485df5372d60699d0d17755873361437-480-0.webp",
+      "sku": "YS2CL"
+    },
+    {
+      "id": "tierras-32",
+      "nombre": "EMPALME CU DE CAÑÓN CORTO CAL 2/0 AWG, YS26L, BURNDY",
+      "precio": 166.21,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ys6cl-66df77abeedbbe550817248900299577-480-0.webp",
+      "sku": "YS26L"
+    },
+    {
+      "id": "tierras-33",
+      "nombre": "EMPALME CU DE CAÑÓN CORTO CAL 3/0 AWG, YS27L, BURNDY",
+      "precio": 183.27,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ys6cl-99ecebbba8085e98eb17248901133147-480-0.webp",
+      "sku": "YS27L"
+    },
+    {
+      "id": "tierras-34",
+      "nombre": "EMPALME CU DE CAÑÓN CORTO CAL 4 AWG, YS4CL, BURNDY",
+      "precio": 61.94,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ys4cl-cec7061161214c2ed417248892964874-480-0.webp",
+      "sku": "YS4CL"
+    },
+    {
+      "id": "tierras-35",
+      "nombre": "EMPALME CU DE CAÑÓN CORTO CAL 4/0 AWG, YS28L, BURNDY",
+      "precio": 227.95,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ys6cl-73db2b9bfb49427ac117248901783735-480-0.webp",
+      "sku": "YS28L"
+    },
+    {
+      "id": "tierras-36",
+      "nombre": "EMPALME CU DE CAÑÓN CORTO CAL 6 AWG, YS6CL, BURNDY",
+      "precio": 66.22,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ys6cl-f4007dd5ce6ddccf2b17248888900215-480-0.webp",
+      "sku": "YS6CL"
+    },
+    {
+      "id": "tierras-37",
+      "nombre": "EMPALME CU DE CAÑÓN LARGO CAL 1/0 AWG, YS25, BURNDY",
+      "precio": 166.51,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/02005790-y525_2-6aa9a5c02af85a8e6117755894126084-480-0.webp",
+      "sku": "YS25"
+    },
+    {
+      "id": "tierras-38",
+      "nombre": "EMPALME CU DE CAÑÓN LARGO CAL 2 AWG, YS2C, BURNDY",
+      "precio": 151.33,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ys29-296c9d211e7307921d17248877591331-480-0.webp",
+      "sku": "YS2C"
+    },
+    {
+      "id": "tierras-39",
+      "nombre": "EMPALME CU DE CAÑÓN LARGO CAL 2/0 AWG, YS26, BURNDY",
+      "precio": 182.04,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/02005797-ys26_2-43d962c2b1d43eb8c617755889903134-480-0.webp",
+      "sku": "YS26"
+    },
+    {
+      "id": "tierras-40",
+      "nombre": "EMPALME CU DE CAÑÓN LARGO CAL 250 AWG, YS29, BURNDY",
+      "precio": 319.2,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/02005812-ys29_4-19b150391331119ea617755884650677-480-0.webp",
+      "sku": "YS29"
+    },
+    {
+      "id": "tierras-41",
+      "nombre": "EMPALME CU DE CAÑÓN LARGO CAL 3/0 AWG, YS27, BURNDY",
+      "precio": 244.27,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/02005808-ys27_2-fd1ee79bb3fee0303017755886568527-480-0.webp",
+      "sku": "YS27"
+    },
+    {
+      "id": "tierras-42",
+      "nombre": "EMPALME CU DE CAÑÓN LARGO CAL 4 AWG, YS4C, BURNDY",
+      "precio": 119.24,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ys29-9e0e86498dc5dd11d817248876918069-480-0.webp",
+      "sku": "YS4C"
+    },
+    {
+      "id": "tierras-43",
+      "nombre": "EMPALME CU DE CAÑÓN LARGO CAL 4/0 AWG, YS28, BURNDY",
+      "precio": 260.24,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/02005808-ys28_2-ba4065f097b144582517755888333632-480-0.webp",
+      "sku": "YS28"
+    },
+    {
+      "id": "tierras-44",
+      "nombre": "EMPALME CU DE CAÑÓN LARGO CAL 6 AWG, YS6C, BURNDY",
+      "precio": 63.97,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ys29-dbb31f27c3447248a817248876084603-480-0.webp",
+      "sku": "YS6C"
+    },
+    {
+      "id": "tierras-45",
+      "nombre": "INTENSIFICADOR DE TIERRA H2OHM (11 Kg BULTO), TOTAL GROUND",
+      "precio": 662.0,
+      "moneda": "MXN",
+      "marca": "TOTAL GROUND",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/h2ohm-total-ground-935e0f9e4d43113b4517367850900522-480-0.webp",
+      "peso": 1.14,
+      "sku": "H2OHM"
+    },
+    {
+      "id": "tierras-46",
+      "nombre": "ZAPATA TERMINAL CAL 1/0 - 2/0, 1 BARRENO, QA26-B BURNDY",
+      "precio": 632.5,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qa26b-54cfe77ee373297eb917134965389483-480-0.webp",
+      "peso": 0.11,
+      "alto": 4.7,
+      "ancho": 2.4,
+      "profundidad": 2.4,
+      "sku": "QA26-B"
+    },
+    {
+      "id": "tierras-47",
+      "nombre": "ZAPATA TERMINAL CAL 250 - 350, 1 BARRENO, QA31-B BURNDY",
+      "precio": 840.36,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qa31b-08a2128f1675084a6a17248644584111-480-0.webp",
+      "peso": 0.34,
+      "alto": 6.8,
+      "ancho": 3.5,
+      "profundidad": 3.5,
+      "sku": "QA31-B"
+    },
+    {
+      "id": "tierras-48",
+      "nombre": "ZAPATA TERMINAL CAL 3/0 - 4/0, 1 BARRENO, QA28-B BURNDY",
+      "precio": 559.23,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qa28b-8b80b121131f293cd517134970568386-480-0.webp",
+      "peso": 0.17,
+      "alto": 5.7,
+      "ancho": 2.7,
+      "profundidad": 2.7,
+      "sku": "QA28-B"
+    },
+    {
+      "id": "tierras-49",
+      "nombre": "ZAPATA TERMINAL Cu DE CAÑON LARGO 1B, P/TORNILLO 1/2\", CAL 1/0 AWG, YA25N, BURNDY",
+      "precio": 143.0,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/02004801-ya25n_4-6c583942616ed7185717755953058256-480-0.webp",
+      "sku": "YA25N"
+    },
+    {
+      "id": "tierras-50",
+      "nombre": "ZAPATA TERMINAL Cu DE CAÑON LARGO 1B, P/TORNILLO 1/2\", CAL 2/0 AWG, YA26N, BURNDY",
+      "precio": 192.19,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ya26n-9f790e2e248bfacb6917248833855061-480-0.webp",
+      "sku": "YA26N"
+    },
+    {
+      "id": "tierras-51",
+      "nombre": "ZAPATA TERMINAL Cu DE CAÑON LARGO 1B, P/TORNILLO 1/2\", CAL 3/0 AWG, YA27, BURNDY",
+      "precio": 164.43,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ya27-12d7b7fc37cb17290f17248835165181-480-0.webp",
+      "sku": "YA27"
+    },
+    {
+      "id": "tierras-52",
+      "nombre": "ZAPATA TERMINAL Cu DE CAÑON LARGO 1B, P/TORNILLO 1/2\", CAL 4/0 AWG, YA28, BURNDY",
+      "precio": 196.1,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/02004878-ya28_4-c9c4ae52e25e0bb18117755943549427-480-0.webp",
+      "sku": "YA28"
+    },
+    {
+      "id": "tierras-53",
+      "nombre": "ZAPATA TERMINAL Cu DE CAÑON LARGO 1B, P/TORNILLO 1/4\", CAL 4 AWG, YA4C, BURNDY",
+      "precio": 50.98,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/30008g33-ya4c_4-c7dcdff2a69c03aee117755937645472-480-0.webp",
+      "sku": "YA4C"
+    },
+    {
+      "id": "tierras-54",
+      "nombre": "ZAPATA TERMINAL Cu DE CAÑON LARGO 1B, P/TORNILLO 1/4\", CAL 6 AWG, YA6C, BURNDY",
+      "precio": 57.34,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ya6c-838ce29edb644d0b1217248779387357-480-0.webp",
+      "sku": "YA6C"
+    },
+    {
+      "id": "tierras-55",
+      "nombre": "ZAPATA TERMINAL Cu DE CAÑON LARGO 1B, P/TORNILLO 1/4\", CAL 8 AWG, YA8CTC14, BURNDY",
+      "precio": 86.41,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ya8ctc14-1cd6c83960c409307717248786815181-480-0.webp",
+      "sku": "YA8CTC14"
+    },
+    {
+      "id": "tierras-56",
+      "nombre": "ZAPATA TERMINAL Cu DE CAÑON LARGO 1B, P/TORNILLO 3/8\", CAL 2/0 AWG, YA26, BURNDY",
+      "precio": 144.97,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/02004831-ya26_4-3506782376b49fd37e17755945292318-480-0.webp",
+      "sku": "YA26"
+    },
+    {
+      "id": "tierras-57",
+      "nombre": "ZAPATA TERMINAL Cu DE CAÑON LARGO 1B, P/TORNILLO 5/16\", CAL 1/0 AWG, YA25, BURNDY",
+      "precio": 107.94,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ya25-0674898949f41fb78617248788741676-480-0.webp",
+      "sku": "YA25"
+    },
+    {
+      "id": "tierras-58",
+      "nombre": "ZAPATA TERMINAL Cu DE CAÑON LARGO 2B, P/TORNILLO 1/2\", CAL 1/0 AWG, YA252N, BURNDY",
+      "precio": 198.33,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ya252n-0b8cb4c711882de61417248852077106-480-0.webp",
+      "sku": "YA252N"
+    },
+    {
+      "id": "tierras-59",
+      "nombre": "ZAPATA TERMINAL Cu DE CAÑON LARGO 2B, P/TORNILLO 1/2\", CAL 2 AWG, YA2C2N, BURNDY",
+      "precio": 369.6,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ya262n_4-d8420cccf69474d99f17755992234078-480-0.webp",
+      "sku": "YA2C2N"
+    },
+    {
+      "id": "tierras-60",
+      "nombre": "ZAPATA TERMINAL Cu DE CAÑON LARGO 2B, P/TORNILLO 1/2\", CAL 2/0 AWG, YA262N, BURNDY",
+      "precio": 247.37,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ya262n_4-ec6748123cf45564ec17755950411630-480-0.webp",
+      "sku": "YA262N"
+    },
+    {
+      "id": "tierras-61",
+      "nombre": "ZAPATA TERMINAL Cu DE CAÑON LARGO 2B, P/TORNILLO 1/2\", CAL 250 AWG, YA292N, BURNDY",
+      "precio": 401.26,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/02004923-ya292n_6-baffc04664f3bb2e5317755941760942-480-0.webp",
+      "sku": "YA292N"
+    },
+    {
+      "id": "tierras-62",
+      "nombre": "ZAPATA TERMINAL Cu DE CAÑON LARGO 2B, P/TORNILLO 1/2\", CAL 3/0 AWG, YA272N, BURNDY",
+      "precio": 263.06,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/02004867-ya272n_4-3ce4487c092d163cfc17755954786816-480-0.webp",
+      "sku": "YA272N"
+    },
+    {
+      "id": "tierras-63",
+      "nombre": "ZAPATA TERMINAL Cu DE CAÑON LARGO 2B, P/TORNILLO 1/2\", CAL 4/0 AWG, YA282N, BURNDY",
+      "precio": 301.53,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ya282n-2d54d0d1ca8bf0d5dc17248855796787-480-0.webp",
+      "sku": "YA282N"
+    },
+    {
+      "id": "tierras-64",
+      "nombre": "ZAPATA TERMINAL MECÁNICA CON OPRESOR ALLEN 4 - 1/0, KA25 BURNDY",
+      "precio": 247.8,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ka25-390350_2-6f0ea480219565e8e017755928840829-480-0.webp",
+      "sku": "KA25"
+    },
+    {
+      "id": "tierras-65",
+      "nombre": "ZAPATA TERMINAL MECÁNICA CON OPRESOR ALLEN 4 - 250, KA29 BURNDY",
+      "precio": 291.47,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ka34-d7eb17096076f1d86c17248672365152-480-0.webp",
+      "sku": "KA29"
+    },
+    {
+      "id": "tierras-66",
+      "nombre": "ZAPATA TERMINAL MECÁNICA CON OPRESOR ALLEN 4 - 4/0, KA28 BURNDY",
+      "precio": 419.22,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/50112637-ka28-_4-7f5d303bda9ce1eff617755924596719-480-0.webp",
+      "sku": "KA28"
+    },
+    {
+      "id": "tierras-67",
+      "nombre": "ZAPATA TERMINAL MECÁNICA CON OPRESOR ALLEN 4/0 - 500, KA34 BURNDY",
+      "precio": 760.3,
+      "moneda": "MXN",
+      "marca": "BURNDY",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/390585-ka34_2-79474a56dd596adfd717755930990833-480-0.webp",
+      "sku": "KA34"
+    },
+    {
+      "id": "tierras-68",
+      "nombre": "ZAPATA TERMINAL MECÁNICA CON OPRESOR ALLEN CAL 14 - 10 AWG, P/TORNILLO 1/4\", KA25U, BURNDY",
+      "precio": 51.97,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ka29u-38014d22fd5785586817249475520904-480-0.webp",
+      "sku": "KA25U"
+    },
+    {
+      "id": "tierras-69",
+      "nombre": "ZAPATA TERMINAL MECÁNICA CON OPRESOR ALLEN CAL 14 - 2 AWG, P/TORNILLO 1/4\", KA2U, BURNDY",
+      "precio": 30.24,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ka6u-4d219559b226b5792a17249446792606-480-0.webp",
+      "sku": "KA2U"
+    },
+    {
+      "id": "tierras-70",
+      "nombre": "ZAPATA TERMINAL MECÁNICA CON OPRESOR ALLEN CAL 14 - 6 AWG, P/TORNILLO 1/4\", KA6U, BURNDY",
+      "precio": 28.66,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ka6u-dc4ba6e188414d93d217249440219767-480-0.webp",
+      "sku": "KA6U"
+    },
+    {
+      "id": "tierras-71",
+      "nombre": "ZAPATA TERMINAL MECÁNICA CON OPRESOR ALLEN CAL 4 AWG - 500 Kcm, P/TORNILLO 3/8\", KA34U BURNDY",
+      "precio": 331.09,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ka29u-c063e7b9e2fd6383c917332560212352-480-0.webp",
+      "sku": "KA34U"
+    },
+    {
+      "id": "tierras-72",
+      "nombre": "ZAPATA TERMINAL MECÁNICA CON OPRESOR ALLEN CAL 6 - 20 AWG, P/TORNILLO 1/4\", KA26U BURNDY",
+      "precio": 66.16,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ka29u-6760ff018424ea5d5117249477666182-480-0.webp",
+      "sku": "KA26U"
+    },
+    {
+      "id": "tierras-73",
+      "nombre": "ZAPATA TERMINAL MECÁNICA CON OPRESOR ALLEN CAL 6 AWG - 250 Kcm, P/TORNILLO 5/16\", KA29U BURNDY",
+      "precio": 126.13,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ka29u-d3bc0f520f3f8f238c17249478876231-480-0.webp",
+      "sku": "KA29U"
+    },
+    {
+      "id": "tierras-74",
+      "nombre": "ZAPATA TERMINAL MECÁNICA CON OPRESOR ALLEN CAL 6 AWG - 350 Kcm, P/TORNILLO 3/8\", KA31U BURNDY",
+      "precio": 206.19,
+      "moneda": "MXN",
+      "marca": "Electrum",
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/ka29u-43945e98050c598a5317332560875142-480-0.webp",
+      "sku": "KA31U"
     }
   ]
 }
