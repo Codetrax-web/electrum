@@ -81,8 +81,7 @@
       '<div class="card-specs">'+esc(specs)+'</div>' +
       '<div class="card-tags"><span class="tag">'+esc(p.tension||"Baja Tensión")+'</span></div>' +
       '<div class="price">'+money(p.price)+' <small>MXN</small></div>' +
-      '<div class="card-actions"><button type="button" class="btn btn-cotizar" data-add="'+esc(p.id)+'">Cotizar</button>' +
-      '<button type="button" class="btn btn-ficha" data-ficha="Catalogos/'+esc(p.id)+'.pdf">↓ Ficha técnica</button></div></div></article>';
+      '</div></article>';
   }
   function renderGrid(el, list){
     el.innerHTML = list.map(function(p){ return cardHTML(p); }).join("");
@@ -418,7 +417,7 @@
     document.getElementById("cartBar").classList.toggle("on", n>0);
     document.body.classList.toggle("cart-on", n>0);
     var box = document.getElementById("cartItems");
-    if(!n){ box.innerHTML = '<p style="color:var(--muted);font-size:14px">Tu cotización está vacía. Agrega productos con el botón “Cotizar” o “Agregar al carrito”.</p>'; }
+    if(!n){ box.innerHTML = '<p style="color:var(--muted);font-size:14px">Tu carrito está vacío. Abre un producto y agrégalo con el botón “Agregar al carrito”.</p>'; }
     else{
       box.innerHTML = Object.keys(cart).map(function(k){
         var p = productsById[k];
@@ -444,9 +443,62 @@
   function openCart(){ refreshCart(); document.getElementById("cartModal").classList.add("on"); }
   document.getElementById("cartLink").addEventListener("click", function(e){ e.preventDefault(); openCart(); });
   document.getElementById("cartBarBtn").addEventListener("click", openCart);
-  document.getElementById("cartClose").addEventListener("click", function(){ document.getElementById("cartModal").classList.remove("on"); });
+  document.getElementById("cartClose").addEventListener("click", function(){ openCheckout(); });
   document.getElementById("cartModal").addEventListener("click", function(e){ if(e.target===this) this.classList.remove("on"); });
   refreshCart();
+
+
+  /* ---------- Checkout (PayPal + Mercado Pago) ---------- */
+  var PAYPAL_ME = "https://paypal.me/electrum172";
+  var MP_LINK = "https://link.mercadopago.com.mx/electrumcdmx";
+  function renderCheckoutSummary(){
+    var t = cartTotal();
+    document.getElementById("coItems").innerHTML = Object.keys(cart).map(function(k){
+      var p = productsById[k];
+      return '<div class="co-item"><span>'+esc(p.nombre)+' × '+cart[k]+'</span><b>'+money(p.price*cart[k])+'</b></div>';
+    }).join("");
+    document.getElementById("coSubtotal").textContent = money(t);
+    document.getElementById("coTotal").textContent = money(t) + " MXN";
+  }
+  function showCoStep(n){
+    document.getElementById("coStepDatos").hidden = n !== 2;
+    document.getElementById("coStepPago").hidden = n !== 3;
+    document.getElementById("coStepDot2").classList.toggle("on", n === 2);
+    document.getElementById("coStepDot2").classList.toggle("done", n === 3);
+    document.getElementById("coStepDot3").classList.toggle("on", n === 3);
+    document.getElementById("coError").hidden = true;
+  }
+  function closeCheckout(){ document.getElementById("checkoutModal").classList.remove("on"); document.body.style.overflow = ""; }
+  function openCheckout(){
+    if(!cartCount()) return;
+    renderCheckoutSummary();
+    showCoStep(2);
+    document.getElementById("cartModal").classList.remove("on");
+    document.getElementById("checkoutModal").classList.add("on");
+    document.body.style.overflow = "hidden";
+  }
+  document.getElementById("coToPay").addEventListener("click", function(){
+    var name = document.getElementById("coName").value.trim();
+    var email = document.getElementById("coEmail").value.trim();
+    var cp = document.getElementById("coCp").value.trim();
+    var err = document.getElementById("coError");
+    var msg = "";
+    if(!name) msg = "Escribe tu nombre.";
+    else if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) msg = "Escribe un correo válido.";
+    else if(!/^\d{5}$/.test(cp)) msg = "Escribe tu código postal (5 dígitos).";
+    if(msg){ err.textContent = msg; err.hidden = false; return; }
+    var t = cartTotal();
+    document.getElementById("coPayTotal").textContent = money(t) + " MXN";
+    document.getElementById("coMpTotal").textContent = money(t) + " MXN";
+    document.getElementById("coPaypal").href = PAYPAL_ME + "/" + t.toFixed(2) + "/MXN";
+    var lines = Object.keys(cart).map(function(k){ return "• " + productsById[k].nombre + " x" + cart[k] + " — " + money(productsById[k].price*cart[k]); });
+    var text = "Hola, acabo de pagar mi pedido en Electrum CDMX:\n" + lines.join("\n") + "\nTotal: " + money(t) + " MXN\nNombre: " + name + "\nCorreo: " + email + "\nC.P.: " + cp + "\nTe mando mi comprobante.";
+    document.getElementById("coWaConfirm").href = "https://wa.me/525572041452?text=" + encodeURIComponent(text);
+    showCoStep(3);
+  });
+  document.getElementById("coBack").addEventListener("click", function(){ showCoStep(2); });
+  document.getElementById("checkoutClose").addEventListener("click", closeCheckout);
+  document.getElementById("checkoutModal").addEventListener("click", function(e){ if(e.target===this) closeCheckout(); });
 
   /* ---------- Contact form -> Formspree ---------- */
   document.getElementById("contactForm").addEventListener("submit", async function(e){
@@ -565,7 +617,7 @@
     if(e.target===this || e.target.closest("#detailClose")) closeDetail();
   });
   document.addEventListener("keydown", function(e){
-    if(e.key==="Escape"){ closeDetail(); document.getElementById("cartModal").classList.remove("on"); }
+    if(e.key==="Escape"){ closeDetail(); document.getElementById("cartModal").classList.remove("on"); closeCheckout(); }
   });
 
   /* ---------- Load the catalog (incluido en js/catalog-data.js) ---------- */
