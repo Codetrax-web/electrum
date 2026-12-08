@@ -454,7 +454,7 @@
   var PAYPAL_ME = "https://paypal.me/electrum172";
   var MP_LINK = "https://link.mercadopago.com.mx/electrumcdmx";
   var SUPABASE_URL = ""; // Se llena con la URL del proyecto (https://....supabase.co) cuando Damian lo cree; vacía = el botón de Mercado Pago abre el link de monto abierto
-  var PAYPAL_CLIENT_ID = ""; // Client ID en vivo de PayPal (developer.paypal.com, cuenta Business de Electrum); vacío = PayPal abre el link paypal.me
+  var PAYPAL_CLIENT_ID = "BAAo3Jvr2MNABJzP_aAUrGHL1ue-x6wDJF-2-9w2SreLOx_hdb-_AFW331WNyJcoX-0cuge9Mzs168wF3c"; // Client ID en vivo de PayPal (developer.paypal.com, cuenta Business de Electrum); vacío = PayPal abre el link paypal.me
   var ORIGIN_CP = ""; // CP de origen (bodega de Electrum), lo pone Damian
   var coShipping = { state: "none", cost: 0, label: "" }; // state: none|calc|ok|free|na
   var coPaypalUrl = "";
