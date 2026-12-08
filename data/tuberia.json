@@ -21,7 +21,12 @@
       "precio": 115.28,
       "moneda": "MXN",
       "marca": "ANCLO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/conector-hub-anclo-bf9cca3fe15701b7d917852902510600-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/conector-hub-anclo-bf9cca3fe15701b7d917852902510600-480-0.webp",
+      "peso": 0.15,
+      "alto": 4.5,
+      "ancho": 4.95,
+      "profundidad": 4.95,
+      "sku": "HUB100"
     },
     {
       "id": "tuberia-02",
@@ -29,7 +34,12 @@
       "precio": 75.61,
       "moneda": "MXN",
       "marca": "ANCLO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/conector-hub-anclo-d1ee5647b830222a4c17852901039615-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/conector-hub-anclo-d1ee5647b830222a4c17852901039615-480-0.webp",
+      "peso": 0.12,
+      "alto": 4.0,
+      "ancho": 4.2,
+      "profundidad": 4.2,
+      "sku": "HUB34"
     },
     {
       "id": "tuberia-03",
@@ -37,7 +47,12 @@
       "precio": 59.99,
       "moneda": "MXN",
       "marca": "ANCLO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/conector-hub-anclo-d331bf61fe679e30d717852891656472-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/conector-hub-anclo-d331bf61fe679e30d717852891656472-480-0.webp",
+      "peso": 0.07,
+      "alto": 3.6,
+      "ancho": 3.58,
+      "profundidad": 3.58,
+      "sku": "HUB12"
     },
     {
       "id": "tuberia-04",
@@ -45,7 +60,12 @@
       "precio": 397.52,
       "moneda": "MXN",
       "marca": "ANCLO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/unicanal-anclo-14f4815d51ced75dcf17785382824282-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/unicanal-anclo-14f4815d51ced75dcf17785382824282-480-0.webp",
+      "peso": 3.2,
+      "alto": 2.06,
+      "ancho": 4.13,
+      "profundidad": 300.0,
+      "sku": "UOE44"
     },
     {
       "id": "tuberia-05",
@@ -53,7 +73,12 @@
       "precio": 286.96,
       "moneda": "MXN",
       "marca": "ANCLO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/unicanal-anclo-fab4013778a546ef2a17785381651354-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/unicanal-anclo-fab4013778a546ef2a17785381651354-480-0.webp",
+      "peso": 2.4,
+      "alto": 2.06,
+      "ancho": 4.13,
+      "profundidad": 300.0,
+      "sku": "UOE42"
     },
     {
       "id": "tuberia-06",
@@ -69,7 +94,12 @@
       "precio": 302.81,
       "moneda": "MXN",
       "marca": "ANCLO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/unicanal-solido-anclo-9ac5fe1a860588e66817785269137700-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/unicanal-solido-anclo-9ac5fe1a860588e66817785269137700-480-0.webp",
+      "peso": 2.7,
+      "alto": 2.06,
+      "ancho": 4.13,
+      "profundidad": 300.0,
+      "sku": "USE42"
     },
     {
       "id": "tuberia-08",
@@ -77,7 +107,8 @@
       "precio": 4.98,
       "moneda": "MXN",
       "marca": "CON-X",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/contratuerca-con-x-3ba88b9d1d5dc24b0e17697803982868-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/contratuerca-con-x-3ba88b9d1d5dc24b0e17697803982868-480-0.webp",
+      "sku": "CTC114"
     },
     {
       "id": "tuberia-09",
@@ -85,7 +116,8 @@
       "precio": 16.01,
       "moneda": "MXN",
       "marca": "ANCLO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/abrazadera-unicanal-9daed36d7b4488c46b17681046775577-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/abrazadera-unicanal-9daed36d7b4488c46b17681046775577-480-0.webp",
+      "sku": "AUN32"
     },
     {
       "id": "tuberia-10",
@@ -93,7 +125,8 @@
       "precio": 10.17,
       "moneda": "MXN",
       "marca": "ANCLO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/abrazadera-unicanal-d2a875447f03349f0217681045191652-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/abrazadera-unicanal-d2a875447f03349f0217681045191652-480-0.webp",
+      "sku": "AUN25"
     },
     {
       "id": "tuberia-11",
@@ -101,7 +134,8 @@
       "precio": 9.62,
       "moneda": "MXN",
       "marca": "ANCLO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/abrazadera-unicanal-845a96b430b465eb1517681044483633-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/abrazadera-unicanal-845a96b430b465eb1517681044483633-480-0.webp",
+      "sku": "AUN19"
     },
     {
       "id": "tuberia-12",
@@ -109,7 +143,8 @@
       "precio": 7.72,
       "moneda": "MXN",
       "marca": "ANCLO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/abrazadera-unicanal-15b11028996350fa4617681041271803-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/abrazadera-unicanal-15b11028996350fa4617681041271803-480-0.webp",
+      "sku": "AUN13"
     }
   ]
 }

@@ -20,7 +20,8 @@
       "precio": 4787.57,
       "moneda": "MXN",
       "marca": "BURNDY",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/bbb14210a-burndy-4f71102f42e8393e0a17368825021898-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/bbb14210a-burndy-4f71102f42e8393e0a17368825021898-480-0.webp",
+      "sku": "BBB14410D"
     },
     {
       "id": "tierras-02",
@@ -28,7 +29,11 @@
       "precio": 2996.1,
       "moneda": "MXN",
       "marca": "PARRES",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/parr-grc-162q-parres-d3f03b71b9fb7fa32817864955486178-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/parr-grc-162q-parres-d3f03b71b9fb7fa32817864955486178-480-0.webp",
+      "alto": 20.0,
+      "ancho": 15.0,
+      "profundidad": 8.0,
+      "sku": "PARR-GRC162Q"
     },
     {
       "id": "tierras-03",
@@ -36,7 +41,11 @@
       "precio": 2996.1,
       "moneda": "MXN",
       "marca": "PARRES",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/xac-2q2q-bd13213d2f73770c5e17864943719973-480-0.jpg"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/xac-2q2q-bd13213d2f73770c5e17864943719973-480-0.jpg",
+      "alto": 20.0,
+      "ancho": 15.0,
+      "profundidad": 8.0,
+      "sku": "PARR-XAC2Q2Q"
     },
     {
       "id": "tierras-04",
@@ -44,7 +53,12 @@
       "precio": 2996.1,
       "moneda": "MXN",
       "marca": "PARRES",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tac2q2g-5c0c48a95fac06bb3d17864940626889-480-0.jpg"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tac2q2g-5c0c48a95fac06bb3d17864940626889-480-0.jpg",
+      "peso": 1.0,
+      "alto": 20.0,
+      "ancho": 15.0,
+      "profundidad": 8.0,
+      "sku": "PARR-TAC2Q2G"
     },
     {
       "id": "tierras-05",
@@ -52,7 +66,8 @@
       "precio": 1934.99,
       "moneda": "MXN",
       "marca": "BURNDY",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/htes3228w-burndy-8923c9f0acd001e10817824297097839-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/htes3228w-burndy-8923c9f0acd001e10817824297097839-480-0.webp",
+      "sku": "HTES3228W"
     },
     {
       "id": "tierras-06",
@@ -60,7 +75,8 @@
       "precio": 2269.63,
       "moneda": "MXN",
       "marca": "BURNDY",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/htes3228w-burndy-9f7b7664460f5e683917824292567742-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/htes3228w-burndy-9f7b7664460f5e683917824292567742-480-0.webp",
+      "sku": "HTE3126W"
     },
     {
       "id": "tierras-07",
@@ -68,7 +84,12 @@
       "precio": 792.56,
       "moneda": "MXN",
       "marca": "TOTAL GROUND",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/s610-35788095ccf55455b317695362708459-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/s610-35788095ccf55455b317695362708459-480-0.webp",
+      "peso": 1.8,
+      "alto": 21.0,
+      "ancho": 21.0,
+      "profundidad": 21.0,
+      "sku": "S610"
     },
     {
       "id": "tierras-08",
@@ -77,7 +98,12 @@
       "moneda": "MXN",
       "marca": "AMESA",
       "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/registro-ame149-1223e8de42cc1c970817695331990506-480-0.webp",
-      "destacado": true
+      "destacado": true,
+      "peso": 4.45,
+      "alto": 90.0,
+      "ancho": 34.5,
+      "profundidad": 31.5,
+      "sku": "AME149"
     },
     {
       "id": "tierras-09",
@@ -86,7 +112,12 @@
       "moneda": "MXN",
       "marca": "AMESA",
       "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/varilla-amesa-dfb9a96d015da8d9ff17695322051379-480-0.webp",
-      "destacado": true
+      "destacado": true,
+      "peso": 2.5,
+      "alto": 300.0,
+      "ancho": 1.3,
+      "profundidad": 1.3,
+      "sku": "AME123E"
     },
     {
       "id": "tierras-10",
@@ -94,7 +125,12 @@
       "precio": 604.34,
       "moneda": "MXN",
       "marca": "AMESA",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/varilla-amesa-d87a71cff52ba5b97f17695319271972-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/varilla-amesa-d87a71cff52ba5b97f17695319271972-480-0.webp",
+      "peso": 6.8,
+      "alto": 300.0,
+      "ancho": 1.9,
+      "profundidad": 1.9,
+      "sku": "AME343E"
     },
     {
       "id": "tierras-11",
@@ -102,7 +138,12 @@
       "precio": 372.49,
       "moneda": "MXN",
       "marca": "TOTAL GROUND",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/var583sp-varilla-f1e7a0630ceeb97c0417695273416900-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/var583sp-varilla-f1e7a0630ceeb97c0417695273416900-480-0.webp",
+      "peso": 3.8,
+      "alto": 300.0,
+      "ancho": 1.6,
+      "profundidad": 1.6,
+      "sku": "VAR583SP"
     },
     {
       "id": "tierras-12",
@@ -110,7 +151,12 @@
       "precio": 502.32,
       "moneda": "MXN",
       "marca": "TOTAL GROUND",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/var583cp-varilla-1ba940873e4db9f81e17695264063744-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/var583cp-varilla-1ba940873e4db9f81e17695264063744-480-0.webp",
+      "peso": 4.1,
+      "alto": 300.0,
+      "ancho": 1.6,
+      "profundidad": 1.6,
+      "sku": "VAR583CP"
     },
     {
       "id": "tierras-13",
@@ -119,7 +165,8 @@
       "moneda": "MXN",
       "marca": "TOTAL GROUND",
       "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tgbusg10-f7432ae83e40b2554f17695239424371-480-0.webp",
-      "destacado": true
+      "destacado": true,
+      "sku": "TGBUSG10"
     }
   ]
 }

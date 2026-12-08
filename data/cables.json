@@ -20,7 +20,12 @@
       "precio": 1893.9,
       "moneda": "MXN",
       "marca": "IUSA",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable-thw-ls_thhw-ls-12-caja-100-m-d6cf78683356e549fa17126256446481-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable-thw-ls_thhw-ls-12-caja-100-m-d6cf78683356e549fa17126256446481-480-0.webp",
+      "peso": 4.55,
+      "alto": 25.0,
+      "ancho": 25.0,
+      "profundidad": 5.0,
+      "sku": "IUSAR12"
     },
     {
       "id": "cables-02",
@@ -119,7 +124,12 @@
       "moneda": "MXN",
       "marca": "CONDUMEX",
       "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable_cu_desnudo_condumex-b14fef7ce3cee602bf17495201598210-480-0.webp",
-      "unidad": "por metro"
+      "unidad": "por metro",
+      "peso": 0.61,
+      "alto": 1.06,
+      "ancho": 1.06,
+      "profundidad": 100.0,
+      "sku": "CCDX002-0"
     }
   ]
 }

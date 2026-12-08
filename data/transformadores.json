@@ -18,7 +18,12 @@
       "precio": 45640.9,
       "moneda": "MXN",
       "marca": "ZETRAK",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/zetrak-7c23db7bf6a44ce2d517695455110554-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/zetrak-7c23db7bf6a44ce2d517695455110554-480-0.webp",
+      "peso": 0.29,
+      "alto": 80.7,
+      "ancho": 62.0,
+      "profundidad": 60.4,
+      "sku": "ZTKTS7544"
     },
     {
       "id": "transformadores-02",
@@ -26,7 +31,12 @@
       "precio": 38834.9,
       "moneda": "MXN",
       "marca": "ZETRAK",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/zetrak-6d2eb7dc1c8ed4849e17695453760827-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/zetrak-6d2eb7dc1c8ed4849e17695453760827-480-0.webp",
+      "peso": 176.0,
+      "alto": 64.7,
+      "ancho": 49.0,
+      "profundidad": 40.4,
+      "sku": "ZTKTS4544"
     },
     {
       "id": "transformadores-03",
@@ -34,7 +44,12 @@
       "precio": 31140.9,
       "moneda": "MXN",
       "marca": "ZETRAK",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/zetrak-7925767849150df32017695451147630-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/zetrak-7925767849150df32017695451147630-480-0.webp",
+      "peso": 139.0,
+      "alto": 64.7,
+      "ancho": 49.0,
+      "profundidad": 40.4,
+      "sku": "ZTKTS3044"
     },
     {
       "id": "transformadores-04",
@@ -42,7 +57,12 @@
       "precio": 44882.9,
       "moneda": "MXN",
       "marca": "PROLEC GE",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/transformador-seco-25-kva-3f-440-prolec-8bea1416c39a3d81cd17684383434563-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/transformador-seco-25-kva-3f-440-prolec-8bea1416c39a3d81cd17684383434563-480-0.webp",
+      "peso": 329.15,
+      "alto": 131.9,
+      "ancho": 65.8,
+      "profundidad": 62.6,
+      "sku": "PGE25T440"
     },
     {
       "id": "transformadores-05",
@@ -50,7 +70,8 @@
       "precio": 35759.26,
       "moneda": "MXN",
       "marca": "CHARDON",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/caja-derivadora-35-kv-e12417f187f179fddc17606365693111-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/caja-derivadora-35-kv-e12417f187f179fddc17606365693111-480-0.webp",
+      "sku": "35LJ200F3SS"
     },
     {
       "id": "transformadores-06",
@@ -58,7 +79,8 @@
       "precio": 10805.91,
       "moneda": "MXN",
       "marca": "CHARDON",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/caja-derivadora-25-kv-a83d1ed42d3238bea917606365939006-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/caja-derivadora-25-kv-a83d1ed42d3238bea917606365939006-480-0.webp",
+      "sku": "25LJ200F3SS"
     },
     {
       "id": "transformadores-07",
@@ -66,7 +88,8 @@
       "precio": 5913.8,
       "moneda": "MXN",
       "marca": "CHARDON",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/caja-derivadora-15-kv-2da6e880929cca8a2617606366085298-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/caja-derivadora-15-kv-2da6e880929cca8a2617606366085298-480-0.webp",
+      "sku": "15LJ200F3SS"
     },
     {
       "id": "transformadores-08",
@@ -74,7 +97,8 @@
       "precio": 4086.77,
       "moneda": "MXN",
       "marca": "CHARDON",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/codo-occ-35-kv-d604025c6c3d4e625917605803483615-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/codo-occ-35-kv-d604025c6c3d4e625917605803483615-480-0.webp",
+      "sku": "35LE200TD06"
     },
     {
       "id": "transformadores-09",
@@ -82,7 +106,8 @@
       "precio": 1538.55,
       "moneda": "MXN",
       "marca": "CHARDON",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/codo-occ-25-kv-d540a2c52588adc37217605802704540-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/codo-occ-25-kv-d540a2c52588adc37217605802704540-480-0.webp",
+      "sku": "25LE200TB06"
     },
     {
       "id": "transformadores-10",
@@ -90,7 +115,8 @@
       "precio": 913.51,
       "moneda": "MXN",
       "marca": "CHARDON",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/codo-occ-15-kv-a05b4ca3441aee60d817605801750496-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/codo-occ-15-kv-a05b4ca3441aee60d817605801750496-480-0.webp",
+      "sku": "15LE200TB06"
     },
     {
       "id": "transformadores-11",
@@ -98,7 +124,8 @@
       "precio": 5637.34,
       "moneda": "MXN",
       "marca": "CHARDON",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/codo-apartarrayo-25-kv-8415addfa61865a92117605797844695-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/codo-apartarrayo-25-kv-8415addfa61865a92117605797844695-480-0.webp",
+      "sku": "25LEA18"
     },
     {
       "id": "transformadores-12",
@@ -106,7 +133,8 @@
       "precio": 3365.58,
       "moneda": "MXN",
       "marca": "CHARDON",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/codo-apartarrayo-15-kv-10fd36cc24353892f017605796291782-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/codo-apartarrayo-15-kv-10fd36cc24353892f017605796291782-480-0.webp",
+      "sku": "15LEA10"
     }
   ]
 }

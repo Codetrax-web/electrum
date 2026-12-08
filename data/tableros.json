@@ -19,7 +19,8 @@
       "precio": 15328.5,
       "moneda": "MXN",
       "marca": "BTICINO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/btn41l16030s-bticino-1a4e4b2d6ae0fac40c17418179365518-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/btn41l16030s-bticino-1a4e4b2d6ae0fac40c17418179365518-480-0.webp",
+      "sku": "BTN41M10030S"
     },
     {
       "id": "tableros-02",
@@ -27,7 +28,8 @@
       "precio": 14895.49,
       "moneda": "MXN",
       "marca": "BTICINO",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/btn4125l-20s-bticino-3b0a2c224697e65f3e17418179087854-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/btn4125l-20s-bticino-3b0a2c224697e65f3e17418179087854-480-0.webp",
+      "sku": "BTN41M10012S"
     },
     {
       "id": "tableros-03",
@@ -35,7 +37,12 @@
       "precio": 29357.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero_nf304ab22s-404a1d02b4227b7d3517378186437743-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero_nf304ab22s-404a1d02b4227b7d3517378186437743-480-0.webp",
+      "peso": 21.67,
+      "alto": 130.0,
+      "ancho": 56.4,
+      "profundidad": 16.5,
+      "sku": "NF304AB22S"
     },
     {
       "id": "tableros-04",
@@ -43,7 +50,12 @@
       "precio": 22536.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero_nf304ab22s-f02ecdee58201eeb0a17378186151680-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero_nf304ab22s-f02ecdee58201eeb0a17378186151680-480-0.webp",
+      "peso": 16.5,
+      "alto": 99.0,
+      "ancho": 55.3,
+      "profundidad": 16.4,
+      "sku": "NF304AB12S"
     },
     {
       "id": "tableros-05",
@@ -51,7 +63,12 @@
       "precio": 17303.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero_nf304ab22s-e61de24d83a630ffa617378185815607-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero_nf304ab22s-e61de24d83a630ffa617378185815607-480-0.webp",
+      "peso": 11.0,
+      "alto": 66.04,
+      "ancho": 50.8,
+      "profundidad": 14.61,
+      "sku": "NF184AB12S"
     },
     {
       "id": "tableros-06",
@@ -59,7 +76,12 @@
       "precio": 24614.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero_nf304ab22s-842d5db7fea8b3cd2117378184776779-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero_nf304ab22s-842d5db7fea8b3cd2117378184776779-480-0.webp",
+      "peso": 31.14,
+      "alto": 99.0,
+      "ancho": 57.0,
+      "profundidad": 16.0,
+      "sku": "NF304L22S"
     },
     {
       "id": "tableros-07",
@@ -67,7 +89,12 @@
       "precio": 22536.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero_nf304ab22s-e89cebea1a1e4f157917378183719111-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero_nf304ab22s-e89cebea1a1e4f157917378183719111-480-0.webp",
+      "peso": 9.5,
+      "alto": 56.5,
+      "ancho": 33.4,
+      "profundidad": 17.3,
+      "sku": "NF304L12S"
     },
     {
       "id": "tableros-08",
@@ -75,7 +102,12 @@
       "precio": 17303.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero_nf304ab22s-0984d72a619395c26317378183452297-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero_nf304ab22s-0984d72a619395c26317378183452297-480-0.webp",
+      "peso": 11.5,
+      "alto": 69.0,
+      "ancho": 57.4,
+      "profundidad": 16.7,
+      "sku": "NF184L12S"
     },
     {
       "id": "tableros-09",
@@ -83,7 +115,12 @@
       "precio": 29639.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero-nq304ab225s-35628df2fdb05b5f7a17377693051788-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero-nq304ab225s-35628df2fdb05b5f7a17377693051788-480-0.webp",
+      "peso": 20.0,
+      "alto": 127.0,
+      "ancho": 50.8,
+      "profundidad": 25.0,
+      "sku": "NQ424AB225S"
     },
     {
       "id": "tableros-10",
@@ -91,7 +128,12 @@
       "precio": 27423.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero-nq304ab225s-bda79cf68f1b00a7c817377690369865-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero-nq304ab225s-bda79cf68f1b00a7c817377690369865-480-0.webp",
+      "peso": 18.5,
+      "alto": 111.8,
+      "ancho": 50.8,
+      "profundidad": 14.6,
+      "sku": "NQ304AB225S"
     },
     {
       "id": "tableros-11",
@@ -99,7 +141,12 @@
       "precio": 20898.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero-nq304ab225s-05ae2122844e4cb51017377689796662-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero-nq304ab225s-05ae2122844e4cb51017377689796662-480-0.webp",
+      "peso": 13.5,
+      "alto": 81.3,
+      "ancho": 50.8,
+      "profundidad": 14.6,
+      "sku": "NQ304AB100S"
     },
     {
       "id": "tableros-12",
@@ -107,7 +154,12 @@
       "precio": 18442.9,
       "moneda": "MXN",
       "marca": "SQUARE D",
-      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero-nq304ab225s-7d46e9469cac472af617377689493219-480-0.webp"
+      "imagen": "https://dcdn-us.mitiendanube.com/stores/004/458/742/products/tablero-nq304ab225s-7d46e9469cac472af617377689493219-480-0.webp",
+      "peso": 10.0,
+      "alto": 66.0,
+      "ancho": 50.8,
+      "profundidad": 14.6,
+      "sku": "NQ184AB100S"
     }
   ]
 }
