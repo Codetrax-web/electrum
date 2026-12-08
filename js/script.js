@@ -452,6 +452,11 @@
   var PAYPAL_ME = "https://paypal.me/electrum172";
   var MP_LINK = "https://link.mercadopago.com.mx/electrumcdmx";
   var SUPABASE_URL = ""; // Se llena con la URL del proyecto (https://....supabase.co) cuando Damian lo cree; vacía = el botón de Mercado Pago abre el link de monto abierto
+  var ORIGIN_CP = ""; // CP de origen (bodega de Electrum), lo pone Damian
+  var coShipping = { state: "none", cost: 0, label: "" }; // state: none|calc|ok|free|na
+  var coOrder = null;
+  function orderTotal(){ return cartTotal() + (coShipping.cost || 0); }
+  function isCdmxCp(cp){ var n = Number(cp); return n >= 1000 && n <= 16999; }
   function renderCheckoutSummary(){
     var t = cartTotal();
     document.getElementById("coItems").innerHTML = Object.keys(cart).map(function(k){
@@ -459,7 +464,61 @@
       return '<div class="co-item"><span>'+esc(p.nombre)+' × '+cart[k]+'</span><b>'+money(p.price*cart[k])+'</b></div>';
     }).join("");
     document.getElementById("coSubtotal").textContent = money(t);
-    document.getElementById("coTotal").textContent = money(t) + " MXN";
+    applyShipping();
+  }
+  function applyShipping(){
+    var row = document.getElementById("coShipRow");
+    if(coShipping.state === "none"){ row.hidden = true; }
+    else {
+      row.hidden = false;
+      document.getElementById("coShipLabel").textContent = coShipping.label;
+      document.getElementById("coShipCost").textContent = coShipping.state === "calc" ? "Calculando…" : coShipping.state === "na" ? "Por cotizar" : money(coShipping.cost);
+    }
+    document.getElementById("coTotal").textContent = money(orderTotal()) + " MXN";
+    document.getElementById("coPayTotal").textContent = money(orderTotal()) + " MXN";
+    document.getElementById("coMpTotal").textContent = money(orderTotal()) + " MXN";
+    refreshPayLinks();
+  }
+  function refreshPayLinks(){
+    if(!coOrder) return;
+    document.getElementById("coPaypal").href = PAYPAL_ME + "/" + orderTotal().toFixed(2) + "/MXN";
+    var lines = Object.keys(cart).map(function(k){ return "• " + productsById[k].nombre + " x" + cart[k] + " — " + money(productsById[k].price*cart[k]); });
+    var text = "Hola, acabo de pagar mi pedido en Electrum CDMX:\n" + lines.join("\n") + "\nTotal: " + money(orderTotal()) + " MXN\nDestinatario: " + coOrder.name + "\nCorreo: " + coOrder.email + "\nTeléfono: " + coOrder.phone + "\nDirección: " + coOrder.addr + "\nPaquetería: " + coOrder.ship;
+    if(coShipping.state === "ok") text += "\nEnvío (" + coOrder.ship + "): " + money(coShipping.cost) + " MXN";
+    else if(coShipping.state === "free") text += "\nEnvío gratis en CDMX";
+    else if(coShipping.state === "na") text += "\nEnvío: por cotizar";
+    if(coOrder.bill) text += coOrder.billText;
+    text += "\nTe mando mi comprobante.";
+    document.getElementById("coWaConfirm").href = "https://wa.me/525572041452?text=" + encodeURIComponent(text);
+  }
+  function quoteShipping(){
+    if(!coOrder) return;
+    var destCp = coVal("coCp");
+    if(cartTotal() >= 4999.99 && isCdmxCp(destCp)){
+      coShipping = { state: "free", cost: 0, label: "Envío gratis en CDMX" };
+      applyShipping();
+      return;
+    }
+    if(!SUPABASE_URL || !ORIGIN_CP){
+      coShipping = { state: "na", cost: 0, label: "Envío (" + coOrder.ship + ")" };
+      applyShipping();
+      return;
+    }
+    var carrier = coOrder.ship === "Tres Guerras" ? "tresguerras" : coOrder.ship === "Paquetexpress" ? "paquetexpress" : "estafeta";
+    coShipping = { state: "calc", cost: 0, label: "Envío (" + coOrder.ship + ")" };
+    applyShipping();
+    fetch(SUPABASE_URL + "/functions/v1/quote-shipping", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ carrier: carrier, originCp: ORIGIN_CP, destCp: destCp, weightKg: 5, lengthCm: 40, widthCm: 30, heightCm: 30, pieces: cartCount() })
+    }).then(function(r){ return r.json(); }).then(function(d){
+      if(d.cost) coShipping = { state: "ok", cost: Number(d.cost), label: "Envío (" + coOrder.ship + ")" };
+      else coShipping = { state: "na", cost: 0, label: "Envío (" + coOrder.ship + ")" };
+      applyShipping();
+    }).catch(function(){
+      coShipping = { state: "na", cost: 0, label: "Envío (" + coOrder.ship + ")" };
+      applyShipping();
+    });
   }
   function showCoStep(n){
     document.getElementById("coStepDatos").hidden = n !== 2;
@@ -510,30 +569,27 @@
     else if(bill && !sameBill && !coVal("coBillExt")) msg = "Escribe el número exterior de facturación.";
     else if(bill && !sameBill && !/^\d{5}$/.test(coVal("coBillCp"))) msg = "Escribe el código postal de facturación (5 dígitos).";
     if(msg){ err.textContent = msg; err.hidden = false; return; }
-    var t = cartTotal();
-    document.getElementById("coPayTotal").textContent = money(t) + " MXN";
-    document.getElementById("coMpTotal").textContent = money(t) + " MXN";
-    document.getElementById("coPaypal").href = PAYPAL_ME + "/" + t.toFixed(2) + "/MXN";
     var addr = coVal("coStreet") + " " + (document.getElementById("coNoNum").checked ? "s/n" : coVal("coExt"));
     if(coVal("coInt")) addr += ", int. " + coVal("coInt");
     addr += ", C.P. " + coVal("coCp");
     if(coVal("coRef")) addr += ". Ref: " + coVal("coRef");
-    var lines = Object.keys(cart).map(function(k){ return "• " + productsById[k].nombre + " x" + cart[k] + " — " + money(productsById[k].price*cart[k]); });
-    var text = "Hola, acabo de pagar mi pedido en Electrum CDMX:\n" + lines.join("\n") + "\nTotal: " + money(t) + " MXN\nDestinatario: " + coVal("coName") + " " + coVal("coLastName") + "\nCorreo: " + coVal("coEmail") + "\nTeléfono: " + phone + "\nDirección: " + addr + "\nPaquetería: " + coShip();
+    var billText = "";
     if(bill){
-      text += "\nFacturación: " + coVal("coRfc").toUpperCase() + " — " + coVal("coRazon") + " — " + document.getElementById("coRegimen").selectedOptions[0].text + " — " + document.getElementById("coUso").selectedOptions[0].text;
-      if(!sameBill) text += "\nDirección de facturación: " + coVal("coBillStreet") + " " + coVal("coBillExt") + ", C.P. " + coVal("coBillCp");
+      billText = "\nFacturación: " + coVal("coRfc").toUpperCase() + " — " + coVal("coRazon") + " — " + document.getElementById("coRegimen").selectedOptions[0].text + " — " + document.getElementById("coUso").selectedOptions[0].text;
+      if(!sameBill) billText += "\nDirección de facturación: " + coVal("coBillStreet") + " " + coVal("coBillExt") + ", C.P. " + coVal("coBillCp");
     }
-    text += "\nTe mando mi comprobante.";
-    document.getElementById("coWaConfirm").href = "https://wa.me/525572041452?text=" + encodeURIComponent(text);
+    coOrder = { name: coVal("coName") + " " + coVal("coLastName"), email: coVal("coEmail"), phone: phone, addr: addr, ship: coShip(), bill: bill, billText: billText };
     document.getElementById("coMpNote").hidden = !!SUPABASE_URL;
     showCoStep(3);
+    quoteShipping();
   });
   function mpCartItems(){
-    return Object.keys(cart).map(function(k){
+    var items = Object.keys(cart).map(function(k){
       var p = productsById[k];
       return { title: p.nombre, quantity: cart[k], unit_price: p.price };
     });
+    if(coShipping.state === "ok" && coShipping.cost > 0) items.push({ title: "Envío — " + (coOrder ? coOrder.ship : ""), quantity: 1, unit_price: coShipping.cost });
+    return items;
   }
   document.getElementById("coMp").addEventListener("click", function(e){
     if(!SUPABASE_URL) return; // sin configurar: abre el link de monto abierto
