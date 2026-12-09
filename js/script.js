@@ -452,7 +452,8 @@
 
   /* ---------- Checkout (PayPal + Mercado Pago) ---------- */
   var PAYPAL_ME = "https://paypal.me/electrum172";
-  var SUPABASE_URL = ""; // Se llena con la URL del proyecto (https://....supabase.co) cuando Damian lo cree; vacía = el botón de Mercado Pago abre el link de monto abierto
+  var MP_SERVER_URL = ""; // URL del servidor Node de Mercado Pago (server/); vacía = el botón de Mercado Pago abre el link de monto abierto
+  var MP_LINK = "https://link.mercadopago.com.mx/electrumcdmx";
   var PAYPAL_CLIENT_ID = "BAAo3Jvr2MNABJzP_aAUrGHL1ue-x6wDJF-2-9w2SreLOx_hdb-_AFW331WNyJcoX-0cuge9Mzs168wF3c"; // Client ID en vivo de PayPal (developer.paypal.com, cuenta Business de Electrum); vacío = PayPal abre el link paypal.me
   var ORIGIN_CP = ""; // CP de origen (bodega de Electrum), lo pone Damian
   var coShipping = { state: "none", cost: 0, label: "" }; // state: none|calc|ok|free|na
@@ -481,11 +482,17 @@
     }
     document.getElementById("coTotal").textContent = money(orderTotal()) + " MXN";
     document.getElementById("coPayTotal").textContent = money(orderTotal()) + " MXN";
+    document.getElementById("coMpTotal").textContent = money(orderTotal()) + " MXN";
     refreshPayLinks();
+  }
+  function updateMpNote(){
+    var note = document.getElementById("coMpNote");
+    if(note) note.hidden = !!MP_SERVER_URL;
   }
   function refreshPayLinks(){
     if(!coOrder) return;
     coPaypalUrl = PAYPAL_ME + "/" + orderTotal().toFixed(2) + "/MXN";
+    updateMpNote();
     var lines = Object.keys(cart).map(function(k){ return "• " + productsById[k].nombre + " x" + cart[k] + " — " + money(productsById[k].price*cart[k]); });
     var text = "Hola, acabo de pagar mi pedido en Electrum CDMX:\n" + lines.join("\n") + "\nTotal: " + money(orderTotal()) + " MXN\nDestinatario: " + coOrder.name + "\nCorreo: " + coOrder.email + "\nTeléfono: " + coOrder.phone + "\nDirección: " + coOrder.addr + "\nPaquetería: " + coOrder.ship;
     if(coShipping.state === "ok") text += "\nEnvío (" + coOrder.ship + "): " + money(coShipping.cost) + " MXN";
@@ -594,6 +601,7 @@
       if(!sameBill) billText += "\nDirección de facturación: " + coVal("coBillStreet") + " " + coVal("coBillExt") + ", C.P. " + coVal("coBillCp");
     }
     coOrder = { name: coVal("coName") + " " + coVal("coLastName"), email: coVal("coEmail"), phone: phone, addr: addr, ship: coShip(), bill: bill, billText: billText };
+    updateMpNote();
     showCoStep(3);
     quoteShipping();
     loadPaypalSdk(function(){ updatePayArea(); });
@@ -606,6 +614,19 @@
     });
     if(coShipping.state === "ok" && coShipping.cost > 0) items.push({ title: "Envío — " + (coOrder ? coOrder.ship : ""), quantity: 1, unit_price: coShipping.cost });
     return items;
+  }
+  function openMp(btn){
+    if(!MP_SERVER_URL){ window.open(MP_LINK, "_blank"); return; } // sin configurar: abre el link de monto abierto
+    var orig = btn ? btn.innerHTML : "";
+    if(btn) btn.textContent = "Creando tu pago…";
+    fetch(MP_SERVER_URL + "/create_preference", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ items: mpCartItems(), payer: { name: (document.getElementById("coName").value.trim() + " " + document.getElementById("coLastName").value.trim()).trim(), email: document.getElementById("coEmail").value.trim() } })
+    }).then(function(r){ return r.json(); }).then(function(d){
+      if(d.init_point) window.open(d.init_point, "_blank");
+      else window.open(MP_LINK, "_blank");
+    }).catch(function(){ window.open(MP_LINK, "_blank"); }).finally(function(){ if(btn) btn.innerHTML = orig; });
   }
   function loadPaypalSdk(cb){
     if(window.paypal){ cb(true); return; }
@@ -659,6 +680,7 @@
     document.getElementById("coPaypalBtn").hidden = !sdkReady;
     if(sdkReady) renderPaypalBtn();
   }
+  document.getElementById("coMpGo").addEventListener("click", function(){ openMp(this); });
   document.getElementById("coBack").addEventListener("click", function(){ showCoStep(2); });
   document.getElementById("checkoutClose").addEventListener("click", closeCheckout);
   document.getElementById("checkoutModal").addEventListener("click", function(e){ if(e.target===this) closeCheckout(); });
