@@ -98,7 +98,7 @@
   .about-intro{display:grid;grid-template-columns:340px 1fr;gap:32px;align-items:center;margin-bottom:28px}
   .about-img img{width:100%;height:auto;display:block}
   .about-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:28px}
-  .about-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
+  .about-card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--orange);border-radius:12px;padding:22px}
   .about-card h3{margin:0 0 8px;font-size:16px}
   .about-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.65}
   .about-seal{background:#111111;border-radius:16px;padding:28px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
