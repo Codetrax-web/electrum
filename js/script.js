@@ -177,24 +177,28 @@
     return '<a href="#/categoria/'+f.key+'" data-cat="'+f.key+'">'+esc(f.name)+'<span class="subs">'+esc(f.subs)+'</span></a>';
   }).join("");
 
-  var catalogs = [
-    ["Catálogo General - SQUARE D","Centros de carga, tableros e interruptores.","https://dcdn-us.mitiendanube.com/stores/004/458/742/products/qo327m100_1-5e8a80287badd881c617483073059913-480-0.webp","square-d.pdf"],
-    ["Conductores y Cables - CONDUMEX","Cables de energía, baja y media tensión.","https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable_cu_desnudo_condumex-b14fef7ce3cee602bf17495201598210-480-0.webp","condumex.pdf"],
-    ["Sistemas de Distribución - EATON","Tableros, centros de carga y distribución.","https://dcdn-us.mitiendanube.com/stores/004/458/742/products/1006745ch-13-terminales-e962a52e5c958f7ec017765392354517-480-0.webp","eaton.pdf"],
-    ["Catálogo - ANCLO","Tubería, canalización, perfiles unicanal y soportería.","https://dcdn-us.mitiendanube.com/stores/004/458/742/products/gabinetes-anclo-e2aad3cc5e5f2d09a517626512619308-480-0.jpg","anclo.pdf"],
-    ["Catálogo - CADWELD ERICO","Conexiones exotérmicas y sistema de tierras.","https://dcdn-us.mitiendanube.com/stores/004/458/742/products/varilla-amesa-dfb9a96d015da8d9ff17695322051379-480-0.webp","cadweld-erico.pdf"],
-    ["Catálogo - CATUSA","Canalización y accesorios de instalación.","https://dcdn-us.mitiendanube.com/stores/004/458/742/products/conector-hub-anclo-bf9cca3fe15701b7d917852902510600-480-0.webp","catusa.pdf"],
-    ["Catálogo - HUBBELL & BURNDY","Conectores, dispositivos de conexión y accesorios.","https://dcdn-us.mitiendanube.com/stores/004/458/742/products/bbb14210a-burndy-4f71102f42e8393e0a17368825021898-480-0.webp","hubbell-burndy.pdf"],
-    ["Catálogo - TECNOLITE","Iluminación residencial, comercial e industrial.","https://dcdn-us.mitiendanube.com/stores/004/458/742/products/60ys390mvb-pt02-1ca3c67ceb19772a3317726716294825-480-0.webp","tecnolite.pdf"],
-    ["Catálogo - RYMCO & POLIFLEX","Tubería y canalización flexible.","https://dcdn-us.mitiendanube.com/stores/004/458/742/products/contratuerca-con-x-3ba88b9d1d5dc24b0e17697803982868-480-0.webp","rymco-poliflex.pdf"],
-    ["Catálogo General - ELECTRUM","Material básico: el catálogo esencial de material eléctrico.","https://dcdn-us.mitiendanube.com/stores/004/458/742/products/cable-thw-ls_thhw-ls-12-caja-100-m-d6cf78683356e549fa17126256446481-480-0.webp","electrum-material-basico.pdf"],
-    ["Catálogo General - ELECTRUM","Sistemas y Protección: tableros, interruptores y protección.","https://dcdn-us.mitiendanube.com/stores/004/458/742/products/btn260-edc0b2224824ecd2e017418891364361-480-0.webp","electrum-sistemas-proteccion.pdf"],
-    ["Catálogo - OTRAS MARCAS","Más marcas del catálogo Electrum CDMX.","https://dcdn-us.mitiendanube.com/stores/004/458/742/products/jlep-3w1-768x768-e778ed48cb3f9dc0d517729178507720-480-0.webp","otras-marcas.pdf"]
+  /* Catálogos por marca: grupos con sus PDFs. Cada enlace busca el PDF
+     en Catalogos/ y, si aún no está subido, avisa que se pida por WhatsApp. */
+  var catGroups = [
+    ["ANCLO",[["Material Especializado de Anclaje","anclo-material-especializado-de-anclaje.pdf"],["Materiales para la Construcción Eléctrica","anclo-materiales-para-la-construccion-electrica.pdf"],["Unicanal para el Soporte de Instalaciones","anclo-unicanal-para-el-soporte-de-instalaciones.pdf"],["Electro Gabinetes de Alta Especificación","anclo-electro-gabinetes-de-alta-especificacion.pdf"]]],
+    ["CADWELD ERICO",[["Moldes Cadweld ERICO","cadweld-erico-moldes.pdf"],["Conectar y Proteger Puesta a Tierra","cadweld-erico-conectar-y-proteger-puesta-a-tierra.pdf"]]],
+    ["CATUSA",[["Tubería Conduit Galvanizada","catusa-tuberia-conduit-galvanizada.pdf"],["Dictamen ANCE – Cédula 40 (Naranja)","catusa-dictamen-ance-cedula-40-naranja.pdf"],["Dictamen ANCE – Pared Gruesa (Amarilla)","catusa-dictamen-ance-pared-gruesa-amarilla.pdf"],["Dictamen ANCE – Pared Delgada (Verde)","catusa-dictamen-ance-pared-delgada-verde.pdf"]]],
+    ["CONDUMEX",[["Vinanel XXI – TF-LS","condumex-vinanel-xxi-tf-ls.pdf"],["Cable Armanel Tipo MC XLP 100%","condumex-cable-armanel-tipo-mc-xlp-100.pdf"],["Cable de Aluminio Duro Desnudo","condumex-cable-de-aluminio-duro-desnudo.pdf"],["Cable de Cobre Semiduro Desnudo","condumex-cable-de-cobre-semiduro-desnudo.pdf"],["Vulcanel Serie 8000 Aluminio","condumex-vulcanel-serie-8000-aluminio.pdf"],["Cable Vulcanel XLP","condumex-cable-vulcanel-xlp.pdf"],["Vinanel Nylon – THHN","condumex-vinanel-nylon-thhn.pdf"],["Vinanel XXI – THW-LS","condumex-vinanel-xxi-thw-ls.pdf"]]],
+    ["SQUARE D",[["Automatización y Control Industrial","square-d-automatizacion-y-control-industrial.pdf"],["Compendiado SCHNEIDER ELECTRIC","square-d-compendiado-schneider-electric.pdf"],["Interruptores Termomagnéticos","square-d-interruptores-termomagneticos.pdf"],["PowerPact","square-d-powerpact.pdf"],["Productos de Distribución y Control","square-d-productos-de-distribucion-y-control.pdf"],["Sistema de Canalización y Sujeción","square-d-sistema-de-canalizacion-y-sujecion.pdf"],["Soluciones Residenciales Inteligentes","square-d-soluciones-residenciales-inteligentes.pdf"],["Protección Contrasobretensiones Transitorias","square-d-proteccion-contrasobretensiones-transitorias.pdf"]]],
+    ["HUBBELL & BURNDY",[["Master Catalog","hubbell-burndy-master-catalog.pdf"],["Section A - Mechanical","hubbell-burndy-section-a-mechanical.pdf"],["Section B - Small Terminals","hubbell-burndy-section-b-small-terminals.pdf"],["Section C - Compression","hubbell-burndy-section-c-compression.pdf"],["Section D - Shrink Tubing","hubbell-burndy-section-d-shrink-tubing.pdf"],["Section E1-E4 - Grounding Series","hubbell-burndy-section-e1-e4-grounding-series.pdf"],["Section F/G - Accessories & Cable Ties","hubbell-burndy-section-f-g-accessories-cable-ties.pdf"]]],
+    ["TECNOLITE",[["Catálogo Tecnolite General 2024","tecnolite-catalogo-general-2024.pdf"],["Linea CONNECT","tecnolite-linea-connect.pdf"],["Exterior Baja & Interior Comercial","tecnolite-exterior-baja-interior-comercial.pdf"],["Folleto Ferretero & Lámparas","tecnolite-folleto-ferretero-lamparas.pdf"]]],
+    ["RYMCO & POLIFLEX",[["Tubería Conduit Rymco (Todas las Cédulas)","rymco-poliflex-tuberia-conduit-rymco-todas-las-cedulas.pdf"],["Catálogo Poliflex General","rymco-poliflex-catalogo-general.pdf"],["Poliflex PAD (2\", 3\", 4\")","rymco-poliflex-pad-2-3-4.pdf"]]],
+    ["Otras Líderes del Sector",[["ILLUX: General, The Collection & Con-X","otras-illux-general-the-collection-con-x.pdf"],["LEDVANCE: Catálogos I & II","otras-ledvance-catalogos-i-ii.pdf"],["PROLEC-GE / ZETRAK: Transformador Pedestal","otras-prolec-ge-zetrak-transformador-pedestal.pdf"],["CHARDON / ELASTIMOLD: Catálogos de Accesorios","otras-chardon-elastimold-catalogos-de-accesorios.pdf"],["DEPLAYUSA / CONDULAC / IUSA / KOBREX","otras-deplayusa-condulac-iusa-kobrex.pdf"],["CROUSE-HINDS DOMEX / SAGLITE","otras-crouse-hinds-domex-saglite.pdf"]]]
   ];
-  document.getElementById("catGrid").innerHTML = catalogs.map(function(c){
-    return '<div class="cat-card"><img src="'+c[2]+'" alt="Catálogo '+esc(c[0])+'" loading="lazy"><div class="cat-body"><h3>'+esc(c[0])+'</h3><p>'+esc(c[1])+'</p><button type="button" class="btn btn-primary" data-catalogo="Catalogos/'+c[3]+'">Descargar PDF</button></div></div>';
+  document.getElementById("catGrid").innerHTML = catGroups.map(function(g){
+    var items = g[1].map(function(it){
+      var t = esc(it[0]);
+      var i = t.indexOf(":");
+      if(i > 0){ t = "<strong>" + t.slice(0, i + 1) + "</strong>" + t.slice(i + 1); }
+      return '<li><a href="#" data-catalogo="Catalogos/' + it[1] + '" data-name="' + esc(it[0]) + '">📄 ' + t + '</a></li>';
+    }).join("");
+    return '<div class="cat-list"><h3>' + esc(g[0]) + '</h3><ul>' + items + '</ul></div>';
   }).join("");
-
   /* Descargar un catálogo: si el PDF ya está en Catalogos/ se descarga;
      si no, se avisa que se pida por WhatsApp (igual que las fichas). */
   function openCatalogo(url, name, btn){
@@ -220,7 +224,7 @@
   }
 
   /* ---------- Navigation ---------- */
-  var pages = ["home","cat","quienes","comprar","contacto","faq","catalogos","terminos","privacidad"];
+  var pages = ["home","cat","quienes","comprar","contacto","faq","catalogos","terminos","privacidad","devoluciones"];
   function showPage(id){
     pages.forEach(function(p){ document.getElementById("page-"+p).classList.toggle("on", p===id); });
     document.querySelectorAll(".menu a[data-nav]").forEach(function(a){ a.classList.toggle("active", a.getAttribute("data-nav")===id); });
@@ -303,7 +307,7 @@
 
   document.addEventListener("click", function(e){
     var catPdf = e.target.closest("[data-catalogo]");
-    if(catPdf){ e.preventDefault(); openCatalogo(catPdf.getAttribute("data-catalogo"), catPdf.closest(".cat-card").querySelector("h3").textContent, catPdf); return; }
+    if(catPdf){ e.preventDefault(); var nm = catPdf.getAttribute("data-name") || (catPdf.closest(".cat-card") ? catPdf.closest(".cat-card").querySelector("h3").textContent : catPdf.textContent.trim()); openCatalogo(catPdf.getAttribute("data-catalogo"), nm, catPdf); return; }
     var fic = e.target.closest("[data-ficha]");
     if(fic){ e.preventDefault(); openFicha(fic.getAttribute("data-ficha"), fic); return; }
     var nav = e.target.closest("[data-nav]");

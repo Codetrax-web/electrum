@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=21" />
+<link rel="stylesheet" href="css/styles.css?v=22" />
 </head>
 <body>
 
@@ -238,15 +238,14 @@
     <div class="wrap">
       <div class="page-head"><h2>Preguntas Frecuentes</h2><p>Respuestas rápidas sobre envíos, pagos y cotizaciones.</p></div>
       <div class="faq">
-        <details open><summary>¿Cuáles son las formas de pago?</summary><p>Aceptamos pagos mediante transferencia electrónica (SPEI) y depósitos bancarios. Todos nuestros procesos de pago son 100% seguros y rastreables para tu tranquilidad.
-        💳 Mercado Pago  |  Mastercard  |  Visa  |  PayPal</p></details>
-        <details><summary>¿Emiten factura fiscal?</summary><p>Sí. Todos nuestros precios pueden incluir IVA. Una vez realizado tu pago, envíanos tus datos fiscales y el uso de CFDI para generar tu factura de inmediato.
-        ✓ PAGO SEGURO 100% SEGURO</p></details>
-        <details><summary>¿Cuál es el costo de envío?</summary><p>El costo se calcula de forma personalizada según el volumen del material (especialmente en transformadores o cableado pesado) y la ubicación de la entrega. El monto final se detalla en tu cotización previa al pago.
-        🚚</p></details>
-        <details><summary>¿Cómo realizan las entregas?</summary><p>Contamos con logística propia para entregas directas en obra o almacén dentro de la CDMX. Para envíos foráneos, coordinamos con paquetería de mayor confianza para asegurar que el material llegue intacto.
-        ESTAFETA  |  TRESGUERRAS  |  PAQUETEXPRESS</p></details>
-        <details><summary>¿Cuánto tiempo tarda en llegar mi pedido?</summary><p>Gracias a nuestro sistema Just-in-Time, el tiempo de entrega promedio es de 1 a 2 días hábiles tras la acreditación del pago, sujeto a disponibilidad de stock.</p></details>
+        <p class="faq-intro">Centro de Ayuda y Soporte Electrum. Resolvemos tus dudas para que tus proyectos no se detengan. Si no encuentras la respuesta que buscas, contáctanos directamente a <a href="mailto:cotizacion@electrumcdmx.es">cotizacion@electrumcdmx.es</a> o vía WhatsApp. ¡Estamos listos para asesorarte!</p>
+        <h3>1. Pagos y Facturación</h3>
+        <details open><summary>¿Cuáles son las formas de pago?</summary><p>Aceptamos pagos mediante transferencia electrónica (SPEI) y depósitos bancarios. Todos nuestros procesos de pago son 100% seguros y rastreables para tu tranquilidad.<br>💳 Mercado Pago&nbsp;&nbsp;|&nbsp;&nbsp;Mastercard&nbsp;&nbsp;|&nbsp;&nbsp;Visa&nbsp;&nbsp;|&nbsp;&nbsp;PayPal</p></details>
+        <details><summary>¿Emiten factura fiscal?</summary><p>Sí. Todos nuestros precios pueden incluir IVA. Una vez realizado tu pago, envíanos tus datos fiscales y el uso de CFDI para generar tu factura de inmediato.<br><span class="badge-secure">✓ PAGO SEGURO 100% SEGURO</span></p></details>
+        <h3>2. Envíos y Logística</h3>
+        <details><summary>¿Cuál es el costo de envío?</summary><p>El costo se calcula de forma personalizada según el volumen del material (especialmente en transformadores o cableado pesado) y la ubicación de la entrega. El monto final se detalla en tu cotización previa al pago.<br>🚚</p></details>
+        <details><summary>¿Cómo realizan las entregas?</summary><p>Contamos con logística propia para entregas directas en obra o almacén dentro de la CDMX. Para envíos foráneos, coordinamos con paquetería de mayor confianza para asegurar que el material llegue intacto.<br>ESTAFETA&nbsp;&nbsp;|&nbsp;&nbsp;TRESGUERRAS&nbsp;&nbsp;|&nbsp;&nbsp;PAQUETEXPRESS&nbsp;&nbsp;|&nbsp;&nbsp;FedEx&nbsp;&nbsp;|&nbsp;&nbsp;DHL</p></details>
+        <details><summary>¿Cuánto tiempo tarda en llegar mi pedido?</summary><p>Gracias a nuestro sistema <strong>Just-in-Time</strong>, el tiempo de entrega promedio es de 1 a 2 días hábiles tras la acreditación del pago, sujeto a disponibilidad de stock.</p></details>
       </div>
     </div>
   </div>
@@ -254,8 +253,17 @@
   <!-- CATALOGOS -->
   <div class="page" id="page-catalogos">
     <div class="wrap">
-      <div class="page-head"><h2>Catálogos</h2><p>Catálogos por marca en PDF. Descarga el que necesites; si el botón te dice que aún no está disponible, pídelo por WhatsApp o correo y te lo enviamos sin costo.</p></div>
+      <div class="page-head"><h2>Catálogos</h2><p>Accede a la información técnica más completa de las marcas líderes en el sector eléctrico. Nuestros catálogos están organizados para ayudarte a encontrar la especificación exacta que tu proyecto de baja o media tensión requiere.</p></div>
+      <div class="cat-general">
+        <h3>📄 Catálogos Generales Electrum</h3>
+        <p>Los dos catálogos esenciales de Electrum CDMX en PDF.</p>
+        <div class="cat-general-btns">
+          <button type="button" class="btn btn-primary" data-catalogo="Catalogos/electrum-material-basico.pdf" data-name="Catálogo Material Básico">📥 Catálogo Material Básico (PDF)</button>
+          <button type="button" class="btn btn-ghost" data-catalogo="Catalogos/electrum-sistemas-proteccion.pdf" data-name="Catálogo Sistemas y Protección">📥 Catálogo Sistemas y Protección (PDF)</button>
+        </div>
+      </div>
       <div class="cat-grid" id="catGrid"></div>
+      <p class="cat-note">Si un catálogo aún no está disponible para descarga, pídelo por WhatsApp al 55 7204 1452 o por correo a cotizacion@electrumcdmx.es y te lo enviamos sin costo.</p>
     </div>
   </div>
 
@@ -263,14 +271,64 @@
   <div class="page" id="page-terminos">
     <div class="wrap">
       <div class="page-head"><h2>Términos y condiciones</h2><p>Condiciones de compra en la tienda en línea de Electrum CDMX.</p></div>
-      <div class="prose">
-        <p><strong>La tienda.</strong> ELECTRUM CDMX comercializa material eléctrico de baja y media tensión a través de esta tienda en línea. Operamos bajo un modelo de atención 100% en línea, sin tienda física de atención al público.</p>
-        <p><strong>Precios.</strong> Los precios están en pesos mexicanos (MXN) e incluyen IVA. Los precios pueden cambiar sin previo aviso; se respeta el precio vigente al momento de confirmar tu pedido.</p>
-        <p><strong>Pedidos y cotizaciones.</strong> Puedes comprar directo desde el catálogo o pedir una cotización formal por WhatsApp al 55 7204 1452 o al correo cotizacion@electrumcdmx.es. La cotización formal incluye precio, disponibilidad y costo de envío.</p>
-        <p><strong>Envíos.</strong> Enviamos a toda la República Mexicana. En la CDMX el envío es gratuito con una compra mínima de $4,999.99. La entrega toma de 1 a 2 días hábiles según existencias.</p>
-        <p><strong>Pagos.</strong> Aceptamos transferencia SPEI, depósito bancario, tarjeta (Visa, Mastercard, Amex, Maestro, Visa Debit), Oxxo, PayPal y Mercado Pago.</p>
-        <p><strong>Devoluciones y cancelaciones.</strong> Si tu pedido llegó dañado, incompleto o distinto a lo cotizado, repórtalo por WhatsApp o correo con tu número de pedido y fotos del producto y del empaque. Lo revisamos y te indicamos el procedimiento a seguir.</p>
-        <p><strong>Imágenes.</strong> Las fotografías de los productos son ilustrativas; el modelo, la marca y las especificaciones de cada producto son las indicadas en su ficha.</p>
+      <div class="legal">
+        <p class="legal-kicker">ELECTRUM CDMX — Comercialización de Material Eléctrico de Baja y Media Tensión</p>
+        <div class="legal-intro">
+          <p>Bienvenido a la página de Términos y Condiciones de <strong>ELECTRUM</strong>, su portal de confianza para la comercialización y venta de material eléctrico de baja y media tensión. Estos términos establecen la relación legal entre usted (usuario/cliente) y nuestra empresa, conforme a las leyes vigentes de los Estados Unidos Mexicanos. Es fundamental que los lea detenidamente para comprender sus derechos y obligaciones al utilizar nuestros servicios.</p>
+          <p><strong>Aceptación de Términos:</strong> Al acceder y utilizar nuestro sitio web, usted acepta cumplir con estos términos y condiciones. Si no está de acuerdo con alguna parte de los mismos, le recomendamos no utilizar nuestra plataforma.</p>
+        </div>
+        <div class="legal-sec">
+          <h2>1. Objetivo y Alcance</h2>
+          <p>Proporcionar un marco legal claro sobre las condiciones bajo las cuales se llevan a cabo las transacciones y consultas en nuestra plataforma, protegiendo a ELECTRUM y a nuestros usuarios. Esto incluye de manera enunciativa más no limitativa:</p>
+          <ul>
+            <li>Compraventa y entrega de material eléctrico de baja y media tensión.</li>
+            <li>Consulta de información técnica y catálogos de productos en línea.</li>
+            <li>Comunicaciones comerciales, cotizaciones técnicas y soporte de ingeniería.</li>
+          </ul>
+        </div>
+        <div class="legal-sec">
+          <h2>2. Definiciones Clave</h2>
+          <dl class="legal-defs">
+            <div><dt>Usuario:</dt><dd> Persona que accede al sitio web de ELECTRUM.</dd></div>
+            <div><dt>Cliente:</dt><dd> Persona física o moral a la cual ELECTRUM comercializa y suministra equipos.</dd></div>
+            <div><dt>ELECTRUM:</dt><dd> Empresa operadora del sitio comercial de materiales eléctricos.</dd></div>
+            <div><dt>Equipo / Producto:</dt><dd> Materiales, bienes o accesorios descritos en factura o cotización.</dd></div>
+            <div><dt>Orden de Compra:</dt><dd> Solicitud física, electrónica o verbal emitida por el cliente.</dd></div>
+            <div><dt>Factura:</dt><dd> Comprobante fiscal (CFDI) emitido por ELECTRUM acreditando la venta.</dd></div>
+          </dl>
+        </div>
+        <div class="legal-sec">
+          <h2>3. Compra de Productos y Métodos de Pago</h2>
+          <p>Los clientes pueden realizar sus compras tras un registro sencillo. Aceptamos transferencias electrónicas (SPEI), depósitos bancarios, tarjetas de crédito/débito (Visa, MasterCard), Mercado Pago, PayPal y pagos en efectivo (OXXO).</p>
+          <div class="legal-note"><strong>Condiciones Financieras:</strong> Todos los pagos deberán realizarse a favor de <strong>Damián Cruz Cano</strong> sin deducción alguna, en la cuenta bancaria especificada por escrito en la cotización o factura.</div>
+          <p class="legal-fine">* Todos los precios están sujetos a cambios sin previo aviso por ajuste de fabricantes, salvo cotizaciones vigentes o acuerdos pactados por contrato previo.</p>
+        </div>
+        <div class="legal-sec">
+          <h2>4. Política de Envíos y Logística</h2>
+          <ul>
+            <li><strong>Cobertura Local:</strong> Envíos con logística propia dentro de la Zona Metropolitana del Valle de México (CDMX).</li>
+            <li><strong>Cálculo de Envío:</strong> Para pedidos que no alcancen el monto de envío sin costo o entregas foráneas, los fletes se calcularán según volumen, peso (ej. transformadores, cableado pesado) y destino final.</li>
+            <li><strong>Tiempos de Entrega:</strong> Los tiempos promedio van de 1 a 3 días hábiles bajo modalidad Just-in-Time (J.I.T.), o de 3 a 7 días hábiles para productos sujetos a producción o surtido especial.</li>
+          </ul>
+        </div>
+        <div class="legal-sec">
+          <h2>5. Devoluciones, Cancelaciones y Garantías</h2>
+          <p>Las devoluciones por disconformidad se aceptan dentro de los <strong>15 días posteriores a la entrega</strong> en empaque original sin usar.</p>
+          <div class="legal-warn"><strong>Excepciones (No aplican devoluciones):</strong>
+            <ul>
+              <li>Equipo especial o fabricaciones bajo especificación única de obra.</li>
+              <li>Cortes de cable, tubo flexible, poliducto y charolas portacables.</li>
+              <li>Materiales sin empaque original, usados, modificados o dañados por mala instalación.</li>
+              <li>Productos adquiridos en liquidación o promoción final.</li>
+            </ul>
+          </div>
+          <p><strong>Garantías:</strong> Cubren estrictamente defectos de fabricación. Para validar cualquier reclamación, es indispensable presentar la remisión y/o factura original correspondiente.</p>
+        </div>
+        <div class="legal-cta">
+          <h3>¿Tienes dudas sobre los Términos y Condiciones?</h3>
+          <p>Nuestro equipo de atención al cliente y soporte técnico está a tu disposición.</p>
+          <a class="btn btn-primary" href="mailto:cotizacion@electrumcdmx.es">Contactar Soporte Técnico</a>
+        </div>
       </div>
     </div>
   </div>
@@ -279,16 +337,115 @@
   <div class="page" id="page-privacidad">
     <div class="wrap">
       <div class="page-head"><h2>Aviso de privacidad</h2><p>Cómo tratamos tus datos personales en Electrum CDMX.</p></div>
-      <div class="prose">
-        <p><strong>Datos que recabamos.</strong> Cuando pides una cotización o haces un pedido, te pedimos nombre, teléfono, correo electrónico y dirección de entrega.</p>
-        <p><strong>Para qué los usamos.</strong> Solo para atender tu cotización o pedido: confirmar disponibilidad y precio, procesar el pago, preparar el envío y darte seguimiento.</p>
-        <p><strong>Con quién los compartimos.</strong> Solo con quienes participan en tu pedido: la paquetería que hace la entrega y el medio de pago que elijas. No vendemos ni compartimos tus datos con fines publicitarios.</p>
-        <p><strong>Tus derechos.</strong> Puedes pedirnos que te digamos qué datos tenemos de ti, que los corrijamos o que los eliminemos. Escríbenos a cotizacion@electrumcdmx.es o por WhatsApp al 55 7204 1452 y lo atendemos.</p>
-        <p><strong>Contacto.</strong> Para cualquier duda sobre este aviso, escríbenos a cotizacion@electrumcdmx.es.</p>
+      <div class="legal">
+        <p class="legal-kicker">ELECTRUM CDMX — Protección de Datos Personales</p>
+        <p class="legal-updated">Última actualización: 16 de Enero de 2026</p>
+        <div class="legal-intro">
+          <p>En <strong>ELECTRUM</strong>, la privacidad y seguridad de nuestros clientes es una prioridad fundamental. Este aviso detalla cómo recabamos, utilizamos, almacenamos y protegemos tu información personal al interactuar en nuestro portal web, de conformidad con la <strong>Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP)</strong> y sus disposiciones reglamentarias en México.</p>
+        </div>
+        <div class="legal-sec">
+          <h2>1. Responsable del Tratamiento y Fines del Uso de Datos</h2>
+          <p><strong>ELECTRUM</strong> es el responsable del tratamiento y protección de sus datos personales. La información recabada se destina a las siguientes finalidades primarias y necesarias para la prestación de nuestras soluciones eléctricas:</p>
+          <ul>
+            <li>Proveer los productos, insumos y equipos de Baja y Media Tensión solicitados.</li>
+            <li>Gestionar procesos formales de cotización, facturación fiscal (CFDI) y cobranza.</li>
+            <li>Coordinar la entrega logística directa en obra o almacén bajo nuestra modalidad Just-in-Time (J.I.T.).</li>
+            <li>Notificar sobre cambios en especificaciones técnicas, estatus de pedidos o disponibilidad de stock.</li>
+            <li>Evaluar la calidad de la atención y realizar análisis internos para optimizar nuestros servicios.</li>
+          </ul>
+        </div>
+        <div class="legal-duo">
+          <div class="legal-sec">
+            <h2>2. Datos Personales Recabados</h2>
+            <ul>
+              <li>Nombre completo / Razón Social.</li>
+              <li>Registro Federal de Contribuyentes (RFC).</li>
+              <li>Domicilio fiscal y dirección de entrega en obra.</li>
+              <li>Teléfono de contacto y correo electrónico.</li>
+            </ul>
+            <div class="legal-note"><strong>Nota:</strong> ELECTRUM no solicita ni almacena en ningún caso datos personales considerados sensibles por la Ley.</div>
+          </div>
+          <div class="legal-sec">
+            <h2>3. Cookies y Tecnologías Web</h2>
+            <p>Utilizamos cookies y tecnologías de rastreo para analizar la experiencia de navegación, optimizar las funciones del carrito de compras y recordar sus preferencias. Puede desactivar las cookies directamente en la configuración de su navegador; sin embargo, esto podría limitar algunas funcionalidades dinámicas dentro del portal.</p>
+          </div>
+        </div>
+        <div class="legal-sec">
+          <h2>4. Transferencia de Datos y Modificaciones</h2>
+          <p><strong>Transferencia:</strong> ELECTRUM no comparte ni transfiere sus datos personales con terceros ajenos a la organización sin su previo consentimiento, salvo las excepciones explícitamente previstas en el <strong>Artículo 37 de la LFPDPPP</strong> (cumplimiento de obligaciones ante autoridades competentes o requerimientos administrativos internos).</p>
+          <p><strong>Modificaciones:</strong> Nos reservamos el derecho de efectuar en cualquier momento ajustes o actualizaciones al presente Aviso de Privacidad para la atención de novedades legislativas o políticas internas. Toda modificación estará disponible para consulta permanente en este portal web.</p>
+        </div>
+        <div class="legal-cta">
+          <h3>¿Deseas ejercer tus Derechos ARCO (Acceso, Rectificación, Cancelación u Oposición)?</h3>
+          <p>Puedes enviar tu solicitud formal dirigida a nuestra mesa de privacidad de datos.</p>
+          <a class="btn btn-primary" href="mailto:cotizacion@electrumcdmx.es">Solicitar Atención de Datos</a>
+        </div>
       </div>
     </div>
   </div>
-</main>
+
+  <!-- DEVOLUCIONES -->
+  <div class="page" id="page-devoluciones">
+    <div class="wrap">
+      <div class="page-head"><h2>Devolución y Cancelación</h2><p>Requisitos y procedimientos para cambios, devoluciones, cancelaciones y garantías.</p></div>
+      <div class="legal">
+        <p class="legal-kicker">ELECTRUM CDMX — Transparencia y Garantía en Cada Operación</p>
+        <div class="legal-intro">
+          <p>En <strong>ELECTRUM</strong> nos aseguramos de que su experiencia de adquisición sea óptima. Invitamos a nuestros clientes a consultar detalladamente los requisitos y procedimientos establecidos a continuación para la solicitud de cambios, devoluciones, cancelaciones o garantías.</p>
+        </div>
+        <div class="legal-sec">
+          <h2>1. Disposiciones Generales y Tiempos de Reporte</h2>
+          <ul>
+            <li><strong>Contacto Oficial:</strong> Es indispensable notificar cualquier incidencia dentro de los <strong>5 días posteriores</strong> a la recepción de su pedido vía telefónica al <a href="tel:+525518143584">55 1814 3584</a> o al correo <a href="mailto:cotizacion@electrumcdmx.es">cotizacion@electrumcdmx.es</a>.</li>
+            <li><strong>Validez:</strong> Aplica únicamente para productos adquiridos directamente a través de las plataformas o canales oficiales de ELECTRUM.</li>
+            <li><strong>Plazos de Gestión:</strong> Tras emitir el reporte, el cliente dispone de <strong>2 días</strong> para enviar la información solicitada y <strong>3 días adicionales</strong> para consignar el producto compartiendo su guía de rastreo. Los costos de envío generados corren por cuenta del cliente.</li>
+          </ul>
+        </div>
+        <div class="legal-sec">
+          <h2>2. Devoluciones y Condiciones del Producto</h2>
+          <p>La devolución procederá únicamente si el producto no ha sido manipulado, no presenta señales de uso o ensamblado y conserva su estado original completo (empaques, manuales y accesorios).</p>
+          <div class="legal-warn"><strong>Restricciones Especiales (Sin cambio ni devolución):</strong>
+            <ul>
+              <li>Cortes de cable, poliducto, tubo flexible o charolas.</li>
+              <li>Material especial o componentes configurados bajo pedido (como interruptores termomagnéticos o transformadores).</li>
+            </ul>
+          </div>
+          <ul>
+            <li><strong>Cargo Administrativo:</strong> Toda devolución autorizada contempla un cargo del <strong>20% sobre el monto total</strong> por concepto de gestión administrativa y logística interna.</li>
+            <li><strong>Inspección Técnica:</strong> ELECTRUM se reserva el derecho de rechazar productos recibidos con suciedad, daño físico, empaque incompleto o sellos de garantía violados.</li>
+          </ul>
+        </div>
+        <div class="legal-duo">
+          <div class="legal-sec">
+            <h2>3. Incidencias en Transporte</h2>
+            <p>Si el empaque presenta alteraciones, rupturas o faltantes al momento de la entrega, se deberá reportar de forma inmediata dentro de un plazo <strong>máximo de 24 horas</strong>. Transcurrido este periodo, no se aceptarán reclamaciones por daños de transporte.</p>
+          </div>
+          <div class="legal-sec">
+            <h2>4. Cambios Físicos</h2>
+            <ul>
+              <li><strong>Saldo a favor:</strong> Si el producto sustituto es de menor precio, la diferencia queda como saldo disponible por 30 días (sin reembolso directo).</li>
+              <li><strong>Diferencia a liquidar:</strong> Si el valor es mayor, el cliente deberá cubrir la diferencia antes del despacho.</li>
+              <li><strong>Tiempo de procesamiento:</strong> De 15 a 30 días hábiles sujeto a disponibilidad de almacén.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="legal-sec">
+          <h2>5. Cancelaciones Previas al Envío y Garantías</h2>
+          <h4>Cancelación de Pedidos:</h4>
+          <ul>
+            <li><strong>Tarjeta de Crédito / Débito:</strong> Debe solicitarse el mismo día de la compra antes de las 16:00 hrs. El reembolso se procesa en un máximo de 2 días hábiles.</li>
+            <li><strong>Transferencia bancaria:</strong> Requiere completar una carta de solicitud formal. La acreditación depende del banco emisor (estimado entre 15 y 30 días).</li>
+          </ul>
+          <h4>Proceso de Garantías:</h4>
+          <p>La garantía aplica únicamente por defectos de fábrica y queda invalidada en caso de manipulación técnica indebida o sobrecarga eléctrica. Es indispensable presentar evidencias fotográficas/video del fallo, comprobante de compra y certificado de garantía para iniciar la evaluación técnica ante el fabricante.</p>
+        </div>
+        <div class="legal-cta">
+          <h3>¿Necesitas iniciar un reporte o devolución?</h3>
+          <a class="btn btn-primary" href="mailto:cotizacion@electrumcdmx.es">Enviar Solicitud a Mesa de Ayuda</a>
+        </div>
+      </div>
+    </div>
+  </div>
 
 <footer>
   <div class="wrap">
@@ -307,7 +464,7 @@
         <h4>Servicio al cliente</h4>
         <a href="#" data-nav="comprar">Cómo comprar en línea</a>
         <a href="#" data-nav="faq">Preguntas frecuentes</a>
-        <a href="#" data-nav="terminos">Devoluciones y cancelaciones</a>
+        <a href="#" data-nav="devoluciones">Devoluciones y cancelaciones</a>
         <a href="#" data-nav="contacto">Contacto</a>
       </div>
       <div class="foot-col">
