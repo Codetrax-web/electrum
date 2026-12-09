@@ -1,1 +1,0 @@
-{"dependencies":{"cors":"^2.8.5","express":"^4.19.2","mercadopago":"^2.0.0"},"description":"Servidor de Mercado Pago (Checkout Pro) para Electrum CDMX","main":"server.js","name":"electrum-mp-server","scripts":{"start":"node server.js"},"version":"1.0.0"}
